@@ -24,7 +24,7 @@ const deCoursesGroups = [
     groupLabel: "Cloud und Sicherheit",
     items: [
       { label: "AI-Enhanced Cyber Security", sub: "SOC Analyst & Cloud Security", to: "/it-kurse/cyber-security-weiterbildung/" },
-      { label: "AI-Enhanced AWS Solutions Architect/DevOps Engineer", sub: "Cloud & DevOps Engineering mit KI", to: "/it-kurse/aws-devops-weiterbildung/" },
+      { label: "AWS & DevOps Engineering – KI-gestützt", sub: "Cloud & DevOps Engineering mit KI", to: "/it-kurse/aws-devops-weiterbildung/" },
       { label: "Kubernetes CKAD", sub: "Zertifikatskurs in 4 Wochen", to: "/it-kurse/kubernetes-ckad-zertifikat-kurs/" },
     ],
   },
@@ -55,7 +55,7 @@ const enCoursesGroups = [
     groupLabel: "Cloud & Security",
     items: [
       { label: "AI-Enhanced Cyber Security", sub: "SOC Analyst & Cloud Security", to: "/it-courses/cyber-security/" },
-      { label: "AI-Enhanced AWS Solutions Architect/DevOps Engineer", sub: "Cloud & DevOps Engineering with AI", to: "/it-courses/devops-aws/" },
+      { label: "AWS & DevOps Engineering – AI-Enhanced", sub: "Cloud & DevOps Engineering with AI", to: "/it-courses/devops-aws/" },
       { label: "Kubernetes CKAD", sub: "4-Week certification course", to: "/it-courses/kubernetes-ckad-certification-course/" },
     ],
   },

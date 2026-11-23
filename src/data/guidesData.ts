@@ -242,16 +242,16 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
     faqs: [
       {
         q: "Brauche ich Vorkenntnisse für den Einstieg in AI Engineering?",
-        a: "Im durchgehenden 32-Wochen-Pfad bei Clarusway startest du ab Modul 1 ohne Programmiervorkenntnisse. Mit Vorwissen steigst du nach Einstufungsprüfung direkt in Modul 2 oder 3 ein.",
+        a: "Im durchgehenden 33-Wochen-Pfad bei Clarusway startest du ab Modul 1 ohne Programmiervorkenntnisse. Mit Vorwissen steigst du nach Einstufungsprüfung direkt in Modul 2 oder 3 ein.",
       },
       {
         q: "Kann ich die Weiterbildung zum AI Engineer mit Bildungsgutschein machen?",
-        a: "Ja. Sowohl das 32-wöchige Gesamtprogramm als auch der Direkteinstieg in Modul 2 oder Modul 3 sind AZAV-zertifiziert und zu 100 % über einen Bildungsgutschein förderbar.",
+        a: "Ja. Sowohl das 33-wöchige Gesamtprogramm als auch der Direkteinstieg in Modul 2 oder Modul 3 sind AZAV-zertifiziert und zu 100 % über einen Bildungsgutschein förderbar.",
       },
     ],
     ctaCourseTitle: "AI Engineer Weiterbildung: Von Data Analytics bis Agentic AI",
     ctaCourseDesc:
-      "32 Wochen Vollzeit (oder modularer Direkteinstieg ab Modul 2/3) — 100 % förderbar mit Bildungsgutschein.",
+      "33 Wochen Vollzeit (oder modularer Direkteinstieg ab Modul 2/3) — 100 % förderbar mit Bildungsgutschein.",
     ctaCourseTo: "/it-kurse/ai-engineer-weiterbildung/",
     relatedSlugs: ["data-analyst", "was-ist-agentic-ai"],
   },
@@ -1004,7 +1004,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
         id: "entry-path",
         h2: "How to qualify in 13 weeks — or continue into AI Engineering",
         paragraphs: [
-          "At Clarusway, the 13-week Data Analytics curriculum forms Module 1 of the 32-week AI Engineering Bootcamp. You can graduate ready for junior Data Analyst roles after 13 weeks, or seamlessly advance into Module 2 (Machine Learning) and Module 3 (Agentic AI).",
+          "At Clarusway, the 13-week Data Analytics curriculum forms Module 1 of the 33-week AI Engineering Bootcamp. You can graduate ready for junior Data Analyst roles after 13 weeks, or seamlessly advance into Module 2 (Machine Learning) and Module 3 (Agentic AI).",
         ],
       },
     ],
@@ -1031,7 +1031,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     badge: "Career Guide",
     metaTitle: "What Is an AI Engineer? Role, Skills & Roadmap | Clarusway",
     metaDescription:
-      "What is an AI engineer in Germany? Core skills (Python, PyTorch, RAG, Agentic AI, MCP), career path, and 32-week bootcamp funded with a Bildungsgutschein.",
+      "What is an AI engineer in Germany? Core skills (Python, PyTorch, RAG, Agentic AI, MCP), career path, and 33-week bootcamp funded with a Bildungsgutschein.",
     h1: "What is an AI engineer? Role, skills and roadmap",
     author: "Clarusway Data & AI Team",
     updatedAt: "October 24, 2026",
@@ -1085,7 +1085,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       },
     ],
     ctaCourseTitle: "AI Engineering Bootcamp: From Data Analytics to Agentic AI",
-    ctaCourseDesc: "32 weeks full-time in English · 100% covered with a Bildungsgutschein.",
+    ctaCourseDesc: "33 weeks full-time in English · 100% covered with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/ai-engineering/",
     relatedSlugs: ["data-analyst", "full-stack-developer"],
   },

@@ -273,7 +273,7 @@ export function HomePage() {
         },
         {
           q: "How long does an IT training at Clarusway take?",
-          a: "Program durations vary depending on the chosen track and module combination: from 4 weeks (IT Orientation, Kubernetes CKAD) to 3–8 months (AWS & DevOps, Cyber Security) and up to 32 weeks (AI Engineering).",
+          a: "Program durations vary depending on the chosen track and module combination: from 4 weeks (IT Orientation, Kubernetes CKAD) to 3–8 months (AWS & DevOps, Cyber Security) and up to 33 weeks (AI Engineering).",
         },
       ]
     : [
@@ -303,7 +303,7 @@ export function HomePage() {
         },
         {
           q: "Wie lange dauert eine IT Weiterbildung bei Clarusway?",
-          a: "Die Dauer richtet sich nach Programm und Modulwahl: von 4 Wochen (IT-Orientierung, Kubernetes CKAD) über 3 bis 8 Monate (AWS & DevOps, Cyber Security) bis hin zu 32 Wochen (AI Engineering).",
+          a: "Die Dauer richtet sich nach Programm und Modulwahl: von 4 Wochen (IT-Orientierung, Kubernetes CKAD) über 3 bis 8 Monate (AWS & DevOps, Cyber Security) bis hin zu 33 Wochen (AI Engineering).",
         },
       ];
 

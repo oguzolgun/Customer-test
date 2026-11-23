@@ -1095,7 +1095,7 @@ export function BildungsgutscheinPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {(isEn
               ? [
-                  { title: "AI Engineering Bootcamp", to: "/it-courses/ai-engineering/", meta: "32 Weeks · Data, ML & Agentic AI" },
+                  { title: "AI Engineering Bootcamp", to: "/it-courses/ai-engineering/", meta: "33 Weeks · Data, ML & Agentic AI" },
                   { title: "AI-Assisted Full Stack Developer Course", to: "/it-courses/full-stack-developer/", meta: "4 Modules · React, Next.js & Node.js" },
                   { title: "AI-Enhanced Cyber Security Analyst Course", to: "/it-courses/cyber-security/", meta: "4 Modules · Security+, SOC & Cloud" },
                   { title: "AWS Solutions Architect & DevOps Training", to: "/it-courses/devops-aws/", meta: "3–8 Months · AWS, K8s & Terraform" },
@@ -1103,7 +1103,7 @@ export function BildungsgutscheinPage() {
                   { title: "Kubernetes CKAD Certification Course", to: "/it-courses/kubernetes-ckad-certification-course/", meta: "4 Weeks · CNCF CKAD Prep" },
                 ]
               : [
-                  { title: "AI Engineer Weiterbildung", to: "/it-kurse/ai-engineer-weiterbildung/", meta: "32 Wochen · Data, ML & Agentic AI" },
+                  { title: "AI Engineer Weiterbildung", to: "/it-kurse/ai-engineer-weiterbildung/", meta: "33 Wochen · Data, ML & Agentic AI" },
                   { title: "Kubernetes CKAD Zertifikat Kurs", to: "/it-kurse/kubernetes-ckad-zertifikat-kurs/", meta: "4 Wochen · CNCF CKAD Prüfungsvorbereitung" },
                   { title: "Full Stack Entwickler Weiterbildung", to: "/it-kurse/full-stack-entwickler-weiterbildung/", meta: "4 Module · React, Next.js & Node.js" },
                   { title: "Cyber Security Weiterbildung", to: "/it-kurse/cyber-security-weiterbildung/", meta: "4 Module · Security+, SOC & Cloud" },
@@ -2025,7 +2025,7 @@ export function QcgPage() {
               {
                 title: isEn ? "AI Engineering Bootcamp" : "AI Engineer Weiterbildung",
                 to: isEn ? "/it-courses/ai-engineering/" : "/it-kurse/ai-engineer-weiterbildung/",
-                meta: isEn ? "32 Weeks · Python, ML & Agentic AI" : "32 Wochen · Python, ML & Agentic AI",
+                meta: isEn ? "33 Weeks · Python, ML & Agentic AI" : "33 Wochen · Python, ML & Agentic AI",
               },
               {
                 title: isEn ? "Kubernetes CKAD Course" : "Kubernetes CKAD Zertifikat Kurs",

@@ -58,7 +58,7 @@ export const MODULAR_PATHS_DE: PathCourse[] = [
       {
         node: "AWS",
         eyebrow: "Modul 1 von 3",
-        title: "AI-Enhanced AWS Cloud Engineer",
+        title: "AWS Cloud Engineer – KI-gestützt",
         topics: [
           "Amazon Q",
           "AWS FinOps Agent",
@@ -69,7 +69,7 @@ export const MODULAR_PATHS_DE: PathCourse[] = [
       {
         node: "DevOps",
         eyebrow: "Modul 2 von 3",
-        title: "AI-Enhanced DevOps Engineer",
+        title: "DevOps Engineering – KI-gestützt",
         topics: [
           "CI/CD für KI",
           "LangGraph",
@@ -80,7 +80,7 @@ export const MODULAR_PATHS_DE: PathCourse[] = [
       {
         node: "Azure",
         eyebrow: "Modul 3 von 3",
-        title: "AI-Enhanced Azure Cloud",
+        title: "Azure Grundlagen – KI-gestützt",
         topics: ["Copilot für Azure", "Incident Management mit KI"],
       },
     ],
@@ -235,7 +235,7 @@ export const MODULAR_PATHS_EN: PathCourse[] = [
       {
         node: "AWS",
         eyebrow: "Module 1 of 3",
-        title: "AI-Enhanced AWS Cloud Engineer",
+        title: "AWS Cloud Engineer – AI-Enhanced",
         topics: [
           "Amazon Q",
           "AWS FinOps Agent",
@@ -246,7 +246,7 @@ export const MODULAR_PATHS_EN: PathCourse[] = [
       {
         node: "DevOps",
         eyebrow: "Module 2 of 3",
-        title: "AI-Enhanced DevOps Engineer",
+        title: "DevOps Engineering – AI-Enhanced",
         topics: [
           "CI/CD for AI",
           "LangGraph",
@@ -257,7 +257,7 @@ export const MODULAR_PATHS_EN: PathCourse[] = [
       {
         node: "Azure",
         eyebrow: "Module 3 of 3",
-        title: "AI-Enhanced Azure Cloud",
+        title: "Azure Basics – AI-Enhanced",
         topics: ["Copilot for Azure", "AI incident management"],
       },
     ],
