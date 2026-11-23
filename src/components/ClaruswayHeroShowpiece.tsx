@@ -392,17 +392,17 @@ export function ClaruswayHeroShowpiece({ isEn = true }: { isEn?: boolean }) {
           );
           float flow = smoothstep(-0.4, 0.85, sin(p.x * 3.8 + q.y * 2.1 + t * 0.4) * cos(p.y * 3.4 - q.z * 1.9));
 
-          vec3 plumAbyss   = vec3(0.071, 0.024, 0.059); // #12060F
-          vec3 plumCenter  = vec3(0.175, 0.055, 0.145); // #2A0F24
-          vec3 wineCurrent = vec3(0.541, 0.110, 0.290); // #8A1C4A
-          vec3 crimsonGlow = vec3(0.898, 0.145, 0.310); // #E5254F
+          vec3 plumAbyss   = vec3(0.176, 0.106, 0.239); // #2D1B3D (Brand deep slate-plum)
+          vec3 plumCenter  = vec3(0.490, 0.118, 0.298); // #7D1E4C (Warm rose-plum center)
+          vec3 wineCurrent = vec3(0.820, 0.145, 0.369); // #D1255E (Bright brand berry)
+          vec3 crimsonGlow = vec3(0.957, 0.447, 0.714); // #F472B6 (Soft pink highlight)
 
           float ndotvSafe = max(ndotv, 0.0001);
-          vec3 base = mix(plumAbyss, plumCenter, pow(ndotvSafe, 0.72));
-          base = mix(base, wineCurrent, flow * 0.55);
+          vec3 base = mix(plumAbyss, plumCenter, pow(ndotvSafe, 0.65));
+          base = mix(base, wineCurrent, flow * 0.62);
 
           float waveEdge = smoothstep(-0.22, 0.08, erode) * (1.0 - smoothstep(0.08, 0.22, erode));
-          base += crimsonGlow * (waveEdge * 0.32 + hoverInfluence * 0.22);
+          base += crimsonGlow * (waveEdge * 0.36 + hoverInfluence * 0.24);
 
           gl_FragColor = vec4(base, alpha);
         }
@@ -771,11 +771,11 @@ export function ClaruswayHeroShowpiece({ isEn = true }: { isEn?: boolean }) {
           // Clarusway palette calibrated for BOTH surfaces:
           // 1) Over dark dome: deep plum grain + crimson + soft rose + bright lavender-white glints
           // 2) Over light #FFF4F6 scatter space: crisp dark wine, obsidian plum & crimson specks
-          vec3 deepPlum  = vec3(0.118, 0.035, 0.094); // #1E0918
-          vec3 darkWine  = vec3(0.541, 0.110, 0.290); // #8A1C4A
-          vec3 crimson   = vec3(0.898, 0.145, 0.310); // #E5254F
-          vec3 softRose  = vec3(0.949, 0.651, 0.737); // #F2A6BC
-          vec3 pearlPink = vec3(0.992, 0.914, 1.000); // #FDE9FF
+          vec3 deepPlum  = vec3(0.240, 0.140, 0.300); // #3D244D (Refined slate-plum)
+          vec3 darkWine  = vec3(0.650, 0.130, 0.340); // #A62157 (Rich berry)
+          vec3 crimson   = vec3(0.898, 0.102, 0.349); // #E51A59 (Brand primary pink)
+          vec3 softRose  = vec3(0.957, 0.447, 0.714); // #F472B6 (Soft pink)
+          vec3 pearlPink = vec3(0.996, 0.945, 0.976); // #FEF1F9 (Pearl blush)
 
           vec3 domeTone = aSeed < 0.28
             ? mix(deepPlum, darkWine, aSeed * 2.5)
@@ -1408,21 +1408,21 @@ export function ClaruswayHeroShowpiece({ isEn = true }: { isEn?: boolean }) {
               className="absolute top-0 left-0 pointer-events-auto"
             >
               {isActive ? (
-                /* Active Node: Engineered dark-plum frosted instrument capsule */
+                /* Active Node: Light brand-aligned frosted white card with crisp contrast */
                 <Link
                   to={course.to}
                   aria-label={course.name}
-                  className="group flex items-center gap-1.5 sm:gap-2.5 pl-1.5 pr-2 sm:pr-3 py-1 sm:py-1.5 max-w-[184px] sm:max-w-none rounded-[9px] sm:rounded-[10px] bg-[#160812]/90 backdrop-blur-xl border border-[#F2A6BC]/25 hover:border-[#E5254F]/60 shadow-[0_8px_24px_rgba(18,6,15,0.18)] transition-colors duration-300"
+                  className="group flex items-center gap-2 sm:gap-2.5 pl-1.5 pr-2.5 sm:pr-3.5 py-1.5 max-w-[196px] sm:max-w-none rounded-[10px] sm:rounded-[11px] bg-white/95 backdrop-blur-md border border-[#e51a59]/30 hover:border-[#e51a59] shadow-[0_10px_28px_rgba(229,26,89,0.14),0_2px_8px_rgba(26,29,46,0.06)] transition-all duration-300"
                   style={{ animation: "instrumentReveal 0.35s cubic-bezier(0.16, 1, 0.3, 1)" }}
                 >
-                  <span className="w-6 h-6 rounded-[6px] bg-gradient-to-br from-[#E5254F]/25 to-[#8A1C4A]/35 border border-[#F2A6BC]/30 flex items-center justify-center text-[#FDE9FF] shrink-0">
+                  <span className="w-6 h-6 rounded-[7px] bg-[#fde8ef] border border-[#e51a59]/20 flex items-center justify-center text-[#e51a59] shrink-0">
                     <CourseLineIcon iconId={course.iconId} className="w-3.5 h-3.5" />
                   </span>
                   <span className="flex flex-col text-left min-w-0">
-                    <span className="text-[8px] sm:text-[8.5px] font-medium uppercase tracking-[0.12em] sm:tracking-[0.14em] text-[#F2A6BC]/85 leading-none mb-0.5 whitespace-nowrap max-w-[116px] sm:max-w-none truncate">
+                    <span className="text-[8px] sm:text-[8.5px] font-semibold uppercase tracking-[0.12em] sm:tracking-[0.14em] text-[#e51a59] leading-none mb-0.5 whitespace-nowrap max-w-[120px] sm:max-w-none truncate">
                       {microLabel}
                     </span>
-                    <span className="text-[11px] sm:text-xs font-medium tracking-[-0.015em] text-white leading-tight whitespace-nowrap truncate">
+                    <span className="text-[11px] sm:text-xs font-semibold tracking-[-0.015em] text-[#1a1d2e] leading-tight whitespace-nowrap truncate">
                       {course.name}
                     </span>
                   </span>
@@ -1430,25 +1430,26 @@ export function ClaruswayHeroShowpiece({ isEn = true }: { isEn?: boolean }) {
                     viewBox="0 0 16 16"
                     fill="none"
                     stroke="currentColor"
-                    strokeWidth={1.5}
+                    strokeWidth={1.6}
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="w-3 h-3 text-[#F2A6BC]/80 group-hover:text-white group-hover:translate-x-0.5 transition-all shrink-0 ml-0.5"
+                    aria-hidden="true"
+                    className="w-3.5 h-3.5 text-[#e51a59] group-hover:translate-x-0.5 transition-transform shrink-0 ml-0.5"
                   >
                     <path d="M5 11L11 5" />
                     <path d="M6.5 5H11V9.5" />
                   </svg>
                 </Link>
               ) : (
-                /* Idle Node: Whisper-light frosted geometric badge with tracked hover label */
+                /* Idle Node: High-contrast frosted white geometric badge */
                 <button
                   type="button"
                   onClick={() => setActiveIndex(idx)}
                   aria-label={course.name}
-                  className="group relative w-7 h-7 rounded-[8px] bg-white/85 backdrop-blur-md border border-[#141B2D]/12 text-[#141B2D]/70 hover:text-[#E5254F] hover:border-[#E5254F]/45 hover:bg-white hover:scale-105 shadow-[0_2px_10px_rgba(18,6,15,0.06)] flex items-center justify-center transition-all duration-200 cursor-pointer"
+                  className="group relative w-8 h-8 rounded-[9px] bg-white/95 backdrop-blur-md border border-[#e51a59]/25 text-[#1a1d2e] hover:text-[#e51a59] hover:border-[#e51a59] hover:bg-[#fde8ef]/40 hover:scale-105 shadow-[0_4px_14px_rgba(26,29,46,0.08)] flex items-center justify-center transition-all duration-200 cursor-pointer"
                 >
                   <CourseLineIcon iconId={course.iconId} className="w-3.5 h-3.5" />
-                  <span className="hidden sm:block pointer-events-none absolute -top-7 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded-[5px] bg-[#160812]/90 text-[#FDE9FF] text-[9.5px] font-medium uppercase tracking-[0.10em] whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 border border-[#F2A6BC]/20 shadow-sm">
+                  <span className="hidden sm:block pointer-events-none absolute -top-7 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded-[6px] bg-[#1a1d2e] text-white text-[9.5px] font-medium uppercase tracking-[0.10em] whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 border border-white/15 shadow-md">
                     {course.name}
                   </span>
                 </button>
