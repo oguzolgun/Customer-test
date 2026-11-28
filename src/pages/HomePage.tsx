@@ -19,8 +19,8 @@ import {
   ExternalLinkIcon,
 } from "../components/Icons";
 
-const PRIMARY = "#E5254F";
-const DARK = "#141B2D";
+const PRIMARY = "#e51a59";
+const DARK = "#1a1d2e";
 const SOFT_BG = "#f6f7fb";
 
 function AreaIcon({ type }: { type: string }) {
@@ -358,10 +358,10 @@ export function HomePage() {
           <section
             className="relative pt-5 pb-6 sm:pt-7 sm:pb-8 lg:pt-8 lg:pb-10 overflow-hidden"
             style={{
-              backgroundColor: "#FFF4F6",
+              backgroundColor: "#fff8f9",
               backgroundImage: `
-                radial-gradient(circle at 75% 50%, #FFF4F6 0%, #FAF0F4 45%, #F6F3EE 100%),
-                radial-gradient(rgba(20, 27, 45, 0.04) 1px, transparent 1px)
+                radial-gradient(circle at 75% 50%, #fff8f9 0%, #fde8ef 45%, #f6f7fb 100%),
+                radial-gradient(rgba(26, 29, 46, 0.04) 1px, transparent 1px)
               `,
               backgroundSize: "100% 100%, 24px 24px",
             }}
@@ -372,8 +372,8 @@ export function HomePage() {
                 {/* Left Text Column */}
                 <div className="lg:col-span-6 max-w-[560px] z-20 flex flex-col justify-center">
                   {/* Pill Badge */}
-                  <div className="inline-flex items-center gap-2 self-start bg-[#FDE3E9] text-[#E5254F] text-[11px] sm:text-xs font-medium px-3 sm:px-3.5 py-1.5 rounded-full mb-4 tracking-tight shadow-xs">
-                    <ShieldCheckIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#E5254F] shrink-0" />
+                  <div className="inline-flex items-center gap-2 self-start bg-[#fde8ef] text-[#e51a59] text-[11px] sm:text-xs font-medium px-3 sm:px-3.5 py-1.5 rounded-full mb-4 tracking-tight shadow-xs">
+                    <ShieldCheckIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#e51a59] shrink-0" />
                     <span>{copy.badge}</span>
                   </div>
 
@@ -421,7 +421,7 @@ export function HomePage() {
 
                     <Link
                       to={isEn ? "/it-courses/" : "/it-kurse/"}
-                      className="inline-flex items-center gap-2 border border-[#141B2D]/30 text-[#141B2D] font-medium px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm hover:border-[#141B2D]/60 hover:bg-[#141B2D]/5 transition-colors"
+                      className="inline-flex items-center gap-2 border border-[#1a1d2e]/30 text-[#1a1d2e] font-medium px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm hover:border-[#1a1d2e]/60 hover:bg-[#1a1d2e]/5 transition-colors"
                     >
                       <span>{copy.secondaryBtn}</span>
                     </Link>
@@ -431,7 +431,7 @@ export function HomePage() {
                   <div className="flex flex-wrap gap-y-2 gap-x-4 sm:gap-x-5 text-xs text-gray-600">
                     {copy.checklist.map((item, idx) => (
                       <span key={idx} className="inline-flex items-center gap-1.5 font-medium">
-                        <CheckCircleIcon className="w-4 h-4 text-[#E5254F] shrink-0" />
+                        <CheckCircleIcon className="w-4 h-4 text-[#e51a59] shrink-0" />
                         <span>{item}</span>
                       </span>
                     ))}
@@ -735,7 +735,7 @@ export function HomePage() {
                   <div>
                     {/* Step number node + step pill */}
                     <div className="flex items-center justify-between mb-4">
-                      <div className="w-11 h-11 rounded-2xl bg-[#141B2D] text-white flex items-center justify-center font-medium text-base shadow-sm group-hover:bg-[#e51a59] group-hover:scale-105 transition-all">
+                      <div className="w-11 h-11 rounded-2xl bg-[#1a1d2e] text-white flex items-center justify-center font-medium text-base shadow-sm group-hover:bg-[#e51a59] group-hover:scale-105 transition-all">
                         {step.num}
                       </div>
                       <span className="text-[10px] font-medium uppercase tracking-wider text-[#e51a59] bg-[#fde8ef] px-3 py-1 rounded-full">

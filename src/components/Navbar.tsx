@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import imgLogo from "@/imports/1440WLight-1/cdb5267869f41011e947a0d52b23ac56676c7902.png";
+import imgLogo from "../assets/clarusway-logo.png";
 import { useLanguage, normalizePath } from "@/context/LanguageContext";
 
 const PRIMARY = "#e51a59";

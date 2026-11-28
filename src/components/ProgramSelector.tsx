@@ -4,8 +4,8 @@ import { useLanguage } from "@/context/LanguageContext";
 import { trackGa4Event } from "@/components/SeoHead";
 
 const PRIMARY = "#e51a59";
-const SECONDARY = "#b52252";
-const CREAM = "#f8f5f1";
+const SECONDARY = "#c73a6a";
+const CREAM = "#f6f7fb";
 
 export interface CourseModule {
   id: string | number;

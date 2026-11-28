@@ -227,7 +227,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
   return (
     <section
-      className="py-12 sm:py-14 relative overflow-hidden bg-[#FAF9F7]"
+      className="py-12 sm:py-14 relative overflow-hidden bg-[#f6f7fb]"
       style={{
         background: "linear-gradient(180deg, #FBFBFA 0%, #FFFFFF 50%, #FAF8F6 100%)",
       }}
@@ -238,8 +238,8 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
             ===================================================================== */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FDE8EF]/80 backdrop-blur-xs border border-[#E51A59]/30 text-[#E51A59] text-xs font-medium tracking-wide uppercase mb-3">
-              <span className="w-2 h-2 rounded-full bg-[#E51A59] animate-pulse" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FDE8EF]/80 backdrop-blur-xs border border-[#e51a59]/30 text-[#e51a59] text-xs font-medium tracking-wide uppercase mb-3">
+              <span className="w-2 h-2 rounded-full bg-[#e51a59] animate-pulse" />
               <span>
                 {isEn ? "AZAV-Certified IT Academy" : "AZAV-Zertifizierter Bildungsträger"}
               </span>
@@ -259,7 +259,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           <div className="flex items-center gap-3 shrink-0">
             <Link
               to={isEn ? "/it-courses/" : "/it-kurse/"}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/90 backdrop-blur-md border border-slate-300 text-sm font-medium text-[#141B2D] hover:text-[#E51A59] hover:border-[#E51A59]/50 shadow-xs active:scale-[0.98] transition-all group"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/90 backdrop-blur-md border border-slate-300 text-sm font-medium text-[#1a1d2e] hover:text-[#e51a59] hover:border-[#e51a59]/50 shadow-xs active:scale-[0.98] transition-all group"
             >
               <span>{isEn ? "Compare all IT courses" : "Alle IT-Kurse vergleichen"}</span>
               <ArrowRightIcon className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -273,10 +273,10 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
             ===================================================================== */}
         <div className="grid md:grid-cols-2 gap-6 lg:gap-8 mb-12">
           {/* OPTION 1: LIGHT / WHITE CARD */}
-          <div className="bg-white/90 backdrop-blur-md rounded-2xl p-5 sm:p-9 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(20,27,45,0.06)] flex flex-col justify-between hover:border-[#141B2D]/40 transition-all duration-300 group">
+          <div className="bg-white/90 backdrop-blur-md rounded-2xl p-5 sm:p-9 border border-slate-200/90 shadow-[0_4px_20px_-4px_rgba(20,27,45,0.06)] flex flex-col justify-between hover:border-[#1a1d2e]/40 transition-all duration-300 group">
             <div>
               {/* Option 1 Badge (Dark Navy on White) */}
-              <div className="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-[#141B2D] text-white text-xs font-medium uppercase tracking-wider mb-5 shadow-xs">
+              <div className="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-[#1a1d2e] text-white text-xs font-medium uppercase tracking-wider mb-5 shadow-xs">
                 {isEn ? "Option 1 · Career Track" : "Option 1 · IT-Weiterbildung"}
               </div>
 
@@ -294,19 +294,19 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
               <div className="grid grid-cols-1 min-[375px]:grid-cols-2 gap-2.5 sm:gap-3 mb-7 sm:mb-8 text-xs font-medium text-slate-700">
                 <div className="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50/90 backdrop-blur-xs border border-slate-200/80">
-                  <CheckCircleIcon className="w-4 h-4 text-[#E51A59] shrink-0" />
+                  <CheckCircleIcon className="w-4 h-4 text-[#e51a59] shrink-0" />
                   <span>{isEn ? "0 € Tuition (BGS)" : "0 € Kosten mit BGS"}</span>
                 </div>
                 <div className="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50/90 backdrop-blur-xs border border-slate-200/80">
-                  <CheckCircleIcon className="w-4 h-4 text-[#E51A59] shrink-0" />
+                  <CheckCircleIcon className="w-4 h-4 text-[#e51a59] shrink-0" />
                   <span>{isEn ? "Live online instruction" : "100 % Live-Online"}</span>
                 </div>
                 <div className="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50/90 backdrop-blur-xs border border-slate-200/80">
-                  <CheckCircleIcon className="w-4 h-4 text-[#E51A59] shrink-0" />
+                  <CheckCircleIcon className="w-4 h-4 text-[#e51a59] shrink-0" />
                   <span>{isEn ? "Max. 15 per class" : "Max. 15 pro Klasse"}</span>
                 </div>
                 <div className="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50/90 backdrop-blur-xs border border-slate-200/80">
-                  <CheckCircleIcon className="w-4 h-4 text-[#E51A59] shrink-0" />
+                  <CheckCircleIcon className="w-4 h-4 text-[#e51a59] shrink-0" />
                   <span>{isEn ? "DE · EN · TR Cohorts" : "DE · EN · TR Klassen"}</span>
                 </div>
               </div>
@@ -315,7 +315,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
             {/* Button Option 1: Outlined Button with Dark Navy Border (Exact Image 2 Style) */}
             <a
               href="#career-tracks"
-              className="w-full py-3.5 px-6 rounded-xl border border-[#141B2D]/35 text-[#141B2D] font-medium text-sm hover:bg-[#141B2D] hover:border-[#141B2D] hover:text-white transition-all duration-200 text-center flex items-center justify-center gap-2 shadow-xs active:scale-[0.98]"
+              className="w-full py-3.5 px-6 rounded-xl border border-[#1a1d2e]/35 text-[#1a1d2e] font-medium text-sm hover:bg-[#1a1d2e] hover:border-[#1a1d2e] hover:text-white transition-all duration-200 text-center flex items-center justify-center gap-2 shadow-xs active:scale-[0.98]"
             >
               <span>{isEn ? "Explore 6 IT Career Tracks" : "Zu den 6 Fachbereichen"}</span>
               <ArrowRightIcon className="w-4 h-4" />
@@ -323,7 +323,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           </div>
 
           {/* OPTION 2: OPPOSITE / MAGENTA CARD (RICH GLASSMORPHISM) */}
-          <div className="bg-[#E51A59] rounded-2xl p-5 sm:p-9 text-white shadow-[0_12px_32px_-6px_rgba(229,26,89,0.35)] flex flex-col justify-between transition-all duration-300 relative overflow-hidden group">
+          <div className="bg-[#e51a59] rounded-2xl p-5 sm:p-9 text-white shadow-[0_12px_32px_-6px_rgba(229,26,89,0.35)] flex flex-col justify-between transition-all duration-300 relative overflow-hidden group">
             {/* Ambient frosted glass light sheen */}
             <div
               className="absolute -right-16 -bottom-16 w-64 h-64 rounded-full bg-white/15 blur-2xl pointer-events-none"
@@ -336,7 +336,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
             <div className="relative z-10">
               {/* Option 2 Badge (Frosted White on Magenta - Exact Image 2 Style) */}
-              <div className="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-white/95 backdrop-blur-md text-[#E51A59] text-xs font-medium uppercase tracking-wider mb-5 shadow-xs border border-white/40">
+              <div className="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-white/95 backdrop-blur-md text-[#e51a59] text-xs font-medium uppercase tracking-wider mb-5 shadow-xs border border-white/40">
                 {isEn ? "Option 2 · Free Orientation" : "Option 2 · IT-Orientierung"}
               </div>
 
@@ -376,7 +376,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
             {/* Button Option 2: Solid White Button with Magenta Text (Exact Image 2 Style) */}
             <Link
               to={isEn ? "/it-orientation-course/" : "/it-orientierungskurs/"}
-              className="relative z-10 w-full py-3.5 px-6 rounded-xl bg-white text-[#E51A59] font-medium text-sm hover:bg-slate-50 transition-all duration-200 text-center flex items-center justify-center gap-2 shadow-md active:scale-[0.98]"
+              className="relative z-10 w-full py-3.5 px-6 rounded-xl bg-white text-[#e51a59] font-medium text-sm hover:bg-slate-50 transition-all duration-200 text-center flex items-center justify-center gap-2 shadow-md active:scale-[0.98]"
             >
               <span>
                 {isEn
@@ -396,7 +396,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
         <div id="career-tracks" className="pt-6 mb-8">
           <div className="flex flex-col gap-4 mb-6">
             <div>
-              <span className="text-xs font-medium text-[#E51A59] uppercase tracking-wider block mb-1">
+              <span className="text-xs font-medium text-[#e51a59] uppercase tracking-wider block mb-1">
                 {isEn ? "Full & Modular Programs" : "Gesamt- & Modulprogramme"}
               </span>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e]">
@@ -414,7 +414,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
                     onClick={() => setActiveCategory(cat.id)}
                     className={`inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-medium transition-all duration-200 shrink-0 cursor-pointer active:scale-[0.98] outline-none focus:outline-none ${
                       isActive
-                        ? "bg-[#141B2D] text-white shadow-xs"
+                        ? "bg-[#1a1d2e] text-white shadow-xs"
                         : "bg-white/80 backdrop-blur-md text-slate-600 hover:text-slate-900 border border-slate-200/90 hover:border-slate-300 hover:bg-white"
                     }`}
                     type="button"
@@ -445,10 +445,10 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           {displayedCourses.map((course) => (
             <article
               key={course.id}
-              className="group relative bg-white hover:bg-[#E51A59] rounded-2xl border border-slate-300/80 hover:border-transparent p-5 sm:p-7 flex flex-col justify-between shadow-[0_2px_12px_rgba(20,27,45,0.04)] hover:shadow-[0_20px_40px_-8px_rgba(229,26,89,0.38)] hover:-translate-y-2 transition-all duration-300 ease-out overflow-hidden"
+              className="group relative bg-white hover:bg-[#e51a59] rounded-2xl border border-slate-300/80 hover:border-transparent p-5 sm:p-7 flex flex-col justify-between shadow-[0_2px_12px_rgba(20,27,45,0.04)] hover:shadow-[0_20px_40px_-8px_rgba(229,26,89,0.38)] hover:-translate-y-2 transition-all duration-300 ease-out overflow-hidden"
             >
               {/* Top Magenta Accent Line (fades on hover as whole card blooms into magenta) */}
-              <div className="absolute top-0 left-0 right-0 h-1 bg-[#E51A59] group-hover:opacity-0 transition-opacity duration-300" />
+              <div className="absolute top-0 left-0 right-0 h-1 bg-[#e51a59] group-hover:opacity-0 transition-opacity duration-300" />
 
               {/* Glass Frosted Sheen Overlay on Hover */}
               <div
@@ -460,15 +460,15 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
                 {/* Top Row: Icon Box (Glass on hover) + Funding Badge (White pill on hover) */}
                 <div className="flex items-center justify-between gap-3 mb-4">
                   {/* Icon Box: Soft Rose in resting -> Frosted Glass in hover */}
-                  <div className="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-[#FDE8EF] border border-[#E51A59]/20 text-[#E51A59] shadow-xs transition-all duration-300 group-hover:bg-white/20 group-hover:border-white/30 group-hover:text-white group-hover:backdrop-blur-md group-hover:scale-105">
+                  <div className="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-[#FDE8EF] border border-[#e51a59]/20 text-[#e51a59] shadow-xs transition-all duration-300 group-hover:bg-white/20 group-hover:border-white/30 group-hover:text-white group-hover:backdrop-blur-md group-hover:scale-105">
                     <CourseIcon type={course.iconType} />
                   </div>
 
                   {/* Funding Badge: Soft Rose in resting -> Solid White pill in hover (Option 2 style) */}
-                  <span className="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-medium bg-[#FDE8EF] text-[#E51A59] border border-[#E51A59]/30 shadow-xs transition-all duration-300 group-hover:bg-white group-hover:text-[#E51A59] group-hover:border-transparent">
+                  <span className="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-medium bg-[#FDE8EF] text-[#e51a59] border border-[#e51a59]/30 shadow-xs transition-all duration-300 group-hover:bg-white group-hover:text-[#e51a59] group-hover:border-transparent">
                     <span className="relative flex h-2 w-2 mr-1.5">
-                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#E51A59] opacity-75" />
-                      <span className="relative inline-flex rounded-full h-2 w-2 bg-[#E51A59]" />
+                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#e51a59] opacity-75" />
+                      <span className="relative inline-flex rounded-full h-2 w-2 bg-[#e51a59]" />
                     </span>
                     <span>
                       {isEn ? "100% Funded (BGS)" : "100 % Bildungsgutschein"}
@@ -478,7 +478,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
                 {/* Domain Badge: Dark Navy in resting -> Frosted Glass Pill in hover */}
                 <div className="mb-2.5">
-                  <span className="inline-block text-[11px] font-medium px-2.5 py-0.5 rounded-md bg-[#141B2D] text-white transition-all duration-300 group-hover:bg-white/20 group-hover:text-white group-hover:border group-hover:border-white/30 group-hover:backdrop-blur-md">
+                  <span className="inline-block text-[11px] font-medium px-2.5 py-0.5 rounded-md bg-[#1a1d2e] text-white transition-all duration-300 group-hover:bg-white/20 group-hover:text-white group-hover:border group-hover:border-white/30 group-hover:backdrop-blur-md">
                     {course.badge}
                   </span>
                 </div>
@@ -497,7 +497,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
                 {/* Milestone / Capstone Box: Slate in resting -> RICH FROSTED GLASS in hover */}
                 <div className="mb-5 p-3 rounded-xl bg-slate-50/90 border border-slate-200/80 text-slate-800 flex items-start gap-2.5 transition-all duration-300 group-hover:bg-white/15 group-hover:border-white/25 group-hover:text-white group-hover:backdrop-blur-md group-hover:shadow-xs">
-                  <AwardIcon className="w-4 h-4 text-[#E51A59] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-white" />
+                  <AwardIcon className="w-4 h-4 text-[#e51a59] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-white" />
                   <p className="text-xs font-medium leading-tight">
                     {course.milestone}
                   </p>
@@ -532,7 +532,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
                 {/* CTA Button: Dark Navy in resting -> Pure Solid White Button with Magenta Text on Hover (Option 2 style!) */}
                 <Link
                   to={course.to}
-                  className="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-[#141B2D] text-white text-xs font-medium shadow-sm transition-all duration-300 group-hover:bg-white group-hover:text-[#E51A59] group-hover:shadow-md group/btn active:scale-[0.98]"
+                  className="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-[#1a1d2e] text-white text-xs font-medium shadow-sm transition-all duration-300 group-hover:bg-white group-hover:text-[#e51a59] group-hover:shadow-md group/btn active:scale-[0.98]"
                 >
                   <span>{course.linkText}</span>
                   <ArrowRightIcon className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />

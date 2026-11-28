@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import imgLogo from "@/imports/1440WLight-1/cdb5267869f41011e947a0d52b23ac56676c7902.png";
+import imgLogo from "../assets/clarusway-logo.png";
 import { useLanguage } from "@/context/LanguageContext";
 import { MapPinIcon, MailIcon, PhoneIcon } from "@/components/Icons";
 

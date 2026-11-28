@@ -96,7 +96,7 @@ export function ModularPathHeroVisual({
 
   return (
     <div
-      className={`relative overflow-hidden rounded-[22px] sm:rounded-[28px] bg-[#14151f] p-5 text-white shadow-[0_40px_90px_-40px_rgba(16,24,40,0.6)] sm:p-8 border border-white/10 ${className}`}
+      className={`relative overflow-hidden rounded-[22px] sm:rounded-[28px] bg-[#1a1d2e] p-5 text-white shadow-[0_40px_90px_-40px_rgba(16,24,40,0.6)] sm:p-8 border border-white/10 ${className}`}
       style={{ fontFamily: "'Inter', -apple-system, sans-serif" }}
     >
       <style>{`
@@ -127,7 +127,7 @@ export function ModularPathHeroVisual({
           <div>
             <p
               className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.24em] font-medium"
-              style={{ color: "#e0154b" }}
+              style={{ color: "#e51a59" }}
             >
               <span className="relative flex h-1.5 w-1.5">
                 <span
@@ -136,7 +136,7 @@ export function ModularPathHeroVisual({
                 />
                 <span
                   className="relative inline-flex h-1.5 w-1.5 rounded-full"
-                  style={{ background: "#e0154b" }}
+                  style={{ background: "#e51a59" }}
                 />
               </span>
               {strings.eyebrow}
@@ -154,7 +154,7 @@ export function ModularPathHeroVisual({
             aria-label={isPaused ? strings.play : strings.pause}
             title={isPaused ? strings.play : strings.pause}
             onClick={() => setIsPaused((prev) => !prev)}
-            className="mt-1 grid h-9 w-9 shrink-0 place-items-center rounded-full border border-white/15 bg-white/5 text-white/70 transition hover:border-[#e0154b]/60 hover:text-white cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#e0154b]/50"
+            className="mt-1 grid h-9 w-9 shrink-0 place-items-center rounded-full border border-white/15 bg-white/5 text-white/70 transition hover:border-[#e51a59]/60 hover:text-white cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#e51a59]/50"
           >
             {isPaused ? (
               <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="currentColor">
@@ -199,7 +199,7 @@ export function ModularPathHeroVisual({
           >
             <defs>
               <linearGradient id="cwmpGradient" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stopColor="#E11456" />
+                <stop offset="0%" stopColor="#e51a59" />
                 <stop offset="100%" stopColor="#FF8FB0" />
               </linearGradient>
             </defs>
@@ -242,7 +242,7 @@ export function ModularPathHeroVisual({
                 aria-pressed={isActive}
                 aria-label={mod?.title || `Module ${idx + 1}`}
                 onClick={() => handleSelectModule(idx)}
-                className="absolute -translate-x-1/2 -translate-y-1/2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#e0154b] focus-visible:ring-offset-4 focus-visible:ring-offset-[#14151f] cursor-pointer"
+                className="absolute -translate-x-1/2 -translate-y-1/2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#e51a59] focus-visible:ring-offset-4 focus-visible:ring-offset-[#1a1d2e] cursor-pointer"
                 style={{ left: `${pt.x}%`, top: `${pt.y}%` }}
               >
                 {isActive && (
@@ -254,9 +254,9 @@ export function ModularPathHeroVisual({
                 <span
                   className={`relative grid h-10 w-10 place-items-center rounded-full border font-mono text-xs transition-all duration-300 ${
                     isActive
-                      ? "border-[#e0154b] bg-[#e0154b] text-white shadow-[0_0_28px_rgba(225,20,86,0.55)] scale-105"
+                      ? "border-[#e51a59] bg-[#e51a59] text-white shadow-[0_0_28px_rgba(225,20,86,0.55)] scale-105"
                       : isCompleted
-                      ? "border-[#e0154b]/50 bg-[#e0154b]/15 text-white"
+                      ? "border-[#e51a59]/50 bg-[#e51a59]/15 text-white"
                       : "border-white/15 bg-white/5 text-white/45 hover:border-white/30 hover:text-white/80"
                   }`}
                 >
@@ -287,7 +287,7 @@ export function ModularPathHeroVisual({
               <div>
                 <p
                   className="font-mono text-[10px] uppercase tracking-[0.2em] font-medium"
-                  style={{ color: "#e0154b" }}
+                  style={{ color: "#e51a59" }}
                 >
                   {activeModule?.eyebrow}
                 </p>
@@ -332,7 +332,7 @@ export function ModularPathHeroVisual({
               strokeLinecap="round"
               strokeLinejoin="round"
               className="mt-0.5 h-3 w-3 shrink-0"
-              style={{ color: "#e0154b" }}
+              style={{ color: "#e51a59" }}
               aria-hidden="true"
             >
               <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />

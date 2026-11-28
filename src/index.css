@@ -3,6 +3,11 @@
 @layer base {
   :root {
     interpolate-size: allow-keywords;
+    --color-primary: #e51a59;
+    --color-secondary: #c73a6a;
+    --color-dark: #1a1d2e;
+    --color-soft-bg: #f6f7fb;
+    --color-soft-pink: #fde8ef;
   }
 
   html,
@@ -11,6 +16,9 @@
     height: 100%;
     overflow-x: clip;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--color-dark);
+    line-height: 1.5;
+    overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }

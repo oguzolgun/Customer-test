@@ -371,7 +371,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               </div>
             ) : (
               <div className="w-full max-w-[440px]">
-                <div className="w-full rounded-2xl overflow-hidden shadow-2xl border border-gray-800 bg-[#1e1e2e] p-6 text-white">
+                <div className="w-full rounded-2xl overflow-hidden shadow-2xl border border-gray-800 bg-[#1a1d2e] p-6 text-white">
                   <div className="flex items-center gap-2 mb-5">
                     <span className="w-3 h-3 rounded-full bg-red-500" />
                     <span className="w-3 h-3 rounded-full bg-yellow-400" />
@@ -1051,7 +1051,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                 </dl>
               </div>
 
-              <div className="lg:col-span-4 bg-[#FFF8FA] border-t lg:border-t-0 lg:border-l border-gray-100 p-6 sm:p-7 flex flex-col justify-center">
+              <div className="lg:col-span-4 bg-[#fff8f9] border-t lg:border-t-0 lg:border-l border-gray-100 p-6 sm:p-7 flex flex-col justify-center">
                 <p className="text-xs font-medium uppercase tracking-wider text-[#e51a59] mb-1.5">
                   {lang === "en" ? "Personal Advisory" : "Persönliche Beratung"}
                 </p>
@@ -1573,7 +1573,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                 <div>
                   <span
                     className="text-xs font-medium px-3 py-1 rounded-full self-start inline-block mb-3"
-                    style={{ background: "#fff0f4", color: PRIMARY }}
+                    style={{ background: "#fde8ef", color: PRIMARY }}
                   >
                     {rc.badge}
                   </span>
