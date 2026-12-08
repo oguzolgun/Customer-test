@@ -341,7 +341,7 @@ export function CoursesHubPage() {
     ? [
         {
           q: "Which IT course is suitable for beginners?",
-          a: "All main Clarusway programs (AI Engineering, Full Stack Development, Cyber Security, AWS & DevOps, and SDET) start at Module 1 with zero technical or programming experience required. If you are undecided which field suits you best, the 4-week IT Orientation Course is the ideal starting point.",
+          a: "All main Clarusway programs (AI Engineering, Full Stack Development, Cyber Security, AWS & DevOps, and SDET) start at Module 1 with zero technical or programming experience required. If you are undecided which field suits you best, the 5-week IT Orientation Course is the ideal starting point.",
         },
         {
           q: "Can I book multiple modules individually?",
@@ -367,7 +367,7 @@ export function CoursesHubPage() {
     : [
         {
           q: "Welcher IT-Kurs ist für Anfänger geeignet?",
-          a: "Alle Hauptweiterbildungen bei Clarusway (AI Engineering, Full Stack Entwicklung, Cyber Security, AWS & DevOps und SDET) starten in Modul 1 ohne vorausgesetzte Programmier- oder IT-Kenntnisse. Wer noch unsicher ist, welcher Bereich am besten passt, startet im 4-wöchigen IT-Orientierungskurs.",
+          a: "Alle Hauptweiterbildungen bei Clarusway (AI Engineering, Full Stack Entwicklung, Cyber Security, AWS & DevOps und SDET) starten in Modul 1 ohne vorausgesetzte Programmier- oder IT-Kenntnisse. Wer noch unsicher ist, welcher Bereich am besten passt, startet im 5-wöchigen IT-Orientierungskurs.",
         },
         {
           q: "Kann ich mehrere Module einzeln buchen?",
