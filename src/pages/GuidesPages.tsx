@@ -25,7 +25,7 @@ export function GuidesHubPage() {
   const isEn = lang === "en";
   const currentPath = isEn ? "/guides/" : "/ratgeber/";
   const guidesMap = isEn ? EN_GUIDES : DE_GUIDES;
-  const allGuides = Object.values(guidesMap);
+  const allGuides = Array.from(new Map(Object.values(guidesMap).map((g) => [g.slug, g])).values());
 
   // Group guides by cluster using modern Object.groupBy
   const clusters = Object.groupBy(allGuides, (g) => g.cluster) as Record<string, GuideArticleData[]>;
@@ -427,11 +427,11 @@ export function GuideArticlePage() {
                     </span>
                   </div>
 
-                  <h3 className="text-2xl sm:text-3xl font-medium tracking-tight mb-3 text-white leading-snug">
+                  <p className="font-heading text-2xl sm:text-3xl font-medium tracking-tight mb-3 text-white leading-snug">
                     <Link to={article.ctaCourseTo} className="hover:text-[#f472b6] transition-colors">
                       {article.ctaCourseTitle}
                     </Link>
-                  </h3>
+                  </p>
 
                   <p className="text-gray-300 text-sm sm:text-base leading-relaxed mb-6 max-w-2xl">
                     {article.ctaCourseDesc}
@@ -466,7 +466,7 @@ export function GuideArticlePage() {
                     FAQ
                   </span>
                   <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-2.5">
-                    {isEn ? "Frequently asked questions" : "Häufige Fragen zum Thema"}
+                    {isEn ? `Frequently asked questions on ${article.cluster}` : `Häufige Fragen zu ${article.cluster}`}
                   </h2>
                   <p className="text-gray-500 text-sm leading-relaxed">
                     {isEn
@@ -516,11 +516,11 @@ export function GuideArticlePage() {
                 {/* Direct Consultation Help Strip */}
                 <div className="mt-8 p-5 sm:p-6 rounded-2xl bg-[#f6f7fb] border border-gray-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div>
-                    <h4 className="text-sm font-medium text-[#1a1d2e] mb-1">
+                    <p className="font-heading text-sm font-medium text-[#1a1d2e] mb-1">
                       {isEn
                         ? "Still have questions about your career transition?"
                         : "Noch Fragen zum Quereinstieg oder zur Förderung?"}
-                    </h4>
+                    </p>
                     <p className="text-xs text-gray-500 leading-relaxed">
                       {isEn
                         ? "Our education team is happy to review your Bildungsgutschein eligibility personally."
@@ -579,9 +579,9 @@ export function GuideArticlePage() {
                   <ShieldCheckIcon className="w-3.5 h-3.5" />
                   <span>{isEn ? "100% Bildungsgutschein" : "100 % Bildungsgutschein"}</span>
                 </span>
-                <h3 className="text-lg font-medium mb-2 leading-snug">
+                <p className="font-heading text-lg font-medium mb-2 leading-snug">
                   {article.ctaCourseTitle}
-                </h3>
+                </p>
                 <p className="text-xs text-gray-300 leading-relaxed mb-5">
                   {article.ctaCourseDesc}
                 </p>
@@ -608,9 +608,9 @@ export function GuideArticlePage() {
           {/* Component B17: Related Cluster Guides (Full Site Width) */}
           {relatedArticles.length > 0 && (
             <div className="mt-14 pt-10 border-t border-gray-200">
-              <h2 className="text-xl sm:text-2xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-6">
+              <p className="font-heading text-xl sm:text-2xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-6">
                 {isEn ? "Related guides" : "Weitere passende Ratgeber"}
-              </h2>
+              </p>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {relatedArticles.map((rel) => {
                   const relUrl = isEn ? `/guides/${rel.slug}/` : `/ratgeber/${rel.slug}/`;
@@ -624,11 +624,11 @@ export function GuideArticlePage() {
                         <span className="text-[11px] font-medium text-[#e51a59] block mb-1.5">
                           {rel.badge}
                         </span>
-                        <h3 className="text-sm sm:text-base font-medium text-[#1a1d2e] mb-3">
+                        <p className="font-heading text-sm sm:text-base font-medium text-[#1a1d2e] mb-3">
                           <Link to={relUrl} className="hover:text-[#e51a59]">
                             {rel.h1}
                           </Link>
-                        </h3>
+                        </p>
                       </div>
                       <Link
                         to={relUrl}

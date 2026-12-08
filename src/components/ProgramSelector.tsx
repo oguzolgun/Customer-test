@@ -161,12 +161,12 @@ function ProgramDetail({
 
           <div className="flex items-start justify-between gap-3 flex-wrap">
             <div className="flex-1 min-w-0">
-              <h3 className="text-white font-medium tracking-[-0.015em] text-base md:text-lg leading-snug">
+              <p className="font-heading text-white font-medium tracking-[-0.015em] text-base md:text-lg leading-snug">
                 {program.title}
                 {program.subtitle && (
                   <span className="font-normal text-white/85"> — {program.subtitle}</span>
                 )}
-              </h3>
+              </p>
               <p className="text-white/85 text-xs mt-2 leading-relaxed">{program.description}</p>
             </div>
             <div className="text-right flex-shrink-0">
@@ -742,9 +742,9 @@ export default function ProgramSelector({
       {directEntry && (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
           <div className="rounded-2xl bg-white border border-gray-200/80 p-6 md:p-7 shadow-sm">
-            <h3 className="font-medium tracking-[-0.015em] text-lg md:text-xl text-[#1a1d2e] mb-4">
+            <p className="font-heading font-medium tracking-[-0.015em] text-lg md:text-xl text-[#1a1d2e] mb-4">
               {directEntry.heading}
-            </h3>
+            </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {directEntry.items.map((item) => (
                 <div

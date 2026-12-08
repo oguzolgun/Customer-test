@@ -140,7 +140,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       "Werde in 3 Modulen zum AI Engineer: Datenanalyse, Data Science & Machine Learning, Agentic AI. Förderfähig mit Bildungsgutschein. Jetzt beraten lassen.",
     breadcrumbLabel: "AI Engineer Weiterbildung",
     eyebrow: "Programm AI Engineering",
-    h1: "AI Engineer Weiterbildung von Data Analytics bis Agentic AI",
+    h1: "AI Engineer Weiterbildung, von Data Analytics bis Agentic AI",
     heroIntro:
       "Die AI Engineer Weiterbildung bei Clarusway ist ein 32-wöchiges Live-Online-Programm in drei aufeinander aufbauenden Modulen: von Datenanalyse und Business Intelligence über Data Science und Machine Learning bis zu produktiven KI-Systemen und Agentic AI. AZAV-zertifiziert und zu 100 % über einen Bildungsgutschein förderfähig.",
     heroSubnote:
@@ -424,7 +424,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         title: "Data Analyst",
         desc: "Bereitet Geschäftsdaten mit Python und SQL auf, erstellt interaktive Power-BI- und Tableau-Dashboards und beantwortet Fachfragen.",
         guideLabel: "Was macht ein Data Analyst?",
-        guideUrl: "/ratgeber/data-analyst-werden/",
+        guideUrl: "/ratgeber/data-analyst/",
       },
       {
         title: "Machine Learning Engineer",
@@ -453,13 +453,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         title: "Data Analyst werden: Aufgaben, Fähigkeiten und Quereinstieg",
         badge: "Berufsratgeber",
         desc: "Schritt-für-Schritt-Leitfaden für den Einstieg in die Datenanalyse und Business Intelligence.",
-        to: "/ratgeber/data-analyst-werden/",
-      },
-      {
-        title: "RAG einfach erklärt: Retrieval-Augmented Generation",
-        badge: "Fachartikel",
-        desc: "Wie Unternehmen Sprachmodelle mit eigenen Wissensdatenbanken verbinden, um Halluzinationen zu vermeiden.",
-        to: "/ratgeber/rag-einfach-erklaert/",
+        to: "/ratgeber/data-analyst/",
       },
     ],
     whyH2: "Warum Clarusway für die AI Engineer Weiterbildung?",
@@ -581,12 +575,12 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     slugDe: "/it-kurse/full-stack-entwickler-weiterbildung/",
     slugEn: "/it-courses/full-stack-developer/",
     pdfFileName: "clarusway-full-stack-entwickler-weiterbildung-lehrplan.pdf",
-    metaTitle: "Full Stack Entwickler Weiterbildung mit KI | Clarusway",
+    metaTitle: "Softwareentwickler Weiterbildung, Full Stack mit KI | Clarusway",
     metaDescription:
       "Lerne React, TypeScript, Next.js und Node.js mit Cursor, Claude Code und Copilot. Weiterbildung zum Full-Stack-Entwickler, förderfähig mit Bildungsgutschein.",
     breadcrumbLabel: "Full Stack Entwickler Weiterbildung",
     eyebrow: "Programm: AI-Assisted Full Stack Development",
-    h1: "Full Stack Entwickler Weiterbildung mit KI-gestützten Workflows",
+    h1: "Softwareentwickler Weiterbildung in Full Stack Webentwicklung mit KI",
     heroIntro:
       "Die Full Stack Entwickler Weiterbildung bei Clarusway ist ein praxisnahes Live-Online-Programm, in dem du moderne Webanwendungen mit React, TypeScript, Next.js, Node.js und Datenbanken entwickelst — vom ersten Tag an unterstützt durch professionelle KI-Coding-Tools wie Cursor, Claude Code und GitHub Copilot. AZAV-zertifiziert und zu 100 % mit Bildungsgutschein förderbar.",
     heroSubnote:
@@ -863,13 +857,13 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         title: "Frontend-Entwickler",
         desc: "Entwickelt schnelle, barrierefreie und interaktive Web-Interfaces mit TypeScript, React und modernen Design-Systemen.",
         guideLabel: "Ratgeber: Frontend vs. Backend",
-        guideUrl: "/ratgeber/frontend-vs-backend/",
+        guideUrl: "/ratgeber/frontend-vs-backend-vs-full-stack/",
       },
       {
         title: "Backend-Entwickler",
         desc: "Entwirft skalierbare APIs, Datenbankschemata, Authentifizierung und Container-Deployments mit Node.js, Prisma und Docker.",
-        guideLabel: "Ratgeber: KI in der Softwareentwicklung",
-        guideUrl: "/ratgeber/ki-in-der-softwareentwicklung/",
+        guideLabel: "Ratgeber: Full Stack Entwickler",
+        guideUrl: "/ratgeber/full-stack-entwickler/",
       },
     ],
     clusterH2: "Ratgeber zum Thema",
@@ -883,22 +877,10 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         to: "/ratgeber/full-stack-entwickler/",
       },
       {
-        title: "KI in der Softwareentwicklung: Wie sich der Beruf verändert",
-        badge: "Technologie-Ratgeber",
-        desc: "Warum KI-Assistenten Entwickler nicht ersetzen, sondern produktiver machen — und worauf Arbeitgeber achten.",
-        to: "/ratgeber/ki-in-der-softwareentwicklung/",
-      },
-      {
-        title: "Cursor, GitHub Copilot und Claude Code im Vergleich",
-        badge: "Tool-Vergleich",
-        desc: "Welches KI-Coding-Tool sich für welche Entwicklungsaufgabe am besten eignet.",
-        to: "/ratgeber/cursor-copilot-claude-code/",
-      },
-      {
         title: "Frontend vs. Backend: Welcher Entwicklungspfad passt zu dir?",
         badge: "Entscheidungshilfe",
         desc: "Technologien, Arbeitsalltag und Jobchancen von Frontend, Backend und Full Stack im direkten Vergleich.",
-        to: "/ratgeber/frontend-vs-backend/",
+        to: "/ratgeber/frontend-vs-backend-vs-full-stack/",
       },
     ],
     whyH2: "Warum Clarusway für die Full Stack Entwickler Weiterbildung?",
@@ -1279,12 +1261,6 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         desc: "Wie SIEM-Systeme wie Splunk und ELK Sicherheitsdaten in Echtzeit korrelieren.",
         to: "/ratgeber/was-ist-ein-siem/",
       },
-      {
-        title: "SOC Analyst: Aufgaben, Zertifizierungen & Karriere",
-        badge: "Berufsratgeber",
-        desc: "Aufgaben im Security Operations Center, gefragte Zertifizierungen und der Quereinstieg in die IT-Sicherheit.",
-        to: "/ratgeber/soc-analyst-aufgaben/",
-      },
     ],
     whyH2: "Warum Clarusway für die Cyber Security Weiterbildung?",
     whyIntro:
@@ -1376,12 +1352,12 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     slugDe: "/it-kurse/aws-devops-weiterbildung/",
     slugEn: "/it-courses/devops-aws/",
     pdfFileName: "clarusway-aws-devops-weiterbildung-lehrplan.pdf",
-    metaTitle: "AWS & DevOps Engineering Weiterbildung – KI-gestützt | Clarusway",
+    metaTitle: "AWS & DevOps Engineering Weiterbildung, KI-gestützt | Clarusway",
     metaDescription:
       "Mit IT Grundlagen mit Python in 3 KI-gestützten Modulen zum AWS Cloud & DevOps Engineer (inkl. Azure Grundlagen & Amazon Q). 100 % mit Bildungsgutschein.",
     breadcrumbLabel: "AWS & DevOps Engineering – KI-gestützt",
     eyebrow: "Programm AWS & DevOps Engineering – KI-gestützt",
-    h1: "AWS & DevOps Engineering Weiterbildung – KI-gestützt",
+    h1: "AWS & DevOps Engineering Weiterbildung, KI-gestützt",
     heroIntro:
       "Die Weiterbildung AWS & DevOps Engineering – KI-gestützt qualifiziert dich von den IT Grundlagen mit Python über drei spezialisierte Module (AWS Cloud Engineer, DevOps Engineering und Azure Grundlagen – jeweils KI-gestützt) zum gefragten Cloud- & DevOps-Profi. AZAV-zertifiziert und zu 100 % mit Bildungsgutschein förderbar.",
     heroSubnote:
@@ -1452,7 +1428,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       {
         id: 1,
         label: "Modul 1",
-        title: "AWS Cloud Engineer – KI-gestützt",
+        title: "AWS Cloud Engineer, KI-gestützt",
         duration: "3 Monate",
         color: PRIMARY,
         prerequisite: "IT Grundlagen mit Python oder entsprechende Basis-Kenntnisse.",
@@ -1474,7 +1450,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       {
         id: 2,
         label: "Modul 2",
-        title: "DevOps Engineering – KI-gestützt",
+        title: "DevOps Engineering, KI-gestützt",
         duration: "3 Monate",
         color: SECONDARY,
         prerequisite: "Modul 1 oder fundierte Cloud- und Linux-Grundkenntnisse.",
@@ -1493,7 +1469,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       {
         id: 3,
         label: "Modul 3",
-        title: "Azure Grundlagen – KI-gestützt",
+        title: "Azure Grundlagen, KI-gestützt",
         duration: "2 Monate",
         color: ACCENT,
         prerequisite: "Cloud-Grundverständnis (empfohlen nach Modul 1 oder 2).",
@@ -1783,7 +1759,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       "SDET Weiterbildung in Testautomatisierung & QA Engineering: Java, Selenium, Cypress, API-Testing und CI/CD. AZAV-zertifiziert, 100 % mit Bildungsgutschein.",
     breadcrumbLabel: "SDET Weiterbildung",
     eyebrow: "Programm SDET",
-    h1: "SDET Weiterbildung zum Software Development Engineer in Test",
+    h1: "SDET Weiterbildung für Software Tester und Testautomatisierung",
     heroIntro:
       "Die SDET Weiterbildung bei Clarusway bildet dich im Live-Online-Unterricht zum Software Development Engineer in Test und Test Automation Engineer aus. Du lernst Java, SQL, Selenium, Cypress, API-Testing und CI/CD-Pipelines von Grund auf — AZAV-zertifiziert und zu 100 % über einen Bildungsgutschein förderfähig.",
     heroSubnote:
@@ -1922,8 +1898,8 @@ title: "Zukunftssichere Nachfrage",
       {
         title: "QA Engineer",
         desc: "Verantwortet Teststrategien, Testpläne und die Freigabequalität von Software-Releases in agilen Scrum-Teams.",
-        guideLabel: "Ratgeber: Testautomatisierung",
-        guideUrl: "/ratgeber/testautomatisierung/",
+        guideLabel: "Ratgeber: Software Tester",
+        guideUrl: "/ratgeber/software-tester/",
       },
     ],
     clusterH2: "Ratgeber zum Thema",
@@ -1934,12 +1910,6 @@ title: "Zukunftssichere Nachfrage",
         badge: "Berufsratgeber",
         desc: "Was Software Tester und QA Engineers in Deutschland tun und wie der Quereinstieg gelingt.",
         to: "/ratgeber/software-tester/",
-      },
-      {
-        title: "Testautomatisierung: Werkzeuge und Karrierechancen",
-        badge: "Fachartikel",
-        desc: "Warum Unternehmen manuelle Tests durch Selenium, Cypress und API-Automatisierung ersetzen.",
-        to: "/ratgeber/testautomatisierung/",
       },
     ],
     whyH2: "Warum Clarusway für die SDET Weiterbildung?",
@@ -2018,7 +1988,7 @@ title: "Zukunftssichere Nachfrage",
       "Kubernetes CKAD Zertifikat Kurs: In 4 Wochen zur Certified Kubernetes Application Developer Zertifizierung. Live-Online-Training mit Hands-on-Cluster-Labs.",
     breadcrumbLabel: "Kubernetes CKAD Zertifikat Kurs",
     eyebrow: "Programm: Kubernetes CKAD Zertifizierungskurs",
-    h1: "Kubernetes CKAD Zertifikat Kurs mit Prüfungsvorbereitung in 4 Wochen",
+    h1: "Kubernetes Kurs mit CKAD Zertifizierung in 4 Wochen",
     heroIntro:
       "Der Kubernetes CKAD Zertifikat Kurs bei Clarusway bereitet Entwickler, DevOps- und Cloud-Fachkräfte in 4 Wochen gezielt auf die praxisorientierte Prüfung zum Certified Kubernetes Application Developer (CKAD) der Cloud Native Computing Foundation (CNCF) vor — mit Live-Cluster-Labs und realen Prüfungsszenarien.",
     heroSubnote:
@@ -2238,7 +2208,7 @@ title: "Zukunftssichere Nachfrage",
       "IT-Orientierungskurs bei Clarusway: Finde heraus, welcher IT-Beruf (KI, Full Stack, Cyber Security oder Cloud) zu dir passt. Gefördert mit AVGS oder kostenloser Beratung.",
     breadcrumbLabel: "IT-Orientierungskurs",
     eyebrow: "Programm: IT-Orientierungskurs & Berufswahl",
-    h1: "Mit dem IT-Orientierungskurs den passenden IT-Beruf finden",
+    h1: "IT-Orientierungskurs für Quereinsteiger, in 5 Wochen den passenden IT-Bereich finden",
     heroIntro:
       "Du möchtest in die IT wechseln, weißt aber noch nicht, ob Datenanalyse & KI, Softwareentwicklung, Cyber Security oder Cloud & DevOps am besten zu deinen Stärken passt? Im IT-Orientierungskurs von Clarusway erprobst du alle Fachbereiche praktisch und entwickelst gemeinsam mit unseren Mentoren deinen individuellen Lern- und Förderplan.",
     heroSubnote:
@@ -2317,7 +2287,7 @@ title: "Zukunftssichere Nachfrage",
       { title: "Vorbereitung auf das Jobcenter-Gespräch", desc: "Du erhältst alle Unterlagen und Argumente für deinen anschließenden Bildungsgutschein-Antrag." },
     ],
     summaryTable: [
-      ["Dauer", "4 Wochen (Orientierung)"],
+      ["Dauer", "5 Wochen (Orientierung)"],
       ["Einstieg", "Ohne jegliche IT-Vorkenntnisse"],
       ["Inhalte", "Data & KI, Webentwicklung, Cyber Security, Cloud & DevOps, QA"],
       ["Sprache", "Englisch (mit deutschsprachiger Beratung)"],
@@ -2335,7 +2305,7 @@ title: "Zukunftssichere Nachfrage",
     fundingLinkTo: "/avgs/",
     qcgLinkLabel: "Alle Finanzierungswege",
     qcgLinkTo: "/finanzierung/",
-    careerH2: "Welche IT-Kurse folgen danach?",
+    careerH2: "Deine möglichen Karrierepfade danach",
     careerIntro:
       "Nach dem Orientierungskurs wechselst du direkt in eines unserer AZAV-zertifizierten Hauptprogramme:",
     careerRoles: [
@@ -2457,12 +2427,12 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     slugDe: "/it-kurse/ai-engineer-weiterbildung/",
     slugEn: "/it-courses/ai-engineering/",
     pdfFileName: "clarusway-ai-engineering-bootcamp-syllabus.pdf",
-    metaTitle: "AI Engineering and Data Science Bootcamp | Clarusway",
+    metaTitle: "AI Engineering Bootcamp and Data Science | Clarusway",
     metaDescription:
       "Learn Python, SQL, Power BI, Machine Learning, LLMs and Agentic AI in 33 weeks in Germany. Instruction in English & German, 100% funded with a Bildungsgutschein.",
     breadcrumbLabel: "AI Engineering Training",
     eyebrow: "Program: AI Engineering (Data Analytics, Data Science & Agentic AI)",
-    h1: "AI Engineering Training from Data Analytics and Data Science to Agentic AI",
+    h1: "AI Engineering Bootcamp from Data Analytics and Data Science to Agentic AI",
     heroIntro:
       "The AI Engineering Training at Clarusway is a 33-week live online program that takes you from Python, SQL, and Power BI through Classical Machine Learning to building production LLM applications, RAG pipelines, and autonomous Agentic AI systems — 100% funded in Germany with a Bildungsgutschein (education voucher).",
     heroSubnote:
@@ -2805,7 +2775,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         a: "You learn Python (NumPy, Pandas, Scikit-Learn, PyTorch), SQL (PostgreSQL), Power BI, Tableau, Git/GitHub, FastAPI, Docker, LangChain, LangGraph, CrewAI, Model Context Protocol (MCP), vector databases, and AWS Bedrock.",
       },
       {
-        q: "Is the bootcamp free with a Bildungsgutschein?",
+        q: "Is the course free with a Bildungsgutschein?",
         a: "Yes. The AI Engineering Training is AZAV-certified. With a Bildungsgutschein (education voucher) from the Agentur für Arbeit or Jobcenter, 100% of the course fees are covered.",
       },
       {
@@ -3178,12 +3148,12 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     slugDe: "/it-kurse/cyber-security-weiterbildung/",
     slugEn: "/it-courses/cyber-security/",
     pdfFileName: "clarusway-cyber-security-course-syllabus.pdf",
-    metaTitle: "Cyber Security Course for SOC and Cloud Security | Clarusway",
+    metaTitle: "Cyber Security Bootcamp for SOC and Cloud Security | Clarusway",
     metaDescription:
       "Cyber Security Analyst Course in Germany: CompTIA Security+, AI-Enhanced SOC Analyst, Agentic AI in SecOps & AWS Cloud Security. Funded with a Bildungsgutschein.",
     breadcrumbLabel: "Cyber Security Course",
     eyebrow: "Program: AI-Enhanced Cyber Security Analyst (SOC & Cloud Security)",
-    h1: "Cyber Security Analyst Course with AI-Enhanced SOC Training",
+    h1: "Cyber Security Bootcamp for SOC Analysts with AI-Enhanced Training",
     heroIntro:
       "The Cyber Security Analyst Course at Clarusway prepares you in four modules for roles in Security Operations Centers (SOC) and Cloud Security: from CompTIA Security+ Exam Prep (Module 1) and AI-Enhanced SOC Analyst Experience (Module 2) to Agentic AI in Security Operations (Module 3) and AWS Cloud Security (Module 4) — with instruction in English & German, 100% funded with a Bildungsgutschein (education voucher).",
     heroSubnote:
@@ -3508,7 +3478,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     slugDe: "/it-kurse/aws-devops-weiterbildung/",
     slugEn: "/it-courses/devops-aws/",
     pdfFileName: "clarusway-aws-devops-course-syllabus.pdf",
-    metaTitle: "AWS & DevOps Engineering Training – AI-Enhanced | Clarusway",
+    metaTitle: "AWS & DevOps Engineering Training, AI-Enhanced | Clarusway",
     metaDescription:
       "Start with IT Basics with Python and advance through 3 AI-enhanced modules: AWS Cloud Engineer, DevOps Engineering, and Azure Basics. Funded with a Bildungsgutschein.",
     breadcrumbLabel: "AWS & DevOps Engineering – AI-Enhanced",
@@ -3584,7 +3554,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         id: 1,
         label: "Module 1",
-        title: "AWS Cloud Engineer – AI-Enhanced",
+        title: "AWS Cloud Engineer, AI-Enhanced",
         duration: "3 Months",
         color: PRIMARY,
         prerequisite: "IT Basics with Python or foundational IT knowledge.",
@@ -3606,7 +3576,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         id: 2,
         label: "Module 2",
-        title: "DevOps Engineering – AI-Enhanced",
+        title: "DevOps Engineering, AI-Enhanced",
         duration: "3 Months",
         color: SECONDARY,
         prerequisite: "Module 1 or solid cloud and Linux fundamentals.",
@@ -3627,7 +3597,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         id: 3,
         label: "Module 3",
-        title: "Azure Basics – AI-Enhanced",
+        title: "Azure Basics, AI-Enhanced",
         duration: "2 Months",
         color: ACCENT,
         prerequisite: "Cloud fundamentals (recommended after Module 1 or Module 2).",
@@ -4083,7 +4053,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       "Intensive Kubernetes CKAD Certification Course in Germany: Pods, Deployments, Helm, Services, NetworkPolicies & CKAD exam simulations. Funded with a Bildungsgutschein.",
     breadcrumbLabel: "Kubernetes CKAD Course",
     eyebrow: "Short Specialization: Certified Kubernetes Application Developer (CKAD)",
-    h1: "Kubernetes CKAD Certification Course with Exam Prep in 4 Weeks",
+    h1: "Kubernetes Course with CKAD Certification Prep in 4 Weeks",
     heroIntro:
       "The Kubernetes CKAD Certification Course at Clarusway is an intensive 4-week hands-on program that prepares developers, DevOps engineers, and cloud administrators for the official CNCF Certified Kubernetes Application Developer (CKAD) performance-based exam — AZAV-certified and 100% funded with a Bildungsgutschein or Qualifizierungschancengesetz.",
     heroSubnote:
@@ -4266,7 +4236,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       "Not sure which IT career fits you? Try Data & AI, Full Stack Web Development, Cyber Security and Cloud/DevOps in English. Funded with AVGS or free consultation.",
     breadcrumbLabel: "IT Orientation Course",
     eyebrow: "Program: IT Career Orientation in English",
-    h1: "Find the IT career that fits you with the IT Orientation Course",
+    h1: "IT Orientation Course, Explore 5 IT Fields in 5 Weeks",
     heroIntro:
       "Want to start an IT career in Germany, but not sure whether Data & AI, Full Stack Development, Cyber Security, or Cloud & DevOps matches your strengths? In the Clarusway IT Orientation Course, you explore all core IT fields hands-on in English and build a personalized learning and funding roadmap for your Bildungsgutschein application.",
     heroSubnote:
@@ -4342,7 +4312,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       { title: "Advisor Preparation", desc: "Get all German documents needed for your subsequent Bildungsgutschein request." },
     ],
     summaryTable: [
-      ["Duration", "4 Weeks (Orientation)"],
+      ["Duration", "5 Weeks (Orientation)"],
       ["Prerequisites", "No prior IT knowledge required"],
       ["Domains Covered", "Data & AI, Web Development, Cyber Security, Cloud & DevOps, QA"],
       ["Instruction Language", "English / German"],
@@ -4360,7 +4330,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     fundingLinkTo: "/avgs/",
     qcgLinkLabel: "All financing options",
     qcgLinkTo: "/financing-and-tuition/",
-    careerH2: "Which IT career fits you?",
+    careerH2: "Which IT course comes next?",
     careerIntro: "After orientation, you transition seamlessly into one of Clarusway's AZAV-certified main programs:",
     careerRoles: [
       {

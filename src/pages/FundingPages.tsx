@@ -246,7 +246,7 @@ export function FinancingHubPage() {
                 </span>
                 <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   <Link to="/bildungsgutschein/" className="hover:text-[#e51a59]">
-                    {isEn ? "Bildungsgutschein (100% Tuition Coverage)" : "Bildungsgutschein (100 % Kostenübernahme)"}
+                    {isEn ? "Bildungsgutschein" : "Bildungsgutschein"}
                   </Link>
                 </h3>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
@@ -315,13 +315,13 @@ export function FinancingHubPage() {
                 </span>
                 <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   <Link to="/avgs/" className="hover:text-[#e51a59]">
-                    {isEn ? "AVGS Voucher (Aktivierungs- und Vermittlungsgutschein)" : "AVGS Gutschein (Berufliche Orientierung)"}
+                    {isEn ? "AVGS Voucher" : "AVGS Gutschein"}
                   </Link>
                 </h3>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "If you want to test whether IT suits your skills before committing, the AVGS voucher covers 100% of the 5-week IT Orientation Course without reducing your later Bildungsgutschein entitlement."
-                    : "Wenn du noch unsicher bist, welcher IT-Zweig zu dir passt, fördert der AVGS-Gutschein den 4-wöchigen IT-Orientierungskurs zu 100 % — dein späterer Anspruch auf einen Bildungsgutschein bleibt voll erhalten."}
+                    : "Wenn du noch unsicher bist, welcher IT-Zweig zu dir passt, fördert der AVGS-Gutschein den 5-wöchigen IT-Orientierungskurs zu 100 % — dein späterer Anspruch auf einen Bildungsgutschein bleibt voll erhalten."}
                 </p>
 
                 <ul className="space-y-3 pt-5 border-t border-gray-200/70 mb-6">
@@ -329,7 +329,7 @@ export function FinancingHubPage() {
                     <div className="w-5 h-5 rounded-md bg-white shadow-xs border border-gray-200 flex items-center justify-center shrink-0 mt-0.5 text-[#e51a59]">
                       <CheckCircleIcon className="w-3.5 h-3.5" />
                     </div>
-                    <span>{isEn ? "4-week hands-on orientation in Coding, Cloud & AI" : "4 Wochen praktische Einblicke in Coding, Cloud & KI"}</span>
+                    <span>{isEn ? "5-week hands-on orientation in Coding, Cloud & AI" : "5 Wochen praktische Einblicke in Coding, Cloud & KI"}</span>
                   </li>
                   <li className="flex items-start gap-3 text-sm text-gray-700">
                     <div className="w-5 h-5 rounded-md bg-white shadow-xs border border-gray-200 flex items-center justify-center shrink-0 mt-0.5 text-[#e51a59]">
@@ -366,7 +366,7 @@ export function FinancingHubPage() {
                 </span>
                 <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   <Link to="/qualifizierungschancengesetz/" className="hover:text-[#e51a59]">
-                    {isEn ? "Qualifizierungschancengesetz (QCG § 82 SGB III)" : "Qualifizierungschancengesetz (QCG)"}
+                    {isEn ? "Qualifizierungschancengesetz" : "Qualifizierungschancengesetz"}
                   </Link>
                 </h3>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
@@ -819,11 +819,11 @@ export function BildungsgutscheinPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Step 1: Agency Appointment" : "Schritt 1: Beratungstermin vereinbaren"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Appointment at Agentur für Arbeit or Jobcenter"
                     : "Gespräch bei der Agentur für Arbeit oder dem Jobcenter"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Schedule your appointment as soon as you are registered as job-seeking or unemployed. Inform your caseworker that you want to upskill in IT to significantly improve your employment opportunities in Germany."
@@ -877,11 +877,11 @@ export function BildungsgutscheinPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Step 2: German Documentation" : "Schritt 2: AZAV-Maßnahmeangebot"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Official Course Offer & Certification Details"
                     : "Offizielles Maßnahmeangebot mit Zulassungsnummer"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Clarusway generates your official German Maßnahmeangebot in accordance with § 81 SGB III. It includes the exact AZAV certification number, daily timetable, and labor market justification for your caseworker."
@@ -917,11 +917,11 @@ export function BildungsgutscheinPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Step 3: Approval & Voucher" : "Schritt 3: Bewilligung & Gutschein"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Approval Letter & 100% Tuition Coverage"
                     : "Gutscheinbewilligung & Kostenübernahme"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Present the Maßnahmeangebot at your appointment. Once approved, your advisor issues your Bildungsgutschein voucher. All tuition fees and exam costs are transferred directly from the agency to Clarusway."
@@ -975,11 +975,11 @@ export function BildungsgutscheinPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Step 4: Start Learning" : "Schritt 4: Kursstart & Karriere"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "First Day of Live Online IT Bootcamp"
                     : "Erster Kurstag & Einstieg in deine IT-Zukunft"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Log in from home, meet your cohort peers and senior instructors, and begin hands-on technical labs. From day one, you develop portfolio projects and receive structured career mentorship."
@@ -1098,7 +1098,7 @@ export function BildungsgutscheinPage() {
                   { title: "AI Engineering", to: "/it-courses/ai-engineering/", meta: "33 Weeks · Data, ML & Agentic AI" },
                   { title: "AI-Assisted Full Stack Developer Course", to: "/it-courses/full-stack-developer/", meta: "4 Modules · React, Next.js & Node.js" },
                   { title: "AI-Enhanced Cyber Security Analyst Course", to: "/it-courses/cyber-security/", meta: "4 Modules · Security+, SOC & Cloud" },
-                  { title: "AWS Solutions Architect & DevOps Training", to: "/it-courses/devops-aws/", meta: "3–8 Months · AWS, K8s & Terraform" },
+                  { title: "AWS Solutions Architect & DevOps Training", to: "/it-courses/devops-aws/", meta: "3–10 Months · AWS, K8s & Terraform" },
                   { title: "SDET Course: Software Testing", to: "/it-courses/software-development-engineer-in-test/", meta: "Full-Time · QA & Test Automation" },
                   { title: "Kubernetes CKAD Certification Course", to: "/it-courses/kubernetes-ckad-certification-course/", meta: "4 Weeks · CNCF CKAD Prep" },
                 ]
@@ -1107,7 +1107,7 @@ export function BildungsgutscheinPage() {
                   { title: "Kubernetes CKAD Zertifikat Kurs", to: "/it-kurse/kubernetes-ckad-zertifikat-kurs/", meta: "4 Wochen · CNCF CKAD Prüfungsvorbereitung" },
                   { title: "Full Stack Entwickler Weiterbildung", to: "/it-kurse/full-stack-entwickler-weiterbildung/", meta: "4 Module · React, Next.js & Node.js" },
                   { title: "Cyber Security Weiterbildung", to: "/it-kurse/cyber-security-weiterbildung/", meta: "4 Module · Security+, SOC & Cloud" },
-                  { title: "AWS & DevOps Weiterbildung", to: "/it-kurse/aws-devops-weiterbildung/", meta: "3–8 Monate · AWS, K8s & Terraform" },
+                  { title: "AWS & DevOps Weiterbildung", to: "/it-kurse/aws-devops-weiterbildung/", meta: "3–10 Monate · AWS, K8s & Terraform" },
                   { title: "Software Testing (SDET) Weiterbildung", to: "/it-kurse/sdet-weiterbildung/", meta: "Vollzeit · QA & Testautomatisierung" },
                 ]
             ).map((c) => (
@@ -1116,11 +1116,11 @@ export function BildungsgutscheinPage() {
                 className="bg-white rounded-2xl p-5 border border-gray-200 hover:border-[#e51a59] transition-colors"
               >
                 <span className="text-[11px] font-medium text-[#e51a59] block mb-1">{c.meta}</span>
-                <h3 className="text-base font-medium text-[#1a1d2e] mb-2">
+                <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">
                   <Link to={c.to} className="hover:text-[#e51a59]">
                     {c.title}
                   </Link>
-                </h3>
+                </p>
                 <Link
                   to={c.to}
                   className="text-xs font-medium text-[#e51a59] hover:underline inline-flex items-center gap-1"
@@ -1420,11 +1420,11 @@ export function AvgsPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Step 1: Individual Guidance" : "Schritt 1: Individuelle Orientierung"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "1-on-1 Career Coaching via Video Call"
                     : "Persönliches 1-zu-1 Video-Coaching"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Work directly with an experienced IT career coach. Together, you analyze your previous professional experience, strengths, and language skills to map out a clear roadmap into Germany's tech sector."
@@ -1481,11 +1481,11 @@ export function AvgsPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Step 2: Profile Optimization" : "Schritt 2: Profil & Unterlagen"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Graduate Career Support & Portfolio Mentoring"
                     : "Deutscher Lebenslauf & LinkedIn-Präsenz"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "German hiring standards differ significantly from other countries. We help you transform your CV, cover letter, and LinkedIn profile into an ATS-friendly, recruiter-ready package."
@@ -1524,11 +1524,11 @@ export function AvgsPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Step 3: Interview Training" : "Schritt 3: Interview-Training"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Mock Technical & HR Interviews"
                     : "Simulation von Vorstellungsgesprächen"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Simulate real behavioral and technical interview scenarios. Learn how to explain career changes positively, solve whiteboard tasks, and effectively present your technical qualifications."
@@ -1585,11 +1585,11 @@ export function AvgsPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Step 4: Transition to Tech" : "Schritt 4: Einstieg in die IT"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Career Placement & Contract Signing"
                     : "Erfolgreicher Einstieg in die Tech-Branche"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Over 90% of our mentored graduates land sustainable positions in Germany. We connect you with hiring partners actively looking for junior and mid-level talent."
@@ -1681,7 +1681,7 @@ export function AvgsPage() {
                   <span className="text-xs font-medium text-[#e51a59] uppercase tracking-wider block mb-2">
                     {card.step}
                   </span>
-                  <h3 className="text-base font-medium text-[#1a1d2e] mb-2">{card.title}</h3>
+                  <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{card.title}</p>
                   <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{card.desc}</p>
                 </div>
               </div>
@@ -1965,7 +1965,7 @@ export function QcgPage() {
               },
             ].map((v, i) => (
               <div key={i} style={{ backgroundColor: SOFT_BG }} className="rounded-2xl p-6 border border-gray-200">
-                <h3 className="text-base font-medium text-[#1a1d2e] mb-2">{v.title}</h3>
+                <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{v.title}</p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{v.desc}</p>
               </div>
             ))}
@@ -2010,7 +2010,7 @@ export function QcgPage() {
                 <span className="text-xs font-medium text-[#e51a59] uppercase tracking-wider block mb-2">
                   {s.step}
                 </span>
-                <h3 className="text-base font-medium text-[#1a1d2e] mb-2">{s.title}</h3>
+                <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{s.title}</p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{s.desc}</p>
               </div>
             ))}
@@ -2060,9 +2060,9 @@ export function QcgPage() {
                 className="group rounded-2xl p-5 border border-gray-200 hover:border-[#e51a59] transition-all flex flex-col justify-between"
               >
                 <div>
-                  <h3 className="text-base font-medium text-[#1a1d2e] group-hover:text-[#e51a59] mb-1">
+                  <p className="font-heading text-base font-medium text-[#1a1d2e] group-hover:text-[#e51a59] mb-1">
                     {c.title}
-                  </h3>
+                  </p>
                   <p className="text-xs text-gray-500 mb-3">{c.meta}</p>
                 </div>
                 <span className="text-xs font-medium text-[#e51a59] inline-flex items-center gap-1">
@@ -2085,11 +2085,11 @@ export function QcgPage() {
 
           {/* QCG Inquiry Form */}
           <div id="qcg-form" style={{ backgroundColor: DARK }} className="rounded-3xl p-8 sm:p-10 text-white max-w-3xl mb-16">
-            <h2 className="text-2xl font-medium tracking-[-0.02em] mb-2">
+            <p className="font-heading text-2xl font-medium tracking-[-0.02em] mb-2">
               {isEn
                 ? "Request a QCG funding calculation for your team"
                 : "Unverbindliche QCG-Förderprüfung anfordern"}
-            </h2>
+            </p>
             <p className="text-gray-300 text-xs sm:text-sm mb-6">
               {isEn
                 ? "Clarusway prepares the complete Arbeitgeber-Service documentation for your HR department."
@@ -2271,7 +2271,7 @@ export function CorporateTrainingPage() {
               <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-medium tracking-[-0.025em] text-[#1a1d2e] mb-4 leading-tight">
                 {isEn
                   ? "IT training in English for your team"
-                  : "IT Weiterbildung für Unternehmen"}
+                  : "IT Schulungen und Weiterbildung für Unternehmen"}
               </h1>
               <p className="text-gray-700 text-base sm:text-lg leading-relaxed mb-6">
                 {isEn
@@ -2358,11 +2358,11 @@ export function CorporateTrainingPage() {
                 className="rounded-2xl p-6 border border-gray-200 flex flex-col justify-between"
               >
                 <div>
-                  <h3 className="text-lg font-medium text-[#1a1d2e] mb-2">
+                  <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2">
                     <Link to={item.to} className="hover:text-[#e51a59]">
                       {item.title}
                     </Link>
-                  </h3>
+                  </p>
                   <p className="text-xs sm:text-sm text-gray-600 mb-4 leading-relaxed">
                     {item.desc}
                   </p>
@@ -2418,11 +2418,11 @@ export function CorporateTrainingPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Format 1: Tailored Bootcamps" : "Format 1: Maßgeschneiderte Bootcamps"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Interactive Corporate Training Programs"
-                    : "Interaktive Firmen-Workshops & Intensiv-Bootcamps"}
-                </h3>
+                    : "Interaktive Firmen-Workshops und Intensivtrainings"}
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Upskill whole squads or cross-functional departments with intensive live workshops led by industry practitioners. Custom curricula cover Agentic AI, Cloud Platforms (AWS, Azure), Cyber Defense, and Test Automation."
@@ -2479,11 +2479,11 @@ export function CorporateTrainingPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Format 2: Remote & Hybrid" : "Format 2: International & Flexibel"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Global Teams & Seamless Hybrid Training"
                     : "Internationale Teams & Hybrides Lernen"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Train distributed remote teams across time zones with recorded sessions, interactive breakout rooms, and cloud-hosted development sandboxes."
@@ -2522,11 +2522,11 @@ export function CorporateTrainingPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Format 3: Mentorship" : "Format 3: Senior Mentoring"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Senior Engineering Mentorship & Practical Labs"
                     : "Senior Coaching & Praxis-Labs"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "Our principal instructors mentor your developers through code reviews, architectural decisions, and production-grade CI/CD and security best practices."
@@ -2583,11 +2583,11 @@ export function CorporateTrainingPage() {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-4">
                   {isEn ? "Format 4: Strategic Roadmap" : "Format 4: Zukunfts-Roadmap"}
                 </span>
-                <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
                     ? "Custom Agile Curriculum & Enterprise Tech Roadmap"
                     : "Agile Trainings-Roadmap für Ihre Organisation"}
-                </h3>
+                </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
                     ? "We work closely with engineering leadership and HR directors to design long-term training plans that future-proof your organization and support talent retention."
@@ -2628,9 +2628,9 @@ export function CorporateTrainingPage() {
           </div>
 
           {/* H2: References */}
-          <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-8">
+          <p className="font-heading text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-8">
             {isEn ? "References" : "Referenzen"}
-          </h2>
+          </p>
           <div className="bg-[#f6f7fb] rounded-2xl p-7 sm:p-9 border border-gray-200 mb-16">
             <div className="grid sm:grid-cols-3 gap-6 text-center">
               <div>

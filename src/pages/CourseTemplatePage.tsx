@@ -319,7 +319,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                 ))}
               </div>
               <span className="text-sm font-medium text-gray-700">
-                {lang === "en" ? "4.9/5 — Career Karma Rating" : "4,9/5 — Career Karma Bewertung"}
+                {lang === "en" ? "4.9/5 — Google & Career Karma Reviews" : "4,9/5 — Google & Career Karma Bewertungen"}
               </span>
             </div>
 
@@ -478,9 +478,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                   >
                     {data.audienceCards[0].badge}
                   </span>
-                  <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                  <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                     {data.audienceCards[0].title}
-                  </h3>
+                  </p>
                   <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                     {data.audienceCards[0].desc}
                   </p>
@@ -529,9 +529,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                   >
                     {data.audienceCards[1].badge}
                   </span>
-                  <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                  <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                     {data.audienceCards[1].title}
-                  </h3>
+                  </p>
                   <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                     {data.audienceCards[1].desc}
                   </p>
@@ -579,9 +579,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                         : "Modularer Direkteinstieg (Einstufungsprüfung)"}
                     </span>
                   </div>
-                  <h3 className="text-xl font-medium text-[#1a1d2e] mb-2">
+                  <p className="font-heading text-xl font-medium text-[#1a1d2e] mb-2">
                     {data.directEntryInfo.h3}
-                  </h3>
+                  </p>
                   <p className="text-sm text-gray-600 mb-5 leading-relaxed">
                     {data.directEntryInfo.desc}
                   </p>
@@ -643,10 +643,10 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                           className="w-2.5 h-2.5 rounded-full shrink-0 mt-[6px]"
                           style={{ background: mod.color }}
                         />
-                        <h3 className="font-medium text-sm sm:text-base text-[#1a1d2e] leading-snug">
-                          {mod.title.startsWith("Modul") || mod.title.startsWith("Module")
+                        <h3 className="font-heading font-medium text-sm sm:text-base text-[#1a1d2e] leading-snug">
+                          {mod.title.startsWith("Modul") || mod.title.startsWith("Module") || mod.title === mod.label
                             ? mod.title
-                            : `${mod.label} — ${mod.title}`}
+                            : `${mod.label}, ${mod.title}`}
                         </h3>
                       </div>
                       <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
@@ -706,11 +706,11 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                   </span>
                 </div>
 
-                <h3 className="text-xl sm:text-2xl font-medium mb-2 leading-snug">
+                <p className="font-heading text-xl sm:text-2xl font-medium mb-2 leading-snug">
                   {lang === "en"
                     ? "Download the complete weekly syllabus (PDF)"
                     : "Vollständigen Lehrplan als PDF herunterladen"}
-                </h3>
+                </p>
 
                 <p className="text-gray-300 text-xs sm:text-sm leading-relaxed mb-4">
                   {lang === "en"
@@ -847,9 +847,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               style={{ background: SOFT_BG }}
               className="rounded-2xl p-7 sm:p-9 border border-gray-100 mb-12"
             >
-              <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+              <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                 {data.specialFeature.h2}
-              </h3>
+              </p>
               <p className="text-gray-600 text-sm sm:text-base mb-6 max-w-3xl leading-relaxed">
                 {data.specialFeature.intro}
               </p>
@@ -912,9 +912,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                 <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-3 inline-block">
                   {lang === "en" ? "Foundation · 7 Weeks" : "Fundament · 7 Wochen"}
                 </span>
-                <h3 className="text-lg font-medium text-[#1a1d2e] mb-2">
+                <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2">
                   {lang === "en" ? "Data Analysis with Python and SQL" : "Datenanalyse mit Python und SQL"}
-                </h3>
+                </p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
                   {lang === "en"
                     ? "Master relational database querying with complex SQL joins, aggregation, and data cleaning and transformation using Python, Pandas, and NumPy."
@@ -926,9 +926,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                 <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] mb-3 inline-block">
                   {lang === "en" ? "BI & Dashboards · 6 Weeks" : "BI & Dashboards · 6 Wochen"}
                 </span>
-                <h3 className="text-lg font-medium text-[#1a1d2e] mb-2">
+                <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2">
                   {lang === "en" ? "Business Intelligence and Dashboards" : "Business Intelligence und Dashboards"}
-                </h3>
+                </p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
                   {lang === "en"
                     ? "Design executive KPI reports and interactive business intelligence dashboards using Power BI and Tableau, grounded in applied statistics."
@@ -941,9 +941,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                   <span className="text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] border border-[#e51a59]/20 mb-3 inline-block">
                     {lang === "en" ? "Upgrade Path" : "Nahtloser Upgrade-Pfad"}
                   </span>
-                  <h3 className="text-lg font-medium text-[#1a1d2e] mb-2">
+                  <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2">
                     {lang === "en" ? "Continue from Module 1 to AI Engineer" : "Nach Modul 1 weiter zum AI Engineer"}
-                  </h3>
+                  </p>
                   <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
                     {lang === "en"
                       ? "Graduates of Module 1 can immediately qualify for Module 2 (Machine Learning) and Module 3 (Agentic AI) without repeating technical onboarding."
@@ -991,9 +991,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                     key={idx}
                     className="bg-white rounded-2xl p-5 border border-gray-200/70 shadow-sm"
                   >
-                    <h3 className="text-sm sm:text-base font-medium text-[#1a1d2e] mb-1">
+                    <p className="font-heading text-sm sm:text-base font-medium text-[#1a1d2e] mb-1">
                       {item.title}
-                    </h3>
+                    </p>
                     <p className="text-gray-600 text-xs sm:text-sm leading-relaxed">{item.desc}</p>
                   </div>
                 ))}
@@ -1206,11 +1206,11 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                     <ShieldCheckIcon className="w-3.5 h-3.5" />
                     <span>{lang === "en" ? "AZAV Certified Process" : "AZAV-zertifizierter Ablauf"}</span>
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
+                  <p className="font-heading text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                     {lang === "en"
                       ? "Your Path to 100% Funding in 3 Simple Steps"
                       : "In 3 einfachen Schritten zu deiner 100 % Förderung"}
-                  </h3>
+                  </p>
                   <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-5">
                     {lang === "en"
                       ? "Our experienced education advisors assist you throughout every step with your local Agentur für Arbeit or Jobcenter. We provide all the required course registration papers so you can focus entirely on learning."
@@ -1295,14 +1295,14 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                     </div>
                   </div>
 
-                  <h3 className="text-lg font-medium text-[#1a1d2e] mb-2">
+                  <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2">
                     <Link
                       to={role.guideUrl}
                       className="hover:text-[#e51a59] transition-colors"
                     >
                       {role.title}
                     </Link>
-                  </h3>
+                  </p>
 
                   <p className="text-gray-500 text-xs sm:text-sm leading-relaxed mb-4">
                     {role.desc}
@@ -1336,9 +1336,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               >
                 {lang === "en" ? "KNOWLEDGE HUB & GUIDES" : "WISSENSDATENBANK & RATGEBER"}
               </div>
-              <h2 className="font-medium tracking-[-0.02em] text-2xl sm:text-3xl mb-3" style={{ color: DARK }}>
+              <p className="font-heading font-medium tracking-[-0.02em] text-2xl sm:text-3xl mb-3" style={{ color: DARK }}>
                 {data.clusterH2}
-              </h2>
+              </p>
               <p className="text-gray-500 text-sm sm:text-base leading-relaxed">
                 {data.clusterIntro}
               </p>
@@ -1355,11 +1355,11 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                       <BookOpenIcon className="w-3.5 h-3.5" />
                       <span>{g.badge}</span>
                     </span>
-                    <h3 className="text-lg font-medium text-[#1a1d2e] mb-2 leading-snug">
+                    <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2 leading-snug">
                       <Link to={g.to} className="hover:text-[#e51a59] transition-colors">
                         {g.title}
                       </Link>
-                    </h3>
+                    </p>
                     <p className="text-gray-500 text-xs sm:text-sm leading-relaxed mb-4">
                       {g.desc}
                     </p>
@@ -1419,7 +1419,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                 <span className="inline-block text-xs font-medium px-3 py-1 rounded-full bg-[#e51a59] text-white mb-2">
                   {data.partnerHighlight.badge}
                 </span>
-                <h3 className="text-xl font-medium mb-1">{data.partnerHighlight.title}</h3>
+                <p className="font-heading text-xl font-medium mb-1">{data.partnerHighlight.title}</p>
                 <p className="text-gray-300 text-xs sm:text-sm max-w-2xl leading-relaxed">
                   {data.partnerHighlight.desc}
                 </p>
@@ -1440,9 +1440,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                 <div className="w-9 h-9 rounded-xl bg-[#fde8ef] text-[#e51a59] flex items-center justify-center mb-3">
                   <CheckCircleIcon className="w-5 h-5" />
                 </div>
-                <h3 className="font-medium text-base mb-1.5" style={{ color: DARK }}>
+                <p className="font-heading font-medium text-base mb-1.5" style={{ color: DARK }}>
                   {item.title}
-                </h3>
+                </p>
                 <p className="text-gray-500 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
@@ -1463,9 +1463,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               >
                 {lang === "en" ? "ALUMNI" : "ALUMNI"}
               </div>
-              <h2 className="font-medium tracking-[-0.02em] text-3xl" style={{ color: DARK }}>
+              <p className="font-heading font-medium tracking-[-0.02em] text-3xl" style={{ color: DARK }}>
                 {data.reviewsH2}
-              </h2>
+              </p>
             </div>
 
             <div className="inline-flex items-center gap-3 bg-white border border-gray-100 rounded-xl px-4 py-2.5 shadow-sm">
@@ -1549,9 +1549,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               >
                 {lang === "en" ? "OTHER COURSES" : "WEITERE KURSE"}
               </div>
-              <h2 className="font-medium tracking-[-0.02em] text-3xl" style={{ color: DARK }}>
+              <p className="font-heading font-medium tracking-[-0.02em] text-3xl" style={{ color: DARK }}>
                 {data.relatedH2}
-              </h2>
+              </p>
             </div>
             <Link
               to={coursesHubPath}
@@ -1577,11 +1577,11 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                   >
                     {rc.badge}
                   </span>
-                  <h3 className="font-medium text-base mb-2" style={{ color: DARK }}>
+                  <p className="font-heading font-medium text-base mb-2" style={{ color: DARK }}>
                     <Link to={rc.to} className="hover:text-[#e51a59] transition-colors">
                       {rc.title}
                     </Link>
-                  </h3>
+                  </p>
                   <div className="flex flex-wrap gap-3 text-xs text-gray-500 mb-5">
                     <span className="inline-flex items-center gap-1">
                       <ClockIcon className="w-3.5 h-3.5 text-[#e51a59]" />
@@ -1619,7 +1619,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
         style={{ background: `linear-gradient(135deg, ${DARK} 0%, #2d1b3d 100%)` }}
       >
         <div className="max-w-[800px] mx-auto px-5 text-center">
-          <h2 className="font-medium tracking-[-0.02em] text-3xl text-white mb-4">{data.ctaH2}</h2>
+          <p className="font-heading font-medium tracking-[-0.02em] text-3xl text-white mb-4">{data.ctaH2}</p>
           <p className="text-gray-300 text-base mb-8">{data.ctaText}</p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link

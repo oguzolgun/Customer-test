@@ -34,16 +34,16 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
   const categories: { id: CourseCategory; label: string; count: number }[] = isEn
     ? [
-        { id: "all", label: "All Training Programs", count: 6 },
+        { id: "all", label: "All Career Tracks", count: 5 },
         { id: "ai-data", label: "AI & Data", count: 1 },
-        { id: "cloud-devops", label: "Cloud & DevOps", count: 2 },
+        { id: "cloud-devops", label: "Cloud & DevOps", count: 1 },
         { id: "cyber-sec", label: "Cyber Security", count: 1 },
         { id: "software-web", label: "Software & QA", count: 2 },
       ]
     : [
-        { id: "all", label: "Alle Weiterbildungen", count: 6 },
+        { id: "all", label: "Alle Weiterbildungen", count: 5 },
         { id: "ai-data", label: "KI & Data", count: 1 },
-        { id: "cloud-devops", label: "Cloud & DevOps", count: 2 },
+        { id: "cloud-devops", label: "Cloud & DevOps", count: 1 },
         { id: "cyber-sec", label: "Cyber Security", count: 1 },
         { id: "software-web", label: "Software & QA", count: 2 },
       ];
@@ -120,20 +120,6 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           tags: ["Java", "Selenium & Playwright", "API Testing", "CI/CD"],
           iconType: "test",
         },
-        {
-          id: "kubernetes-ckad",
-          category: "cloud-devops",
-          title: "Kubernetes CKAD Certification Course",
-          linkText: "View Kubernetes CKAD course",
-          badge: "4-Week CNCF Specialization",
-          duration: "4 Weeks (Full-Time)",
-          nextStart: "24 Aug 2026",
-          desc: "Intensive 100% practical Linux Foundation CNCF CKAD exam preparation for developers, cloud, and DevOps engineers.",
-          milestone: "Exam Lab: 100% Practical CNCF Performance Lab Simulation",
-          to: "/it-courses/kubernetes-ckad-certification-course/",
-          tags: ["CNCF CKAD", "Kubernetes", "Container Security", "Helm & Pods"],
-          iconType: "k8s",
-        },
       ]
     : [
         {
@@ -206,20 +192,6 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           tags: ["Java", "Selenium & Playwright", "API Testing", "ISTQB Basis"],
           iconType: "test",
         },
-        {
-          id: "kubernetes-ckad",
-          category: "cloud-devops",
-          title: "Kubernetes CKAD Zertifikat Kurs",
-          linkText: "CKAD Zertifikat Kurs ansehen",
-          badge: "4-Wochen CNCF Spezialisierung",
-          duration: "4 Wochen (Vollzeit)",
-          nextStart: "24 Aug 2026",
-          desc: "Intensive, 100 % praxisnahe Vorbereitung auf die offizielle CNCF CKAD Prüfung für Entwickler und Cloud-Engineers.",
-          milestone: "Prüfungslabor: 100 % praktische CNCF Performance-Simulation",
-          to: "/it-kurse/kubernetes-ckad-zertifikat-kurs/",
-          tags: ["CNCF CKAD", "Kubernetes", "Container Security", "Helm & Pods"],
-          iconType: "k8s",
-        },
       ];
 
   const displayedCourses =
@@ -248,7 +220,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
             </div>
 
             <h2 className="text-3xl sm:text-4xl font-medium text-[#1a1d2e] tracking-[-0.025em] mb-3">
-              {isEn ? "Funded IT Training Programs" : "Geförderte Weiterbildungsprogramme"}
+              {isEn ? "Funded IT Training Programs" : "Geförderte IT Kurse und Weiterbildungsprogramme"}
             </h2>
 
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl">
@@ -282,11 +254,11 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
                 {isEn ? "Option 1 · Career Track" : "Option 1 · IT-Weiterbildung"}
               </div>
 
-              <h3 className="text-2xl sm:text-3xl font-medium text-[#1a1d2e] mb-3 leading-snug tracking-[-0.02em]">
+              <p className="font-heading text-2xl sm:text-3xl font-medium text-[#1a1d2e] mb-3 leading-snug tracking-[-0.02em]">
                 {isEn
                   ? "Direct Entry to Your Chosen IT Field"
                   : "Direkteinstieg in deinen IT-Fachbereich"}
-              </h3>
+              </p>
 
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
                 {isEn
@@ -342,11 +314,11 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
                 {isEn ? "Option 2 · Free Orientation" : "Option 2 · IT-Orientierung"}
               </div>
 
-              <h3 className="text-2xl sm:text-3xl font-medium text-white mb-3 leading-snug tracking-[-0.02em]">
+              <p className="font-heading text-2xl sm:text-3xl font-medium text-white mb-3 leading-snug tracking-[-0.02em]">
                 {isEn
                   ? "Undecided about your IT career? Explore 5 IT fields in 5 weeks."
                   : "Noch unsicher? Entdecke 5 IT-Bereiche in 5 Wochen."}
-              </h3>
+              </p>
 
               <p className="text-white/90 text-sm sm:text-base leading-relaxed mb-6">
                 {isEn
@@ -401,9 +373,9 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
               <span className="text-xs font-medium text-[#e51a59] uppercase tracking-wider block mb-1">
                 {isEn ? "Full & Modular Programs" : "Gesamt- & Modulprogramme"}
               </span>
-              <h3 className="text-xl sm:text-2xl md:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e]">
+              <p className="font-heading text-xl sm:text-2xl md:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e]">
                 {isEn ? "Explore Our Specialized IT Training Programs" : "Unsere IT-Weiterbildungsprogramme im Detail"}
-              </h3>
+              </p>
             </div>
 
             {/* Filter Tabs (Placed directly below heading for full breathing room) */}

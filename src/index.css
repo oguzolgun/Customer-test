@@ -40,6 +40,11 @@
   }
 }
 
+/* Heading font utility for semantic <p> elements preserving Plus Jakarta Sans */
+.font-heading {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+}
+
 /* Hide scrollbar for Chrome, Safari and Opera */
 .no-scrollbar::-webkit-scrollbar {
   display: none;

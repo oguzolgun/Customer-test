@@ -42,7 +42,7 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
     badge: "Karriere-Ratgeber",
     metaTitle: "Quereinstieg in die IT, Wege, Berufe und Förderung | Clarusway",
     metaDescription:
-      "So gelingt der Quereinstieg in die IT ohne Informatikstudium: Die besten Einstiegsberufe, Gehälter und 100 % Förderung mit Bildungsgutschein.",
+      "So gelingt der Quereinstieg in die IT ohne Informatikstudium: Die besten Einstiegsberufe und 100 % Förderung mit Bildungsgutschein.",
     h1: "Wege, Voraussetzungen und Förderung für den Quereinstieg in die IT",
     author: "Clarusway Fachredaktion",
     updatedAt: "22. Oktober 2026",
@@ -420,7 +420,7 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
     badge: "Vergleichs-Guide",
     metaTitle: "Frontend vs. Backend vs. Full Stack im Vergleich | Clarusway",
     metaDescription:
-      "Was ist der Unterschied zwischen Frontend, Backend und Full Stack Entwicklung? Aufgaben, Programmiersprachen und Gehälter im direkten Vergleich.",
+      "Was ist der Unterschied zwischen Frontend, Backend und Full Stack Entwicklung? Aufgaben und Programmiersprachen im direkten Vergleich.",
     h1: "Frontend vs. Backend vs. Full Stack – Welcher Pfad passt zu dir?",
     author: "Clarusway Software Engineering Team",
     updatedAt: "22. Oktober 2026",
@@ -468,7 +468,7 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
     badge: "Berufsratgeber (Security)",
     metaTitle: "Was macht ein SOC Analyst? Aufgaben, Fähigkeiten und Einstieg | Clarusway",
     metaDescription:
-      "Was macht ein SOC Analyst im Security Operations Center? Tier 1–3 Aufgaben, SIEM-Tools, Zertifizierungen und Weiterbildung mit Bildungsgutschein.",
+      "Was macht ein SOC Analyst im Security Operations Center? Tier 1, 2 und 3 Aufgaben, SIEM-Tools, Zertifizierungen und Weiterbildung mit Bildungsgutschein.",
     h1: "Was macht ein SOC Analyst? Aufgaben, Fähigkeiten und Einstieg",
     author: "Clarusway Cyber Security Team",
     updatedAt: "22. Oktober 2026",
@@ -1097,7 +1097,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     badge: "Career Guide",
     metaTitle: "What Is a Full Stack Developer? Skills & Tools | Clarusway",
     metaDescription:
-      "What is a full stack developer in 2026? React, TypeScript, Next.js, Node.js, AI coding tools (Cursor, Claude Code), salaries, and funded English bootcamp.",
+      "What is a full stack developer in 2026? React, TypeScript, Next.js, Node.js, AI coding tools (Cursor, Claude Code), and funded English bootcamp.",
     h1: "What is a full stack developer? Skills and career path",
     author: "Clarusway Software Engineering Team",
     updatedAt: "October 24, 2026",
@@ -1156,7 +1156,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     badge: "Career Guide",
     metaTitle: "What Does a SOC Analyst Do? Role, Tools & Entry | Clarusway",
     metaDescription:
-      "What does a SOC Analyst do in Germany? Tiers 1–3, SIEM & SOAR tools, NIS-2 compliance, and English course funded with a Bildungsgutschein.",
+      "What does a SOC Analyst do in Germany? Tiers 1, 2, and 3, SIEM & SOAR tools, NIS-2 compliance, and English course funded with a Bildungsgutschein.",
     h1: "What does a SOC analyst do? Tasks, skills and career path",
     author: "Clarusway Cyber Security Team",
     updatedAt: "October 24, 2026",

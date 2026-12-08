@@ -186,9 +186,9 @@ export function CoursesHubPage() {
           title: "IT-Orientierungskurs",
           subtitle: "IT-Orientierungskurs mit AVGS",
           to: "/it-orientierungskurs/",
-          duration: "4 Wochen",
+          duration: "5 Wochen",
           entry: "Ohne Vorkenntnisse",
-          modules: "4 Orientierungsmodule",
+          modules: "5 Orientierungsmodule",
           cert: "Teilnahmebescheinigung",
           start: "03 Aug 2026",
           funding: "AVGS Gutschein (100 % kostenlos)",
@@ -210,26 +210,6 @@ export function CoursesHubPage() {
               to: "/it-courses/ai-engineering/",
               meta: "33 Weeks · Modules 1 + 2 + 3",
               summary: "Three modular stages: Data Analytics & BI (Module 1), Data Science & Machine Learning (Module 2), and AI Engineering & Agentic AI (Module 3).",
-            },
-          ],
-        },
-        {
-          groupH3: "Software Development and Testing",
-          desc: "Build modern full-stack web applications or automate end-to-end software quality assurance.",
-          items: [
-            {
-              title: "AI-Assisted Full Stack Development",
-              subtitle: "Full Stack Developer Course",
-              to: "/it-courses/full-stack-developer/",
-              meta: "4 Modules · React, Next.js & Node.js",
-              summary: "Full-stack TypeScript web development with Cursor, Claude Code, and GitHub Copilot.",
-            },
-            {
-              title: "SDET (Software Testing)",
-              subtitle: "Software Development Engineer in Test",
-              to: "/it-courses/software-development-engineer-in-test/",
-              meta: "Full-Time Track · QA Automation",
-              summary: "Automate web, API, and database testing with Java, Selenium, Playwright, and CI/CD.",
             },
           ],
         },
@@ -266,6 +246,26 @@ export function CoursesHubPage() {
             },
           ],
         },
+        {
+          groupH3: "Software Development and Testing",
+          desc: "Build modern full-stack web applications or automate end-to-end software quality assurance.",
+          items: [
+            {
+              title: "AI-Assisted Full Stack Development",
+              subtitle: "Full Stack Developer Course",
+              to: "/it-courses/full-stack-developer/",
+              meta: "4 Modules · React, Next.js & Node.js",
+              summary: "Full-stack TypeScript web development with Cursor, Claude Code, and GitHub Copilot.",
+            },
+            {
+              title: "SDET (Software Testing)",
+              subtitle: "Software Development Engineer in Test",
+              to: "/it-courses/software-development-engineer-in-test/",
+              meta: "Full-Time Track · QA Automation",
+              summary: "Automate web, API, and database testing with Java, Selenium, Playwright, and CI/CD.",
+            },
+          ],
+        },
       ]
     : [
         {
@@ -282,31 +282,11 @@ export function CoursesHubPage() {
           ],
         },
         {
-          groupH3: "Softwareentwicklung und Testing",
-          desc: "Entwickle moderne Full-Stack-Webanwendungen oder sichere Softwarequalität durch Testautomatisierung.",
-          items: [
-            {
-              title: "AI-Assisted Full Stack Development",
-              subtitle: "Full Stack Entwickler Weiterbildung ansehen",
-              to: "/it-kurse/full-stack-entwickler-weiterbildung/",
-              meta: "4 Module · React, Next.js & Node.js",
-              summary: "Moderne Full-Stack-Webentwicklung mit React, TypeScript, Node.js und KI-Workflows (Cursor, Claude Code).",
-            },
-            {
-              title: "SDET",
-              subtitle: "SDET Weiterbildung ansehen",
-              to: "/it-kurse/sdet-weiterbildung/",
-              meta: "Vollzeit · QA & Testautomatisierung",
-              summary: "Automatisierte Softwaretests für Web und APIs mit Java, Selenium, Playwright, Cypress und CI/CD.",
-            },
-          ],
-        },
-        {
           groupH3: "Cloud und DevOps",
           desc: "Plane hochverfügbare Cloud-Architekturen auf AWS & Azure und automatisiere Container-Infrastrukturen.",
           items: [
             {
-              title: "AWS & DevOps Engineering – KI-gestützt",
+              title: "AWS & DevOps Engineering, KI-gestützt",
               subtitle: "AWS & DevOps Weiterbildung ansehen",
               to: "/it-kurse/aws-devops-weiterbildung/",
               meta: "3 – 10 Monate · IT Grundlagen + 3 Module",
@@ -331,6 +311,26 @@ export function CoursesHubPage() {
               to: "/it-kurse/cyber-security-weiterbildung/",
               meta: "4 Module · SOC & Cloud Security",
               summary: "Von der CompTIA Security+ Vorbereitung über praxisnahe SOC-Labs bis hin zu AWS Cloud Security.",
+            },
+          ],
+        },
+        {
+          groupH3: "Softwareentwicklung und Testing",
+          desc: "Entwickle moderne Full-Stack-Webanwendungen oder sichere Softwarequalität durch Testautomatisierung.",
+          items: [
+            {
+              title: "AI-Assisted Full Stack Development",
+              subtitle: "Full Stack Entwickler Weiterbildung ansehen",
+              to: "/it-kurse/full-stack-entwickler-weiterbildung/",
+              meta: "4 Module · React, Next.js & Node.js",
+              summary: "Moderne Full-Stack-Webentwicklung mit React, TypeScript, Node.js und KI-Workflows (Cursor, Claude Code).",
+            },
+            {
+              title: "SDET",
+              subtitle: "SDET Weiterbildung ansehen",
+              to: "/it-kurse/sdet-weiterbildung/",
+              meta: "Vollzeit · QA & Testautomatisierung",
+              summary: "Automatisierte Softwaretests für Web und APIs mit Java, Selenium, Playwright, Cypress und CI/CD.",
             },
           ],
         },
@@ -451,7 +451,7 @@ export function CoursesHubPage() {
             {/* Exact H1 */}
             <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-medium tracking-[-0.025em] text-[#1a1d2e] mb-4 leading-tight">
               {isEn
-                ? "IT Courses in English & German, funded with a Bildungsgutschein"
+                ? "IT and Coding Bootcamps in Comparison, Funded with a Bildungsgutschein"
                 : "Alle IT Kurse im Vergleich, gefördert mit Bildungsgutschein"}
             </h1>
 
@@ -589,9 +589,9 @@ export function CoursesHubPage() {
               >
                 <div>
                   <div className="mb-5 pb-3 border-b border-gray-100">
-                    <h3 className="text-xl font-medium text-[#1a1d2e] mb-1">
+                    <p className="font-heading text-xl font-medium text-[#1a1d2e] mb-1">
                       {grp.groupH3}
-                    </h3>
+                    </p>
                     <p className="text-xs sm:text-sm text-gray-600">{grp.desc}</p>
                   </div>
 
@@ -607,11 +607,11 @@ export function CoursesHubPage() {
                             {item.meta}
                           </span>
                         </div>
-                        <h4 className="text-base font-medium text-[#1a1d2e] mb-1.5">
+                        <h3 className="text-base font-medium text-[#1a1d2e] mb-1.5">
                           <Link to={item.to} className="hover:text-[#e51a59] transition-colors">
                             {item.title}
                           </Link>
-                        </h4>
+                        </h3>
                         <p className="text-xs text-gray-600 leading-relaxed mb-3">
                           {item.summary}
                         </p>
@@ -673,13 +673,13 @@ export function CoursesHubPage() {
                 <span className="text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] border border-[#e51a59]/20 mb-3 inline-block">
                   {isEn ? "Complete Beginner" : "Quereinstieg"}
                 </span>
-                <h3 className="text-lg font-medium text-[#1a1d2e] mb-2 group-hover:text-[#e51a59] transition-colors">
+                <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2 group-hover:text-[#e51a59] transition-colors">
                   {isEn ? "Without prior knowledge" : "Ohne Vorkenntnisse"}
-                </h3>
+                </p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
                   {isEn
-                    ? "Start directly in Module 1 of AI Engineering, Full Stack, Cyber Security, or SDET. Or test all four IT fields in the 4-week IT Orientation Course."
-                    : "Starte in Modul 1 unserer Hauptkurse oder erprobe Programmierung, Cloud, Cyber Security und Daten im 4-wöchigen IT-Orientierungskurs."}
+                    ? "Start directly in Module 1 of AI Engineering, Cloud & DevOps, Cyber Security, Full Stack, or SDET. Or test all five IT fields in the 5-week IT Orientation Course."
+                    : "Starte in Modul 1 unserer Hauptkurse oder erprobe fünf IT-Bereiche im 5-wöchigen IT-Orientierungskurs."}
                 </p>
               </div>
               <Link
@@ -696,9 +696,9 @@ export function CoursesHubPage() {
                 <span className="text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] border border-[#e51a59]/20 mb-3 inline-block">
                   {isEn ? "Experienced Professionals" : "Fachkräfte"}
                 </span>
-                <h3 className="text-lg font-medium text-[#1a1d2e] mb-2 group-hover:text-[#e51a59] transition-colors">
+                <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2 group-hover:text-[#e51a59] transition-colors">
                   {isEn ? "With IT experience" : "Mit IT-Erfahrung"}
-                </h3>
+                </p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
                   {isEn
                     ? "Skip beginner modules via our technical placement assessment (e.g. direct entry into Module 2 for Cyber Security or Module 2/3 for AI Engineering) or earn Kubernetes CKAD in 4 weeks."
@@ -719,9 +719,9 @@ export function CoursesHubPage() {
                 <span className="text-xs font-medium px-3 py-1 rounded-full bg-[#fde8ef] text-[#e51a59] border border-[#e51a59]/20 mb-3 inline-block">
                   {isEn ? "Corporate Upskilling" : "Unternehmen"}
                 </span>
-                <h3 className="text-lg font-medium text-[#1a1d2e] mb-2 group-hover:text-[#e51a59] transition-colors">
+                <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2 group-hover:text-[#e51a59] transition-colors">
                   {isEn ? "For employers" : "Als Arbeitgeber"}
-                </h3>
+                </p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
                   {isEn
                     ? "Upskill your staff with government subsidies through the Qualifizierungschancengesetz (QCG), covering up to 100% of training fees and 75% of employee wages."
@@ -831,11 +831,11 @@ export function CoursesHubPage() {
         style={{ background: `linear-gradient(135deg, ${DARK} 0%, #2d1b3d 100%)` }}
       >
         <div className="max-w-4xl mx-auto px-5 text-center text-white">
-          <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] mb-4">
+          <p className="font-heading text-2xl sm:text-3xl font-medium tracking-[-0.02em] mb-4">
             {isEn
               ? "Find the right IT course for your career"
               : "Finde den passenden IT-Kurs für deine Karriere"}
-          </h2>
+          </p>
           <p className="text-gray-300 text-sm sm:text-base mb-8 max-w-2xl mx-auto">
             {isEn
               ? "Speak with a Clarusway advisor, explore modular options, and receive your official course offer within 24 hours."

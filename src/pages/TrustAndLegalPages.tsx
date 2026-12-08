@@ -118,7 +118,7 @@ export function AboutPage() {
                 <div className="w-10 h-10 rounded-xl bg-[#fde8ef] text-[#e51a59] flex items-center justify-center mb-4">
                   <AwardIcon className="w-5 h-5" />
                 </div>
-                <h3 className="text-lg font-medium text-[#1a1d2e] mb-2">{item.title}</h3>
+                <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2">{item.title}</p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{item.desc}</p>
               </div>
             ))}
@@ -157,7 +157,7 @@ export function AboutPage() {
               },
             ].map((card, idx) => (
               <div key={idx} className="bg-white rounded-2xl p-6 border border-gray-200 shadow-xs">
-                <h3 className="text-base font-medium text-[#1a1d2e] mb-2">{card.title}</h3>
+                <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{card.title}</p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{card.desc}</p>
               </div>
             ))}
@@ -191,22 +191,22 @@ export function AboutPage() {
       {/* H2: Location and contact */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-8">
+          <p className="font-heading text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-8">
             {isEn ? "Location and contact" : "Standort und Kontakt"}
-          </h2>
+          </p>
 
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-white rounded-2xl p-6 border border-gray-200 shadow-xs">
-              <h3 className="text-xs font-medium uppercase tracking-wider text-gray-500 mb-2">
+              <p className="font-heading text-xs font-medium uppercase tracking-wider text-gray-500 mb-2">
                 {isEn ? "Campus & Headquarters" : "Hauptsitz Deutschland"}
-              </h3>
+              </p>
               <p className="text-sm text-gray-800 font-medium mb-1">Clarusway GmbH</p>
               <p className="text-xs text-gray-600 leading-relaxed">Bataverstraße 84<br />41462 Neuss, Germany</p>
             </div>
             <div className="bg-white rounded-2xl p-6 border border-gray-200 shadow-xs">
-              <h3 className="text-xs font-medium uppercase tracking-wider text-gray-500 mb-2">
+              <p className="font-heading text-xs font-medium uppercase tracking-wider text-gray-500 mb-2">
                 {isEn ? "Email & Inquiries" : "E-Mail & Beratung"}
-              </h3>
+              </p>
               <a href="mailto:info@clarusway.de" className="text-sm text-[#e51a59] font-medium hover:underline block mb-1">
                 info@clarusway.de
               </a>
@@ -215,9 +215,9 @@ export function AboutPage() {
               </p>
             </div>
             <div className="bg-white rounded-2xl p-6 border border-gray-200 shadow-xs">
-              <h3 className="text-xs font-medium uppercase tracking-wider text-gray-500 mb-2">
+              <p className="font-heading text-xs font-medium uppercase tracking-wider text-gray-500 mb-2">
                 {isEn ? "Phone Support" : "Telefonische Beratung"}
-              </h3>
+              </p>
               <a href="tel:+4921317762749" className="text-sm text-[#e51a59] font-medium hover:underline block mb-1">
                 +49 2131 7762749
               </a>
@@ -411,7 +411,7 @@ export function SuccessStoriesPage() {
                 </p>
                 <div className="flex items-center justify-between pt-4 border-t border-gray-200">
                   <div>
-                    <h3 className="text-sm font-medium text-[#1a1d2e]">{r.name}</h3>
+                    <p className="font-heading text-sm font-medium text-[#1a1d2e]">{r.name}</p>
                     <p className="text-xs text-gray-500">{r.track}</p>
                   </div>
                   <a
@@ -440,7 +440,7 @@ export function SuccessStoriesPage() {
             {programStories.map((item, idx) => (
               <div key={idx} className="bg-white rounded-2xl p-6 border border-gray-200 shadow-xs flex flex-col justify-between">
                 <div>
-                  <h3 className="text-base font-medium text-[#1a1d2e] mb-2">{item.program}</h3>
+                  <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{item.program}</p>
                   <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">{item.story}</p>
                 </div>
                 <Link to={item.to} className="text-xs font-medium text-[#e51a59] hover:underline inline-flex items-center gap-1">
@@ -584,7 +584,7 @@ export function CareerManagementPage() {
               },
             ].map((p, i) => (
               <div key={i} style={{ backgroundColor: SOFT_BG }} className="rounded-2xl p-6 border border-gray-200">
-                <h3 className="text-base font-medium text-[#1a1d2e] mb-2">{p.title}</h3>
+                <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{p.title}</p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{p.desc}</p>
               </div>
             ))}
@@ -621,7 +621,7 @@ export function CareerManagementPage() {
               },
             ].map((card, idx) => (
               <div key={idx} className="bg-white rounded-2xl p-6 border border-gray-200 shadow-xs">
-                <h3 className="text-base font-medium text-[#1a1d2e] mb-2">{card.title}</h3>
+                <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{card.title}</p>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{card.desc}</p>
               </div>
             ))}
@@ -701,7 +701,7 @@ export function EventsPage() {
           displayDate: "July 23, 2026",
           time: "18:00 – 19:15 CET",
           tag: "Funding Info Session",
-          desc: "Learn step by step how to prepare for your Agentur für Arbeit or Jobcenter appointment and receive your German Maßnahmeangebot.",
+          desc: "Learn step by step how to prepare for your Agentur für Arbeit or Jobcenter appointment and receive your Maßnahmeangebot.",
         },
         {
           id: "ai-workshop",
@@ -997,7 +997,7 @@ export function ConsultationPage() {
     : "Kostenlose Beratung zu Kurs und Förderung | Clarusway";
 
   const metaDescription = isEn
-    ? "Book your free 1-on-1 IT career consultation at Clarusway Germany. Get your official German Maßnahmeangebot for a Bildungsgutschein within 24 hours."
+    ? "Book your free 1-on-1 IT career consultation at Clarusway Germany. Get your official Maßnahmeangebot for a Bildungsgutschein within 24 hours."
     : "Buche deine kostenlose und unverbindliche Studienberatung bei Clarusway. Wir prüfen deinen Anspruch auf einen Bildungsgutschein und erstellen dein Angebot in 24 Stunden.";
 
   const consultFaqs = isEn
@@ -1007,7 +1007,7 @@ export function ConsultationPage() {
           a: "Yes. The consultation is completely free of charge. We discuss your technical background, career goals, and clarify whether you are eligible for 100% funding via Bildungsgutschein, AVGS, or QCG.",
         },
         {
-          q: "How fast do I receive the German Maßnahmeangebot for the Agentur für Arbeit?",
+          q: "How fast do I receive the Maßnahmeangebot for the Agentur für Arbeit?",
           a: "Within 24 hours of your consultation call, we send you your complete official Maßnahmeangebot with all required AZAV numbers and descriptions in German.",
         },
         {
@@ -1102,7 +1102,7 @@ export function ConsultationPage() {
                         desc: "Verify your funding eligibility with the Agentur für Arbeit, Jobcenter, or QCG.",
                       },
                       {
-                        title: "3. Official German Maßnahmeangebot in 24h",
+                        title: "3. Official Maßnahmeangebot in 24h",
                         desc: "Receive the complete AZAV course offer in German ready to hand to your caseworker.",
                       },
                     ]
@@ -1125,7 +1125,7 @@ export function ConsultationPage() {
                     key={i}
                     className="bg-white rounded-xl p-4 border border-gray-200/80 shadow-2xs"
                   >
-                    <h3 className="text-sm font-medium text-[#1a1d2e] mb-1">{item.title}</h3>
+                    <p className="font-heading text-sm font-medium text-[#1a1d2e] mb-1">{item.title}</p>
                     <p className="text-xs text-gray-600">{item.desc}</p>
                   </div>
                 ))}
@@ -1140,14 +1140,14 @@ export function ConsultationPage() {
                     <div className="w-12 h-12 rounded-full bg-[#fde8ef] text-[#e51a59] flex items-center justify-center mx-auto mb-4">
                       <CheckCircleIcon className="w-6 h-6" />
                     </div>
-                    <h2 className="text-2xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-2">
+                    <p className="font-heading text-2xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-2">
                       {isEn
                         ? "Thank you for your consultation request!"
                         : "Vielen Dank für deine Anfrage!"}
-                    </h2>
+                    </p>
                     <p className="text-sm text-gray-600 mb-6 leading-relaxed">
                       {isEn
-                        ? `A Clarusway career advisor will contact you at ${email} within 24 hours to schedule your consultation and prepare your German Maßnahmeangebot.`
+                        ? `A Clarusway career advisor will contact you at ${email} within 24 hours to schedule your consultation and prepare your Maßnahmeangebot.`
                         : `Unsere Studienberatung meldet sich innerhalb von 24 Stunden unter ${email} bei dir, um dein persönliches Maßnahmeangebot für den Bildungsgutschein fertigzustellen.`}
                     </p>
                     <Link

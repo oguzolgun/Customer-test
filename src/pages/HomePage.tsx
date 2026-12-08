@@ -62,8 +62,8 @@ function AreaIcon({ type }: { type: string }) {
 const HERO_COPY = {
   en: {
     badge: "AZAV-Certified IT Academy · 100% Funded with Bildungsgutschein",
-    h1Lead: "Start your IT career — ",
-    h1Highlight: "live online, interactive and practice-oriented",
+    h1Lead: "Live Online IT and Coding Bootcamps, ",
+    h1Highlight: "Funded with Bildungsgutschein",
     rating: "4.9/5 — Google & Career Karma Reviews",
     desc: "Live online trainings for career changers and tech professionals — in English & German. All programs are AZAV-certified and 100% fundable with a Bildungsgutschein from the Agentur für Arbeit or Jobcenter.",
     primaryBtn: "Free consultation",
@@ -97,11 +97,11 @@ export function HomePage() {
 
   // Exact Title from German SEO Plan Page 21 & English SEO Plan Page 13
   const metaTitle = isEn
-    ? "IT Training in English for a Career in Germany | Clarusway"
+    ? "IT and Coding Bootcamps with Bildungsgutschein, Live Online | Clarusway"
     : "IT Weiterbildung online mit Bildungsgutschein | Clarusway";
 
   const metaDescription = isEn
-    ? "Live online IT trainings: AI Engineering, Cloud & DevOps Engineering, Cyber Security, Full Stack, and SDET. Instruction in English & German. 100% funded with a Bildungsgutschein."
+    ? "Live online IT trainings: AI Engineering, Cloud & DevOps Engineering, Cyber Security, Full Stack, and SDET. Instruction in English. 100% funded with a Bildungsgutschein."
     : "Praxisnahe IT-Weiterbildungen in AI Engineering, Cloud & DevOps, Cyber Security, Full Stack und SDET. AZAV-zertifiziert, 100 % förderbar mit Bildungsgutschein.";
 
 
@@ -503,9 +503,9 @@ export function HomePage() {
                     </span>
                   </div>
 
-                  <h3 className="text-lg font-medium text-[#1a1d2e] mb-2 group-hover:text-[#e51a59] transition-colors">
+                  <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2 group-hover:text-[#e51a59] transition-colors">
                     <Link to={area.to}>{area.title}</Link>
-                  </h3>
+                  </p>
                   <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
                     {area.desc}
                   </p>
@@ -743,7 +743,7 @@ export function HomePage() {
                       </span>
                     </div>
 
-                    <h3 className="text-lg font-medium text-[#1a1d2e] mb-2">{step.title}</h3>
+                    <p className="font-heading text-lg font-medium text-[#1a1d2e] mb-2">{step.title}</p>
                     <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
                       {step.desc}
                     </p>
@@ -815,7 +815,7 @@ export function HomePage() {
                   <div className="w-9 h-9 rounded-xl bg-[#fde8ef] text-[#e51a59] flex items-center justify-center mb-3">
                     <CheckCircleIcon className="w-5 h-5" />
                   </div>
-                  <h3 className="text-base font-medium text-[#1a1d2e] mb-2">{pillar.title}</h3>
+                  <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{pillar.title}</p>
                   <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{pillar.desc}</p>
                 </div>
               </div>
@@ -830,9 +830,9 @@ export function HomePage() {
       <section style={{ backgroundColor: SOFT_BG }} className="py-14 border-t border-b border-gray-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8">
-            <h2 className="text-xl sm:text-2xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-2">
+            <p className="font-heading text-xl sm:text-2xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-2">
               {isEn ? "Certified and recognized" : "Zertifiziert und anerkannt"}
-            </h2>
+            </p>
             <p className="text-xs sm:text-sm text-gray-500">
               {isEn
                 ? "Accredited continuing education provider and verified partner in leading tech ecosystems."
@@ -872,9 +872,9 @@ export function HomePage() {
               >
                 {isEn ? "Alumni Reviews" : "Absolventenstimmen"}
               </span>
-              <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e]">
+              <p className="font-heading text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e]">
                 {isEn ? "What graduates say" : "Erfahrungen von Clarusway Absolventen"}
-              </h2>
+              </p>
             </div>
 
             <Link
@@ -968,11 +968,11 @@ export function HomePage() {
         style={{ background: `linear-gradient(135deg, ${DARK} 0%, #2d1b3d 100%)` }}
       >
         <div className="max-w-4xl mx-auto px-5 text-center text-white">
-          <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] mb-4">
+          <p className="font-heading text-2xl sm:text-3xl font-medium tracking-[-0.02em] mb-4">
             {isEn
               ? "Ready for your IT career? Book your free consultation now."
               : "Bereit für deine IT-Karriere? Vereinbare jetzt dein kostenloses Beratungsgespräch."}
-          </h2>
+          </p>
           <p className="text-gray-300 text-sm sm:text-base mb-8 max-w-2xl mx-auto">
             {isEn
               ? "We review your eligibility for a Bildungsgutschein or AVGS and prepare your official course offer within 24 hours."
