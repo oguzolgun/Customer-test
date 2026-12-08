@@ -16,10 +16,10 @@ export default function Footer() {
             title: "IT-Kurse",
             links: [
               { label: "Alle IT-Kurse", to: "/it-kurse/" },
-              { label: "AI Engineer Weiterbildung", to: "/it-kurse/ai-engineer-weiterbildung/" },
-              { label: "AI-Assisted Full Stack Entwickler Weiterbildung", to: "/it-kurse/full-stack-entwickler-weiterbildung/" },
-              { label: "AI-Enhanced Cyber Security Weiterbildung", to: "/it-kurse/cyber-security-weiterbildung/" },
+              { label: "AI Engineering", to: "/it-kurse/ai-engineer-weiterbildung/" },
               { label: "AWS & DevOps Engineering – KI-gestützt", to: "/it-kurse/aws-devops-weiterbildung/" },
+              { label: "AI-Enhanced Cyber Security Weiterbildung", to: "/it-kurse/cyber-security-weiterbildung/" },
+              { label: "AI-Assisted Full Stack Entwickler Weiterbildung", to: "/it-kurse/full-stack-entwickler-weiterbildung/" },
               { label: "SDET Weiterbildung", to: "/it-kurse/sdet-weiterbildung/" },
               { label: "Kubernetes CKAD Zertifikat Kurs", to: "/it-kurse/kubernetes-ckad-zertifikat-kurs/" },
               { label: "IT-Orientierungskurs", to: "/it-orientierungskurs/" },
@@ -41,8 +41,9 @@ export default function Footer() {
               { label: "Alle Ratgeber", to: "/ratgeber/" },
               { label: "Weiterbildung über Arbeitsagentur", to: "/ratgeber/weiterbildung-arbeitsagentur/" },
               { label: "Quereinstieg in die IT", to: "/ratgeber/quereinstieg-it/" },
-              { label: "Was macht ein SOC Analyst?", to: "/ratgeber/soc-analyst/" },
               { label: "Agentic AI einfach erklärt", to: "/ratgeber/agentic-ai/" },
+              { label: "Was macht ein DevOps Engineer?", to: "/ratgeber/devops-engineer/" },
+              { label: "Was macht ein SOC Analyst?", to: "/ratgeber/soc-analyst/" },
               { label: "Full-Stack-Entwickler werden", to: "/ratgeber/full-stack-entwickler/" },
             ],
           },
@@ -71,10 +72,10 @@ export default function Footer() {
             title: "Courses",
             links: [
               { label: "All courses", to: "/it-courses/" },
-              { label: "AI Engineering Bootcamp", to: "/it-courses/ai-engineering/" },
-              { label: "AI-Assisted Full Stack Development", to: "/it-courses/full-stack-developer/" },
+              { label: "AI Engineering", to: "/it-courses/ai-engineering/" },
+              { label: "AI-Enhanced AWS & DevOps Engineering", to: "/it-courses/devops-aws/" },
               { label: "AI-Enhanced Cyber Security Analyst", to: "/it-courses/cyber-security/" },
-              { label: "AWS & DevOps Engineering – AI-Enhanced", to: "/it-courses/devops-aws/" },
+              { label: "AI-Assisted Full Stack Development", to: "/it-courses/full-stack-developer/" },
               { label: "SDET Course", to: "/it-courses/software-development-engineer-in-test/" },
               { label: "Kubernetes CKAD Course", to: "/it-courses/kubernetes-ckad-certification-course/" },
               { label: "IT Orientation Course", to: "/it-orientation-course/" },
@@ -96,9 +97,9 @@ export default function Footer() {
               { label: "All guides", to: "/guides/" },
               { label: "What does a Data Analyst do?", to: "/guides/data-analyst/" },
               { label: "What is an AI Engineer?", to: "/guides/ai-engineer/" },
-              { label: "What is a Full Stack Developer?", to: "/guides/full-stack-developer/" },
-              { label: "What does a SOC Analyst do?", to: "/guides/soc-analyst/" },
               { label: "What does a DevOps Engineer do?", to: "/guides/devops-engineer/" },
+              { label: "What does a SOC Analyst do?", to: "/guides/soc-analyst/" },
+              { label: "What is a Full Stack Developer?", to: "/guides/full-stack-developer/" },
             ],
           },
           {
@@ -142,13 +143,12 @@ export default function Footer() {
             </Link>
             <p className="text-xs text-gray-300 leading-relaxed max-w-sm">
               {lang === "de"
-                ? "Clarusway GmbH ist ein AZAV-zertifizierter Bildungsträger in Deutschland. Live-Online-IT-Weiterbildungen mit 100 % Förderung über Bildungsgutschein (Agentur für Arbeit & Jobcenter) und Qualifizierungschancengesetz."
-                : "Clarusway GmbH is an AZAV-certified education provider in Germany offering live online IT bootcamps in English, Turkish, and German — 100% fundable with a Bildungsgutschein (education voucher) from the Agentur für Arbeit or Jobcenter."}
+                ? "Clarusway GmbH ist ein AZAV-zertifiziertes Weiterbildungszentrum in Deutschland. Live-Online-IT-Weiterbildungen mit 100 % Förderung über Bildungsgutschein (Agentur für Arbeit & Jobcenter) und Qualifizierungschancengesetz."
+                : "Clarusway GmbH is an AZAV-certified training center in Germany offering live online IT Courses in English and German — 100% fundable with a Bildungsgutschein (education voucher) from the Agentur für Arbeit or Jobcenter."}
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               {[
                 "AZAV Zertifiziert",
-                "AWS Select Tier Partner",
                 "Bildungsgutschein 100%",
                 "Kursnet / meinNOW",
               ].map((b) => (

@@ -37,8 +37,8 @@ export function AboutPage() {
     : "Über Clarusway, AZAV-zertifizierter Bildungsträger | Clarusway";
 
   const metaDescription = isEn
-    ? "Clarusway GmbH (Neuss, Germany) is an AZAV-certified IT training provider and AWS Select Tier Partner offering live online IT bootcamps."
-    : "Clarusway GmbH mit Sitz in Neuss ist ein AZAV-zertifizierter Bildungsträger und offizieller AWS Select Tier Partner für praxisnahe IT-Weiterbildungen.";
+    ? "Clarusway GmbH (Neuss, Germany) is an AZAV-certified IT training center offering live online IT courses."
+    : "Clarusway GmbH mit Sitz in Neuss ist ein AZAV-zertifiziertes Weiterbildungszentrum für praxisnahe IT-Weiterbildungen.";
 
   const breadcrumbItems = [{ label: isEn ? "About Us" : "Über uns" }];
 
@@ -67,8 +67,8 @@ export function AboutPage() {
             </h1>
             <p className="text-gray-700 text-base sm:text-lg leading-relaxed mb-6">
               {isEn
-                ? "Clarusway GmbH, headquartered in Neuss, is an officially AZAV-certified continuing education provider in Germany and an Amazon Web Services (AWS) Select Tier Consulting Partner. Clarusway prepares career changers and tech professionals for roles in AI Engineering, Data Analytics, Full Stack Development, Cyber Security, Cloud/DevOps, and Software Testing."
-                : "Die Clarusway GmbH mit Sitz in Neuss ist ein staatlich nach AZAV zugelassener Bildungsträger und offizieller AWS Select Tier Consulting Partner. Wir qualifizieren Quereinsteiger und Fachkräfte im Live-Online-Unterricht für gefragte IT-Berufe in Deutschland."}
+                ? "Clarusway GmbH, headquartered in Neuss, is an officially AZAV-certified training center in Germany. Clarusway prepares career changers and tech professionals for roles in AI Engineering, Cloud & DevOps Engineering, Cyber Security, Full Stack Development, and Software Testing."
+                : "Die Clarusway GmbH mit Sitz in Neuss ist ein staatlich nach AZAV zugelassenes Weiterbildungszentrum. Wir qualifizieren Quereinsteiger und Fachkräfte im Live-Online-Unterricht für gefragte IT-Berufe."}
             </p>
             <Link
               to={consultPath}
@@ -98,10 +98,10 @@ export function AboutPage() {
                   : "Zugelassener Träger nach dem Recht der Arbeitsförderung (AZAV) — 100 % förderfähig über Bildungsgutschein, AVGS und Qualifizierungschancengesetz.",
               },
               {
-                title: "AWS Select Tier Consulting Partner",
+                title: isEn ? "Industry-Aligned Cloud & AI Curricula" : "Praxisnahe Cloud- & KI-Lehrpläne",
                 desc: isEn
-                  ? "Official partner in the Amazon Web Services Partner Network. Curricula align directly with current cloud and security architecture standards."
-                  : "Offizieller Partner im Amazon Web Services Partner Network. Unsere Cloud- und Security-Lehrpläne orientieren sich direkt an aktuellen Industriestandards.",
+                  ? "Our curricula align directly with current cloud, DevOps, security, and AI architecture standards."
+                  : "Unsere Cloud-, Security- und KI-Lehrpläne orientieren sich direkt an aktuellen Industriestandards.",
               },
               {
                 title: isEn ? "Live Small-Group Instruction" : "Live-Unterricht in Kleingruppen",
@@ -152,8 +152,8 @@ export function AboutPage() {
               {
                 title: isEn ? "Multilingual Cohorts" : "Mehrsprachiger Unterricht",
                 desc: isEn
-                  ? "Instruction available in English, German, or Turkish cohorts to facilitate deep understanding of complex technical concepts."
-                  : "Unterricht in Kohorten auf Deutsch, Englisch oder Türkisch für optimalen Lernerfolg und barrierefreien Wissensaufbau.",
+                  ? "Instruction available in English or German cohorts to facilitate deep understanding of complex technical concepts."
+                  : "Unterricht in Kohorten auf Deutsch oder Englisch für optimalen Lernerfolg und barrierefreien Wissensaufbau.",
               },
             ].map((card, idx) => (
               <div key={idx} className="bg-white rounded-2xl p-6 border border-gray-200 shadow-xs">
@@ -321,7 +321,7 @@ export function SuccessStoriesPage() {
 
   const programStories = [
     {
-      program: isEn ? "AI Engineering Bootcamp" : "AI Engineer Weiterbildung",
+      program: isEn ? "AI Engineering" : "AI Engineer Weiterbildung",
       to: isEn ? "/it-courses/ai-engineering/" : "/it-kurse/ai-engineer-weiterbildung/",
       story: isEn
         ? "From marketing analyst to Junior AI Engineer building enterprise RAG pipelines in Frankfurt."
@@ -540,7 +540,7 @@ export function CareerManagementPage() {
             </h1>
             <p className="text-gray-700 text-base sm:text-lg leading-relaxed mb-6">
               {isEn
-                ? "Every Clarusway bootcamp includes structured Career Management dedicated to preparing graduates for technical hiring processes in Germany."
+                ? "Every Clarusway training program includes structured Career Management dedicated to preparing graduates for technical hiring processes in Germany."
                 : "In jeder Clarusway-Weiterbildung ist unser strukturiertes Karriere-Management integriert — speziell abgestimmt auf Fachgespräche und Anforderungen deutscher IT-Teams."}
             </p>
             <Link
@@ -710,7 +710,7 @@ export function EventsPage() {
           displayDate: "July 30, 2026",
           time: "18:30 – 20:00 CET",
           tag: "Live Workshop",
-          desc: "Discover how Python, RAG, and autonomous AI agents work in practice and meet the instructors of the AI Engineering Bootcamp.",
+          desc: "Discover how Python, RAG, and autonomous AI agents work in practice and meet the instructors of the AI Engineering.",
         },
         {
           id: "cyber-soc",
@@ -1012,7 +1012,7 @@ export function ConsultationPage() {
         },
         {
           q: "In which language can the consultation be conducted?",
-          a: "Consultations can be held in English, German, or Turkish, whichever language you feel most confident speaking.",
+          a: "Consultations can be held in English or German, whichever language you feel most confident speaking.",
         },
       ]
     : [
@@ -1026,7 +1026,7 @@ export function ConsultationPage() {
         },
         {
           q: "In welcher Sprache findet die Beratung statt?",
-          a: "Unsere Bildungsberater sprechen Deutsch, Englisch und Türkisch. Du wählst einfach deine bevorzugte Sprache aus.",
+          a: "Unsere Bildungsberater sprechen Deutsch und Englisch. Du wählst einfach deine bevorzugte Sprache aus.",
         },
       ];
 
@@ -1079,7 +1079,7 @@ export function ConsultationPage() {
 
               <p className="text-gray-700 text-sm sm:text-base leading-relaxed mb-6">
                 {isEn
-                  ? "In a personal 1-on-1 call (available in English, Turkish, or German), a Clarusway advisor helps you choose the right IT bootcamp or module combination and prepares all German AZAV documents for your Agentur für Arbeit or Jobcenter appointment."
+                  ? "In a personal 1-on-1 call (available in English or German), a Clarusway advisor helps you choose the right IT bootcamp or module combination and prepares all AZAV documents for your Agentur für Arbeit or Jobcenter appointment."
                   : "Im persönlichen 1:1-Beratungsgespräch finden wir heraus, welcher IT-Kurs oder welches Einzelmodul optimal zu deinem Vorwissen passt, und bereiten alle Unterlagen für deinen Bildungsgutschein vor."}
               </p>
 
@@ -1216,7 +1216,7 @@ export function ConsultationPage() {
                         className="w-full bg-[#f6f7fb] border border-gray-200 rounded-xl px-4 py-3 text-sm text-[#1a1d2e] focus:outline-none focus:border-[#e51a59]"
                       >
                         <option value="ai-engineering">
-                          {isEn ? "AI Engineering Bootcamp" : "AI Engineer Weiterbildung"}
+                          {isEn ? "AI Engineering" : "AI Engineer Weiterbildung"}
                         </option>
                         <option value="full-stack">
                           {isEn ? "Full Stack Web Development" : "Full Stack Entwickler Weiterbildung"}

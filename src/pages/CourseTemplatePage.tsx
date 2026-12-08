@@ -143,20 +143,20 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
 
   const schemaOfficialMap: Record<string, { en: { name: string; alt: string; time: string }; de: { name: string; alt: string; time: string } }> = {
     "ai-engineering": {
-      en: { name: "AI Engineering", alt: "AI Engineering Bootcamp", time: "P32W" },
-      de: { name: "AI Engineering", alt: "AI Engineer Weiterbildung", time: "P32W" },
+      en: { name: "AI Engineering", alt: "AI Engineering Training", time: "P33W" },
+      de: { name: "AI Engineering", alt: "AI Engineer Weiterbildung", time: "P33W" },
     },
     "full-stack": {
-      en: { name: "AI-Assisted Full Stack Development", alt: "Full Stack Web Development Bootcamp", time: "P9M" },
-      de: { name: "AI-Assisted Full Stack Development", alt: "Full Stack Entwickler Weiterbildung", time: "P9M" },
+      en: { name: "AI-Assisted Full Stack Development", alt: "Full Stack Web Development Training", time: "P11M" },
+      de: { name: "AI-Assisted Full Stack Development", alt: "Full Stack Entwickler Weiterbildung", time: "P11M" },
     },
     "cyber-security": {
       en: { name: "AI-Enhanced Cyber Security Analyst (SOC) & Cloud Security", alt: "Cyber Security Course", time: "P9M" },
       de: { name: "AI-Enhanced Cyber Security Analyst (SOC) & Cloud Security", alt: "Cyber Security Weiterbildung", time: "P9M" },
     },
     "aws-devops": {
-      en: { name: "AI-Enhanced AWS Solutions Architect/DevOps Engineer", alt: "AWS Solutions Architect & DevOps Training", time: "P8M" },
-      de: { name: "AI-Enhanced AWS Solutions Architect/DevOps Engineer", alt: "AWS Solutions Architect & DevOps Weiterbildung", time: "P8M" },
+      en: { name: "AI-Enhanced AWS & DevOps Engineering", alt: "AI-Enhanced AWS & DevOps Engineering Training", time: "P10M" },
+      de: { name: "AWS & DevOps Engineering – KI-gestützt", alt: "AWS & DevOps Engineering Weiterbildung", time: "P10M" },
     },
     "sdet": {
       en: { name: "Software Development Engineer in Test (SDET)", alt: "SDET Course", time: "P6M" },
@@ -167,7 +167,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
       de: { name: "Kubernetes CKAD", alt: "Kubernetes CKAD Zertifikat Kurs", time: "P4W" },
     },
     "it-orientation": {
-      en: { name: "IT Orientation Course", alt: "IT Orientation Course", time: "P4W" },
+      en: { name: "IT Orientation Course", alt: "IT Orientation Course", time: "P5W" },
       de: { name: "IT-Orientierungskurs", alt: "IT-Orientierungskurs mit AVGS", time: "P4W" },
     },
   };
@@ -421,8 +421,8 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
             title = lang === "en" ? "3 Cohort Languages" : "3 Unterrichtssprachen";
             subtitle =
               lang === "en"
-                ? "German, English & Turkish (Live)"
-                : "Deutsch, Englisch & Türkisch (Live)";
+                ? "German & English (Live)"
+                : "Deutsch & Englisch (Live)";
           } else if (val === "AZAV") {
             title = "AZAV-Zertifiziert";
             subtitle = label.includes("Bildungsgutschein")
@@ -1425,8 +1425,8 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                 </p>
               </div>
               <div className="shrink-0 bg-white/10 border border-white/15 rounded-xl px-5 py-3 text-center">
-                <p className="text-xs text-gray-300">Amazon Web Services</p>
-                <p className="text-sm font-medium text-white">Select Tier Partner</p>
+                <p className="text-xs text-gray-300">AZAV & Cloud</p>
+                <p className="text-sm font-medium text-white">Industry Standard</p>
               </div>
             </div>
           )}

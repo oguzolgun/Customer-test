@@ -38,14 +38,14 @@ export function FinancingHubPage() {
     : "IT Weiterbildung finanzieren, alle Förderwege | Clarusway";
 
   const metaDescription = isEn
-    ? "Learn how to finance your Clarusway IT bootcamp in Germany: 100% funded with a Bildungsgutschein, AVGS voucher, Qualifizierungschancengesetz, or flexible installments."
+    ? "Learn how to finance your Clarusway IT training program in Germany: 100% funded with a Bildungsgutschein, AVGS voucher, Qualifizierungschancengesetz, or flexible installments."
     : "Alle Förderwege für deine IT-Weiterbildung bei Clarusway: 100 % Kostenübernahme mit Bildungsgutschein, AVGS, Qualifizierungschancengesetz (QCG) oder Ratenzahlung.";
 
   const faqs = isEn
     ? [
         {
           q: "Which funding option covers 100% of the tuition?",
-          a: "Both the Bildungsgutschein (for main IT bootcamps) and the AVGS voucher (for the 4-week IT Orientation Course) cover 100% of tuition fees through the Agentur für Arbeit or Jobcenter.",
+          a: "Both the Bildungsgutschein (for main IT training programs) and the AVGS voucher (for the 5-week IT Orientation Course) cover 100% of tuition fees through the Agentur für Arbeit or Jobcenter.",
         },
         {
           q: "Can employed people get state funding in Germany?",
@@ -53,7 +53,7 @@ export function FinancingHubPage() {
         },
         {
           q: "Does Clarusway help with the German application forms?",
-          a: "Yes. Clarusway prepares your official course offer (Maßnahmeangebot) in German within 24 hours and coaches you in your preferred language (English, Turkish, or German) on how to present it to your advisor.",
+          a: "Yes. Clarusway prepares your official course offer (Maßnahmeangebot) in German within 24 hours and coaches you in your preferred language (English or German) on how to present it to your advisor.",
         },
       ]
     : [
@@ -165,7 +165,7 @@ export function FinancingHubPage() {
                   </td>
                   <td className="py-4 px-5 font-medium text-[#e51a59]">100 %</td>
                   <td className="py-4 px-5">
-                    {isEn ? "All main IT bootcamps & modules" : "Alle IT-Weiterbildungen & Module"}
+                    {isEn ? "All main IT training programs & modules" : "Alle IT-Weiterbildungen & Module"}
                   </td>
                 </tr>
                 <tr className="bg-[#f6f7fb]">
@@ -251,7 +251,7 @@ export function FinancingHubPage() {
                 </h3>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
-                    ? "The primary state education voucher issued by the Agentur für Arbeit or Jobcenter under § 81 SGB III. It covers 100% of your tuition fees, exam fees, and course materials for all Clarusway IT bootcamps."
+                    ? "The primary state education voucher issued by the Agentur für Arbeit or Jobcenter under § 81 SGB III. It covers 100% of your tuition fees, exam fees, and course materials for all Clarusway IT training programs."
                     : "Der offizielle Bildungsgutschein nach § 81 SGB III übernimmt 100 % der Lehrgangsgebühren, Prüfungsgebühren und Lernmittel für alle AZAV-zertifizierten Clarusway IT-Weiterbildungen."}
                 </p>
 
@@ -320,7 +320,7 @@ export function FinancingHubPage() {
                 </h3>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
-                    ? "If you want to test whether IT suits your skills before committing, the AVGS voucher covers 100% of the 4-week IT Orientation Course without reducing your later Bildungsgutschein entitlement."
+                    ? "If you want to test whether IT suits your skills before committing, the AVGS voucher covers 100% of the 5-week IT Orientation Course without reducing your later Bildungsgutschein entitlement."
                     : "Wenn du noch unsicher bist, welcher IT-Zweig zu dir passt, fördert der AVGS-Gutschein den 4-wöchigen IT-Orientierungskurs zu 100 % — dein späterer Anspruch auf einen Bildungsgutschein bleibt voll erhalten."}
                 </p>
 
@@ -440,7 +440,7 @@ export function FinancingHubPage() {
                 </h2>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
-                    ? "Navigating German bureaucratic processes can be overwhelming. Our multilingual advisory team supports you in English, Turkish, or German with all required paperwork, justifications, and preparation."
+                    ? "Navigating German bureaucratic processes can be overwhelming. Our multilingual advisory team supports you in English or German with all required paperwork, justifications, and preparation."
                     : "Wir lassen dich mit den Behörden nicht allein: Unser erfahrenes Beratungsteam erstellt alle Bescheinigungen und bereitet dich optimal auf dein Gespräch beim Kostenträger vor."}
                 </p>
 
@@ -530,10 +530,10 @@ export function BildungsgutscheinPage() {
         },
         {
           title: "Step 2: Book your free consultation at Clarusway",
-          desc: "Speak with a Clarusway advisor (available in English, Turkish, or German) to select the IT bootcamp or module combination that fits your background and the German job market.",
+          desc: "Speak with a Clarusway advisor (available in English or German) to select the IT training program or module combination that fits your background and the German job market.",
         },
         {
-          title: "Step 3: Receive your German course offer (Maßnahmeangebot)",
+          title: "Step 3: Receive your official course offer (Maßnahmeangebot)",
           desc: "Clarusway prepares your official AZAV Maßnahmeangebot in German (including Maßnahmenummer, syllabus, and job market justification) within 24 hours.",
         },
         {
@@ -580,7 +580,7 @@ export function BildungsgutscheinPage() {
         },
         {
           q: "Can I get a Bildungsgutschein without fluent German?",
-          a: "Yes. Clarusway bootcamps offer instruction in English, Turkish, and German cohorts and are officially AZAV-certified in Germany. Clarusway prepares all official German documentation (Maßnahmeangebot) for your advisor appointment and guides you step by step.",
+          a: "Yes. Clarusway bootcamps offer instruction in English and German cohorts and are officially AZAV-certified in Germany. Clarusway prepares all official documentation (Maßnahmeangebot) for your advisor appointment and guides you step by step.",
         },
         {
           q: "What is the difference between Agentur für Arbeit and Jobcenter?",
@@ -588,11 +588,11 @@ export function BildungsgutscheinPage() {
         },
         {
           q: "How long does it take to get a Bildungsgutschein approved?",
-          a: "The process typically takes 2 to 4 weeks: you book a free consultation at Clarusway, receive your customized German course offer within 24 hours, schedule your appointment with your agency caseworker, and submit the voucher to start your cohort.",
+          a: "The process typically takes 2 to 4 weeks: you book a free consultation at Clarusway, receive your customized course offer within 24 hours, schedule your appointment with your agency caseworker, and submit the voucher to start your cohort.",
         },
         {
           q: "What documents does Clarusway provide for my appointment?",
-          a: "Clarusway provides an official German course offer (Maßnahmeangebot) containing the AZAV Maßnahmenummer, detailed module breakdown, start dates, and written labor market justification demonstrating high demand for your chosen IT role.",
+          a: "Clarusway provides an official course offer (Maßnahmeangebot) containing the AZAV Maßnahmenummer, detailed module breakdown, start dates, and written labor market justification demonstrating high demand for your chosen IT role.",
         },
       ]
     : [
@@ -678,7 +678,7 @@ export function BildungsgutscheinPage() {
 
               <p className="text-gray-700 text-base sm:text-lg leading-relaxed mb-6">
                 {isEn
-                  ? "A Bildungsgutschein (education voucher) is an official funding commitment issued by the Agentur für Arbeit (Federal Employment Agency) or Jobcenter in Germany. It covers 100% of the tuition fees for AZAV-certified Clarusway IT bootcamps."
+                  ? "A Bildungsgutschein (education voucher) is an official funding commitment issued by the Agentur für Arbeit (Federal Employment Agency) or Jobcenter in Germany. It covers 100% of the tuition fees for AZAV-certified Clarusway IT training programs."
                   : "Mit einem Bildungsgutschein der Agentur für Arbeit oder des Jobcenters werden die Kosten deiner AZAV-zertifizierten IT-Weiterbildung bei Clarusway zu 100 % übernommen. Hier erfährst du alles zu Voraussetzungen, Antragstellung und Vorbereitung."}
               </p>
 
@@ -1062,8 +1062,8 @@ export function BildungsgutscheinPage() {
                 </h2>
                 <p className="text-gray-300 text-xs sm:text-sm leading-relaxed mb-4">
                   {isEn
-                    ? "Clarusway offers live online IT training with instruction in English, Turkish, and German cohorts. For your appointment at the Agentur für Arbeit or Jobcenter, Clarusway provides your complete application package in German so your advisor has every required AZAV number and justification."
-                    : "Unsere Weiterbildungen werden live online in Kohorten auf Deutsch, Englisch oder Türkisch angeboten. Unsere Förderberatung vorab und während des Kurses begleitet dich selbstverständlich auch durchgehend auf Deutsch."}
+                    ? "Clarusway offers live online IT training with instruction in English and German cohorts. For your appointment at the Agentur für Arbeit or Jobcenter, Clarusway provides your complete application package in German so your advisor has every required AZAV number and justification."
+                    : "Unsere Weiterbildungen werden live online in Kohorten auf Deutsch oder Englisch angeboten. Unsere Förderberatung vorab und während des Kurses begleitet dich selbstverständlich auch durchgehend auf Deutsch."}
                 </p>
               </div>
               <Link
@@ -1095,7 +1095,7 @@ export function BildungsgutscheinPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {(isEn
               ? [
-                  { title: "AI Engineering Bootcamp", to: "/it-courses/ai-engineering/", meta: "33 Weeks · Data, ML & Agentic AI" },
+                  { title: "AI Engineering", to: "/it-courses/ai-engineering/", meta: "33 Weeks · Data, ML & Agentic AI" },
                   { title: "AI-Assisted Full Stack Developer Course", to: "/it-courses/full-stack-developer/", meta: "4 Modules · React, Next.js & Node.js" },
                   { title: "AI-Enhanced Cyber Security Analyst Course", to: "/it-courses/cyber-security/", meta: "4 Modules · Security+, SOC & Cloud" },
                   { title: "AWS Solutions Architect & DevOps Training", to: "/it-courses/devops-aws/", meta: "3–8 Months · AWS, K8s & Terraform" },
@@ -1189,7 +1189,7 @@ export function AvgsPage() {
         },
         {
           q: "Does an AVGS affect my later Bildungsgutschein?",
-          a: "No. The AVGS is an independent funding instrument under § 45 SGB III. Completing the IT Orientation Course with an AVGS does not consume or reduce your entitlement to a subsequent Bildungsgutschein (§ 81 SGB III) for a full IT bootcamp.",
+          a: "No. The AVGS is an independent funding instrument under § 45 SGB III. Completing the IT Orientation Course with an AVGS does not consume or reduce your entitlement to a subsequent Bildungsgutschein (§ 81 SGB III) for a full IT training program.",
         },
         {
           q: "What happens after the IT Orientation Course?",
@@ -1283,7 +1283,7 @@ export function AvgsPage() {
               </h1>
               <p className="text-gray-700 text-base sm:text-lg leading-relaxed mb-6">
                 {isEn
-                  ? "An AVGS (Aktivierungs- und Vermittlungsgutschein — activation and placement voucher) under § 45 SGB III covers 100% of career orientation, aptitude testing, and coaching — without using up your subsequent Bildungsgutschein for a full IT bootcamp."
+                  ? "An AVGS (Aktivierungs- und Vermittlungsgutschein — activation and placement voucher) under § 45 SGB III covers 100% of career orientation, aptitude testing, and coaching — without using up your subsequent Bildungsgutschein for a full IT training program."
                   : "Mit dem Aktivierungs- und Vermittlungsgutschein (AVGS) nach § 45 SGB III fördern die Agentur für Arbeit und das Jobcenter berufliche Orientierung, Eignungsfeststellung und Bewerbungscoaching zu 100 % — ohne deinen späteren Anspruch auf einen Bildungsgutschein zu schmälern."}
               </p>
               <div className="flex flex-wrap gap-3">
@@ -1386,7 +1386,7 @@ export function AvgsPage() {
                       to={isEn ? "/it-courses/" : "/it-kurse/"}
                       className="text-[#e51a59] font-medium underline"
                     >
-                      {isEn ? "All main IT bootcamps (3–8 months)" : "Alle IT-Hauptweiterbildungen (3–8 Monate)"}
+                      {isEn ? "All main IT training programs (3–8 months)" : "Alle IT-Hauptweiterbildungen (3–8 Monate)"}
                     </Link>
                   </td>
                 </tr>
@@ -2023,7 +2023,7 @@ export function QcgPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-16">
             {[
               {
-                title: isEn ? "AI Engineering Bootcamp" : "AI Engineer Weiterbildung",
+                title: isEn ? "AI Engineering" : "AI Engineer Weiterbildung",
                 to: isEn ? "/it-courses/ai-engineering/" : "/it-kurse/ai-engineer-weiterbildung/",
                 meta: isEn ? "33 Weeks · Python, ML & Agentic AI" : "33 Wochen · Python, ML & Agentic AI",
               },
@@ -2189,7 +2189,7 @@ export function CorporateTrainingPage() {
         },
         {
           q: "In which languages is corporate training delivered?",
-          a: "Live corporate bootcamps are delivered in English, German, or Turkish cohorts with native-speaking lead instructors.",
+          a: "Live corporate bootcamps are delivered in English or German cohorts with native-speaking lead instructors.",
         },
       ]
     : [
@@ -2275,7 +2275,7 @@ export function CorporateTrainingPage() {
               </h1>
               <p className="text-gray-700 text-base sm:text-lg leading-relaxed mb-6">
                 {isEn
-                  ? "Upskill your workforce with customized live online bootcamps in AI Engineering, Cloud Architecture, Cyber Defense, and Kubernetes. High government subsidies under the Qualifizierungschancengesetz (QCG § 82 SGB III) cover up to 100% of course costs."
+                  ? "Upskill your workforce with customized live online training programs in AI Engineering, Cloud Architecture, Cyber Defense, and Kubernetes. High government subsidies under the Qualifizierungschancengesetz (QCG § 82 SGB III) cover up to 100% of course costs."
                   : "Befähigen Sie Ihre Teams mit maßgeschneiderten Live-Online-Weiterbildungen in AI Engineering, Cloud-Architektur, Cyber Defense und Kubernetes. Hohe staatliche Förderungen über das Qualifizierungschancengesetz (QCG § 82 SGB III) übernehmen bis zu 100 % der Weiterbildungskosten."}
               </p>
               <div className="flex flex-wrap gap-3">
@@ -2420,7 +2420,7 @@ export function CorporateTrainingPage() {
                 </span>
                 <h3 className="text-xl sm:text-2xl font-medium text-[#1a1d2e] mb-3">
                   {isEn
-                    ? "Interactive Corporate Workshops & Intensive Bootcamps"
+                    ? "Interactive Corporate Training Programs"
                     : "Interaktive Firmen-Workshops & Intensiv-Bootcamps"}
                 </h3>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
@@ -2440,7 +2440,7 @@ export function CorporateTrainingPage() {
                     <div className="w-5 h-5 rounded-md bg-white shadow-xs border border-gray-200 flex items-center justify-center shrink-0 mt-0.5 text-[#e51a59]">
                       <CheckCircleIcon className="w-3.5 h-3.5" />
                     </div>
-                    <span>{isEn ? "Live cohort instruction in English, German, or Turkish" : "Live-Unterricht auf Englisch, Deutsch oder Türkisch"}</span>
+                    <span>{isEn ? "Live cohort instruction in English or German" : "Live-Unterricht auf Englisch oder Deutsch"}</span>
                   </li>
                   <li className="flex items-start gap-3 text-sm text-gray-700">
                     <div className="w-5 h-5 rounded-md bg-white shadow-xs border border-gray-200 flex items-center justify-center shrink-0 mt-0.5 text-[#e51a59]">
@@ -2634,12 +2634,12 @@ export function CorporateTrainingPage() {
           <div className="bg-[#f6f7fb] rounded-2xl p-7 sm:p-9 border border-gray-200 mb-16">
             <div className="grid sm:grid-cols-3 gap-6 text-center">
               <div>
-                <div className="text-3xl font-medium tracking-tight text-[#e51a59] mb-1">AWS Partner</div>
-                <div className="text-xs text-gray-600">{isEn ? "Select Tier Consulting Partner" : "Offizieller Consulting Partner"}</div>
+                <div className="text-3xl font-medium tracking-tight text-[#e51a59] mb-1">100% Live</div>
+                <div className="text-xs text-gray-600">{isEn ? "Interactive Instructor-Led Training" : "Interaktiver Live-Online-Unterricht"}</div>
               </div>
               <div>
                 <div className="text-3xl font-medium tracking-tight text-[#e51a59] mb-1">AZAV</div>
-                <div className="text-xs text-gray-600">{isEn ? "Staatlich geprüfte Qualität" : "Staatlich geprüfte Qualität"}</div>
+                <div className="text-xs text-gray-600">{isEn ? "Accredited Quality Standard" : "Staatlich anerkannte Qualität"}</div>
               </div>
               <div>
                 <div className="text-3xl font-medium tracking-tight text-[#e51a59] mb-1">90%+</div>

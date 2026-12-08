@@ -157,7 +157,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["33 Wochen", "Gesamtdauer (13 + 7 + 13 Wo.)"],
-      ["Englisch / Türkisch / Deutsch", "Unterrichtssprache (Live)"],
+      ["Englisch / Deutsch", "Unterrichtssprache (Live)"],
       ["100 % Online", "Mo–Fr · 09:00–16:45 Uhr"],
       ["Max. 15", "Teilnehmende pro Klasse"],
       ["AZAV", "100 % Bildungsgutschein"],
@@ -262,7 +262,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "33 Wochen",
         schedule: "09:00–16:45 Uhr Berlin (Vollzeit)",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["27 Jul 2026", "30 Aug 2026", "28 Sep 2026", "26 Okt 2026"],
         recommended: true,
         description:
@@ -280,7 +280,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "13 Wochen",
         schedule: "09:00–16:45 Uhr Berlin (Vollzeit)",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["27 Jul 2026", "30 Aug 2026", "28 Sep 2026", "26 Okt 2026"],
         recommended: false,
         description:
@@ -298,7 +298,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "20 Wochen",
         schedule: "09:00–16:45 Uhr Berlin (Vollzeit)",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["27 Jul 2026", "30 Aug 2026", "28 Sep 2026", "26 Okt 2026"],
         recommended: false,
         description:
@@ -316,7 +316,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "20 Wochen",
         schedule: "09:00–16:45 Uhr Berlin (Vollzeit)",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["30 Aug 2026", "28 Sep 2026", "26 Okt 2026"],
         recommended: false,
         description:
@@ -334,7 +334,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "13 Wochen",
         schedule: "09:00–16:45 Uhr Berlin (Vollzeit)",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["28 Sep 2026", "26 Okt 2026", "30 Nov 2026"],
         recommended: false,
         description:
@@ -376,7 +376,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         desc: "Montag bis Freitag von 09:00 bis 16:45 Uhr Berliner Zeit. Konzepte werden live erklärt und sofort in betreuten Coding-Labs umgesetzt.",
       },
       {
-        title: "Unterrichtssprache: Englisch, Türkisch & Deutsch",
+        title: "Unterrichtssprache: Englisch & Deutsch",
         desc: "Das Training findet auf Englisch statt — der Arbeitssprache internationaler Daten- und KI-Teams in Deutschland — begleitet durch deutsch- und englischsprachige Karriereberatung.",
       },
       {
@@ -389,7 +389,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       ["Dauer", "33 Wochen (Vollpaket) · 20 Wo. (M1+M2 oder M2+M3) · 13 Wo. (M1 oder M3)"],
       ["Lehrplan", "Modul 1 (13 Wo.) + Modul 2 (7 Wo.) + Modul 3 (13 Wo.)"],
       ["Kapazität", "Max. 15 Plätze pro Kohorte"],
-      ["Sprache", "Englisch / Türkisch / Deutsch"],
+      ["Sprache", "Englisch / Deutsch"],
       ["Zertifikat", "AZAV-zertifiziert (bis zu 3 Modul-Zertifikate)"],
     ],
     fundingH2: "KI Weiterbildung mit Bildungsgutschein",
@@ -540,7 +540,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "In welcher Sprache findet der Unterricht statt?",
-        a: "Der Unterricht findet live online in Kohorten auf Deutsch, Englisch oder Türkisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
+        a: "Der Unterricht findet live online in Kohorten auf Deutsch oder Englisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
       },
       {
         q: "Welches Zertifikat erhalte ich?",
@@ -604,7 +604,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["4 Module", "Strukturierter Full-Stack-Pfad"],
-      ["Englisch / Türkisch / Deutsch", "Unterrichtssprache (Live)"],
+      ["Englisch / Deutsch", "Unterrichtssprache (Live)"],
       ["KI-Workflows", "Cursor, Claude Code & Copilot"],
       ["Max. 15", "Teilnehmende pro Klasse"],
       ["AZAV", "100 % Bildungsgutschein"],
@@ -711,7 +711,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "12 Monate",
         schedule: "09:00–16:45 Uhr Berlin (Vollzeit)",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["27 Jul 2026", "24 Aug 2026", "28 Sep 2026", "26 Okt 2026"],
         recommended: true,
         description:
@@ -728,7 +728,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "9 Monate",
         schedule: "09:00–16:45 Uhr Berlin (Vollzeit)",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["10 Aug 2026", "7 Sep 2026", "12 Okt 2026", "9 Nov 2026"],
         recommended: false,
         description:
@@ -744,7 +744,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "6 Monate",
         schedule: "09:00–16:45 Uhr Berlin (Vollzeit)",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["27 Jul 2026", "24 Aug 2026", "28 Sep 2026"],
         recommended: false,
         description:
@@ -760,7 +760,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "3 Monate",
         schedule: "09:00–16:45 Uhr Berlin (Vollzeit)",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["10 Aug 2026", "12 Okt 2026", "30 Nov 2026"],
         recommended: false,
         description:
@@ -821,7 +821,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         desc: "Du lernst live mit erfahrenen Senior-Entwicklern, stellst Fragen in Echtzeit und löst Aufgaben gemeinsam in betreuten Coding-Labs.",
       },
       {
-        title: "Unterrichtssprache: Englisch, Türkisch & Deutsch",
+        title: "Unterrichtssprache: Englisch & Deutsch",
         desc: "Du trainierst von Beginn an mit englischer Fachdokumentation, Git-Commits und agilen Stand-ups — begleitet von deutscher Förder- und Karriereberatung.",
       },
       {
@@ -834,7 +834,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       ["Dauer", "12 Monate (Vollpaket) · 9 Mo. (ab M2) · 6 Mo. (Frontend) · 3 Mo. (Einzelmodul)"],
       ["Lehrplan", "Modul 1 + Modul 2 + Modul 3 + Modul 4"],
       ["Kapazität", "Max. 15 Plätze pro Klasse"],
-      ["Sprache", "Englisch / Türkisch / Deutsch"],
+      ["Sprache", "Englisch / Deutsch"],
       ["Zertifikat", "AZAV-zertifiziert + GitHub-Portfolio"],
     ],
     fundingH2: "Full Stack Entwickler Weiterbildung mit Bildungsgutschein",
@@ -965,7 +965,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "In welcher Sprache findet der Unterricht statt?",
-        a: "Der Unterricht findet live online in Kohorten auf Deutsch, Englisch oder Türkisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
+        a: "Der Unterricht findet live online in Kohorten auf Deutsch oder Englisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
       },
     ],
     relatedH2: "Weitere IT-Kurse",
@@ -1023,7 +1023,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["4 Module", "SOC, Agentic AI & Cloud Security"],
-      ["Englisch / Türkisch / Deutsch", "Unterrichtssprache (Live)"],
+      ["Englisch / Deutsch", "Unterrichtssprache (Live)"],
       ["Security+", "Prüfungsvorbereitung in Modul 1"],
       ["Max. 15", "Teilnehmende pro Klasse"],
       ["AZAV", "100 % Bildungsgutschein"],
@@ -1132,7 +1132,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "4 Module (Vollzeit)",
         schedule: "09:00–16:45 Uhr Berlin",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["24 Aug 2026", "28 Sep 2026", "26 Okt 2026", "30 Nov 2026"],
         recommended: true,
         description:
@@ -1149,7 +1149,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "3 Module (Vollzeit)",
         schedule: "09:00–16:45 Uhr Berlin",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["28 Sep 2026", "26 Okt 2026", "30 Nov 2026"],
         recommended: false,
         description:
@@ -1165,7 +1165,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "2 Module (Vollzeit)",
         schedule: "09:00–16:45 Uhr Berlin",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["24 Aug 2026", "28 Sep 2026", "26 Okt 2026"],
         recommended: false,
         description:
@@ -1206,7 +1206,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         desc: "Täglicher Live-Unterricht von 09:00 bis 16:45 Uhr mit praktischen SIEM-, Firewall- und Incident-Response-Übungen.",
       },
       {
-        title: "Unterrichtssprache: Englisch, Türkisch & Deutsch",
+        title: "Unterrichtssprache: Englisch & Deutsch",
         desc: "In der IT-Sicherheit sind sämtliche Tools, CVE-Datenbanken und SOC-Berichte auf Englisch — du lernst direkt in der Fachsprache.",
       },
       {
@@ -1219,7 +1219,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       ["Lehrplan", "4 Module: Security+, SOC Praxis, Agentic AI, AWS Cloud Security"],
       ["Einstieg", "Ohne Vorkenntnisse (M1) oder per Assessment (ab M2)"],
       ["Kapazität", "Max. 15 Plätze pro Klasse"],
-      ["Sprache", "Englisch / Türkisch / Deutsch"],
+      ["Sprache", "Englisch / Deutsch"],
       ["Förderung", "AZAV-zertifiziert · 100 % Bildungsgutschein"],
     ],
     fundingH2: "Cyber Security Weiterbildung mit Bildungsgutschein",
@@ -1346,7 +1346,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "In welcher Sprache findet der Unterricht statt?",
-        a: "Der Unterricht findet live online in Kohorten auf Deutsch, Englisch oder Türkisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
+        a: "Der Unterricht findet live online in Kohorten auf Deutsch oder Englisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
       },
     ],
     relatedH2: "Weitere IT-Kurse",
@@ -1383,10 +1383,10 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     eyebrow: "Programm AWS & DevOps Engineering – KI-gestützt",
     h1: "AWS & DevOps Engineering Weiterbildung – KI-gestützt",
     heroIntro:
-      "Die Weiterbildung AWS & DevOps Engineering – KI-gestützt qualifiziert dich von den IT Grundlagen mit Python über drei spezialisierte Module (AWS Cloud Engineer, DevOps Engineering und Azure Grundlagen – jeweils KI-gestützt) zum gefragten Cloud- & DevOps-Profi. AZAV-zertifiziert, offizieller AWS Select Tier Partner und zu 100 % mit Bildungsgutschein förderbar.",
+      "Die Weiterbildung AWS & DevOps Engineering – KI-gestützt qualifiziert dich von den IT Grundlagen mit Python über drei spezialisierte Module (AWS Cloud Engineer, DevOps Engineering und Azure Grundlagen – jeweils KI-gestützt) zum gefragten Cloud- & DevOps-Profi. AZAV-zertifiziert und zu 100 % mit Bildungsgutschein förderbar.",
     heroSubnote:
-      "Einstieg für Quereinsteiger & IT-Profis · Vorbereitung auf AWS SAA-C03 & Azure AZ-900 · Max. 15 Plätze pro Kurs.",
-    heroBadges: ["AWS", "Docker", "Kubernetes", "Terraform", "Jenkins & CI/CD", "Azure"],
+      "Einstieg für Quereinsteiger & IT-Profis · Vorbereitung auf AWS CLF-C02, SAA-C03 & Azure AZ-900 · Max. 15 Plätze pro Kurs.",
+    heroBadges: ["AWS", "Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins & CI/CD", "Azure"],
     terminalTitle: "terraform_apply.sh",
     terminalLines: [
       { text: "$ aws configure --profile production-eu", color: "#4ade80" },
@@ -1397,34 +1397,34 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       { text: "✓ Infrastructure deployed (12 added, 0 destroyed)", color: "#4ade80" },
     ],
     infoStrip: [
-      ["3 – 8 Monate", "Flexible Modulkombinationen"],
-      ["Englisch / Türkisch / Deutsch", "Unterrichtssprache (Live)"],
-      ["AWS Partner", "Select Tier Consulting Partner"],
-      ["Max. 15", "Teilnehmende pro Kurs"],
+      ["3 – 10 Monate", "5 Modulkombinationen"],
+      ["Unterrichtssprachen", "Deutsch & Englisch"],
+      ["100 % Live-Online", "Echtzeit-Unterricht, keine Videos"],
+      ["Max. 15 Teilnehmende", "Kleine Gruppen mit täglichem 1-zu-1 Mentoring"],
       ["AZAV", "100 % Bildungsgutschein"],
     ],
-    audienceH2: "Für wen eignet sich die AWS & DevOps Weiterbildung?",
+    audienceH2: "Für wen eignet sich die AWS und DevOps Weiterbildung?",
     audienceIntro:
-      "Unser modulares Baukastensystem bietet sowohl Quereinsteigern als auch erfahrenen Systemadministratoren und Entwicklern den passenden Einstieg.",
+      "Die modulare Struktur macht die Weiterbildung sowohl für Quereinsteiger als auch für erfahrene IT-Fachkräfte aus verschiedenen Bereichen geeignet.",
     audienceCards: [
       {
         title: "Quereinsteiger ohne Vorkenntnisse",
-        badge: "Komplettpaket (8 Monate)",
-        desc: "Du startest mit den Linux-, Netzwerk- und AWS-Cloud-Grundlagen in Modul 1 und entwickelst dich Schritt für Schritt zum Cloud & DevOps Engineer.",
+        badge: "Komplettpaket (10 Monate)",
+        desc: "Du startest mit den IT Grundlagen mit Python (Computer-Basiswissen, Python, Linux, Git, Netzwerk & KI-Einstieg) und entwickelst dich Schritt für Schritt zu AWS Cloud, DevOps & Azure.",
         bullets: [
-          "Kein technischer Eingangstest für den Einstieg in Modul 1",
-          "Tägliches Live-Mentoring und geführte Cloud-Labs",
-          "Reale Milestone-Projekte für dein Bewerbungsportfolio",
+          "Kein technischer Eingangstest für die IT Grundlagen",
+          "Tägliches Live-Mentoring für Python, Linux & Git",
+          "Schrittweiser Aufbau bis zu AWS Cloud, DevOps & Azure",
         ],
       },
       {
-        title: "Fachkräfte mit IT-Erfahrung",
-        badge: "Gezielte Spezialisierung",
-        desc: "Systemadministratoren, Entwickler oder IT-Spezialisten buchen gezielt einzelne Module wie DevOps Engineering (CI/CD, Kubernetes, Terraform) oder Azure Fundamentals.",
+        title: "IT-Fachkraft? Wähle die passenden Module für dein Vorwissen.",
+        badge: "Modulkombinationen (3–8 Monate)",
+        desc: "Wenn du bereits IT-Erfahrung mitbringst, kannst du gezielt einzelne Module buchen: AWS Cloud (Modul 1), DevOps Engineering (Modul 2) oder Azure Grundlagen (Modul 3).",
         bullets: [
-          "Direkteinstieg in Modul 2 (DevOps) oder Modul 3 (Azure)",
-          "Kompakte Weiterbildung in 2 bis 6 Monaten",
-          "Gezielte Vorbereitung auf AWS- und Azure-Zertifizierungen",
+          "Direkteinstieg in Modul 1 (AWS), Modul 2 (DevOps) oder Modul 3 (Azure)",
+          "Kompakte Vollzeit-Weiterbildung in 3 bis 8 Monaten",
+          "Gezielte Vorbereitung auf AWS CLF-C02, SAA-C03 und Azure AZ-900",
         ],
       },
     ],
@@ -1517,17 +1517,17 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         anchorId: "aws-eng-for-beginner",
         title: "AWS & DevOps Engineering – KI-gestützt (Komplettpaket)",
         subtitle: "IT Grundlagen mit Python + Modul 1, 2 und 3",
-        badge: "IT Grundlagen + 3 Module · 8 Monate",
+        badge: "IT Grundlagen + 3 Module · 10 Monate",
         moduleIds: [0, 1, 2, 3],
         startsAt: 0,
-        duration: "8 Monate",
+        duration: "10 Monate",
         schedule: "09:00–16:45 Uhr Berlin",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Deutsch / Englisch",
         dates: ["24 Aug 2026", "12 Okt 2026", "30 Nov 2026", "28 Dez 2026"],
         recommended: true,
         description:
-          "Das komplette Paket — von den IT Grundlagen mit Python über AWS Cloud Engineer und DevOps Engineering bis Azure Grundlagen (alle KI-gestützt). Ideal für Quereinsteiger.",
+          "Das 10-monatige Komplettpaket — von den IT Grundlagen mit Python über AWS Cloud Engineer und DevOps Engineering bis Azure Grundlagen (alle KI-gestützt). Ideal für Quereinsteiger.",
       },
       {
         id: "aws-devops",
@@ -1540,7 +1540,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "6 Monate",
         schedule: "09:00–16:45 Uhr Berlin",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["24 Aug 2026", "12 Okt 2026", "30 Nov 2026"],
         recommended: false,
         description:
@@ -1556,7 +1556,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "3 Monate",
         schedule: "09:00–16:45 Uhr Berlin",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["24 Aug 2026", "12 Okt 2026"],
         recommended: false,
         description:
@@ -1572,7 +1572,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "3 Monate",
         schedule: "09:00–16:45 Uhr Berlin",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["12 Okt 2026", "30 Nov 2026"],
         recommended: false,
         description:
@@ -1588,7 +1588,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "2 Monate",
         schedule: "09:00–16:45 Uhr Berlin",
         capacity: "Max. 15 Plätze",
-        language: "Unterrichtssprache: Englisch / Türkisch / Deutsch",
+        language: "Unterrichtssprache: Englisch / Deutsch",
         dates: ["30 Nov 2026", "28 Dez 2026"],
         recommended: false,
         description:
@@ -1607,7 +1607,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
         desc: "Montag bis Freitag von 09:00 bis 16:45 Uhr Berliner Zeit. Du arbeitest direkt in echten AWS-Accounts, Kubernetes-Clustern und Terraform-Umgebungen.",
       },
       {
-        title: "Unterrichtssprache: Englisch, Türkisch & Deutsch",
+        title: "Unterrichtssprache: Englisch & Deutsch",
         desc: "Cloud-Konsolen, CLI-Tools und Zertifizierungsprüfungen sind international auf Englisch standardisiert — unsere Mentoren begleiten dich auf Englisch und Deutsch.",
       },
       {
@@ -1617,10 +1617,10 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     summaryTable: [
       ["Zeitplan", "Mo–Fr, 09:00–16:45 Uhr (Berlin)"],
-      ["Dauer", "8 Monate (Vollpaket) · 6 Mo. (M1+M2) · 2–3 Mo. (Einzelmodul)"],
+      ["Dauer", "10 Monate (Vollpaket) · 6 Mo. (M1+M2) · 2–3 Mo. (Einzelmodul)"],
       ["Lehrplan", "IT Grundlagen + Modul 1 (AWS Cloud) + Modul 2 (DevOps) + Modul 3 (Azure Grundlagen)"],
       ["Kapazität", "Max. 15 Plätze pro Kurs"],
-      ["Sprache", "Englisch / Türkisch / Deutsch"],
+      ["Sprache", "Englisch / Deutsch"],
       ["Zertifikat", "AZAV-Zertifikat + Vorbereitung auf AWS CLF-C02, SAA-C03 & AZ-900"],
     ],
     fundingH2: "AWS & DevOps Weiterbildung mit Bildungsgutschein",
@@ -1689,20 +1689,15 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     whyH2: "Warum Clarusway für die AWS & DevOps Weiterbildung?",
     whyIntro:
-      "Als offizieller AWS Partner verbinden wir anerkannte Zertifizierungspfade mit täglicher Infrastruktur-Praxis.",
+      "Wir verbinden anerkannte Zertifizierungspfade mit täglicher Infrastruktur-Praxis und KI-Automatisierung.",
     whyItems: [
-      { title: "Offizieller AWS Training Partner", desc: "Du lernst mit aktuellen AWS-Architekturstandards und praxiserfahrenen Cloud-Mentoren." },
-      { title: "Multi-Cloud-Kompetenz (AWS + Azure)", desc: "Neben AWS und DevOps lernst du in Modul 3 auch Microsoft Azure — ein starker Vorteil im deutschen Mittelstand." },
+      { title: "Praxiserfahrene Cloud-Mentoren", desc: "Du lernst mit aktuellen AWS-Architekturstandards und erfahrenen Cloud- & DevOps-Engineers." },
+      { title: "Multi-Cloud-Kompetenz (AWS + Azure)", desc: "Neben AWS und DevOps lernst du in Modul 3 auch Microsoft Azure — ein starker Vorteil im Arbeitsmarkt." },
       { title: "Infrastructure as Code & Kubernetes", desc: "Intensives Hands-on-Training mit Docker, Kubernetes, Terraform und automatisierten CI/CD-Pipelines." },
       { title: "AZAV-zertifiziert & 100 % förderbar", desc: "Alle 5 Programmvarianten können über einen Bildungsgutschein oder QCG gefördert werden." },
       { title: "Live-Klassen mit max. 15 Plätzen", desc: "Direkte Unterstützung beim Debugging von Cloud-Deployments und Pipelines in Echtzeit." },
       { title: "Karriere-Coaching & Absolventen-Support", desc: "Optimierung von LinkedIn- und GitHub-Portfolio sowie gezielte Vorbereitung auf technische Cloud-Interviews." },
     ],
-    partnerHighlight: {
-      badge: "Offizielle Partnerschaft",
-      title: "AWS Select Tier Consulting Partner",
-      desc: "Clarusway ist offizieller Partner im Amazon Web Services Partner Network. Unsere Teilnehmenden trainieren an praxiserprobten Cloud-Szenarien und bereiten sich gezielt auf offizielle AWS-Zertifizierungen vor.",
-    },
     reviewsH2: "Erfahrungen von Absolventen",
     reviews: [
       {
@@ -1752,7 +1747,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "In welcher Sprache findet der Unterricht statt?",
-        a: "Der Unterricht findet live online in Kohorten auf Deutsch, Englisch oder Türkisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
+        a: "Der Unterricht findet live online in Kohorten auf Deutsch oder Englisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
       },
     ],
     relatedH2: "Weitere IT-Kurse",
@@ -1804,7 +1799,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["Vollzeit Live", "Mo–Fr · 09:00–16:45 Uhr"],
-      ["Englisch / Türkisch / Deutsch", "Unterrichtssprache"],
+      ["Englisch / Deutsch", "Unterrichtssprache"],
       ["Ohne Vorwissen", "Einstieg für Quereinsteiger"],
       ["Max. 15", "Teilnehmende pro Klasse"],
       ["AZAV", "100 % Bildungsgutschein"],
@@ -1892,7 +1887,7 @@ title: "Zukunftssichere Nachfrage",
     formatIntro: "Vollzeit-Live-Unterricht mit täglicher Praxis an realen Webanwendungen und APIs.",
     formatHighlights: [
       { title: "Live-Unterricht (09:00–16:45 Uhr)", desc: "Tägliche Betreuung in Kleingruppen von maximal 15 Teilnehmenden." },
-      { title: "Unterrichtssprache: Englisch, Türkisch & Deutsch", desc: "Unterricht flexibel auf Englisch, Türkisch oder Deutsch mit internationalem Branchenstandard für QA und Test-Automation." },
+      { title: "Unterrichtssprache: Englisch & Deutsch", desc: "Unterricht flexibel auf Englisch oder Deutsch mit internationalem Branchenstandard für QA und Test-Automation." },
       { title: "Eigenes Test-Framework auf GitHub", desc: "Du präsentierst Arbeitgebern ein fertiges, lauffähiges Automatisierungs-Repository." },
     ],
     summaryTable: [
@@ -1900,7 +1895,7 @@ title: "Zukunftssichere Nachfrage",
       ["Lehrplan", "Java, SQL, Selenium, Cucumber, RestAssured, Jenkins"],
       ["Einstieg", "Ohne Vorkenntnisse möglich"],
       ["Kapazität", "Max. 15 Plätze"],
-      ["Sprache", "Englisch / Türkisch / Deutsch"],
+      ["Sprache", "Englisch / Deutsch"],
       ["Förderung", "AZAV-zertifiziert · 100 % Bildungsgutschein"],
     ],
     fundingH2: "SDET Weiterbildung mit Bildungsgutschein",
@@ -1988,7 +1983,7 @@ title: "Zukunftssichere Nachfrage",
       },
       {
         q: "In welcher Sprache findet der Unterricht statt?",
-        a: "Der Unterricht findet live online in Kohorten auf Deutsch, Englisch oder Türkisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
+        a: "Der Unterricht findet live online in Kohorten auf Deutsch oder Englisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
       },
     ],
     relatedH2: "Weitere IT-Kurse",
@@ -2038,7 +2033,7 @@ title: "Zukunftssichere Nachfrage",
     ],
     infoStrip: [
       ["4 Wochen", "Kompaktes Intensivtraining"],
-      ["Englisch / Türkisch / Deutsch", "Unterrichtssprache (Live)"],
+      ["Englisch / Deutsch", "Unterrichtssprache (Live)"],
       ["CKAD", "CNCF Prüfungsvorbereitung"],
       ["Max. 15", "Teilnehmende pro Klasse"],
       ["Hands-on", "Reale Kubernetes-Cluster"],
@@ -2126,7 +2121,7 @@ title: "Zukunftssichere Nachfrage",
     formatIntro: "Die CKAD-Prüfung ist kein Multiple-Choice-Test, sondern eine praktische 2-Stunden-Aufgabe im Terminal — genau darauf ist unser Format ausgelegt.",
     formatHighlights: [
       { title: "100 % Hands-on im Cluster", desc: "Du löst ab dem ersten Tag reale kubectl-Aufgaben in eigenen Übungsclustern." },
-      { title: "Unterrichtssprache: Englisch, Türkisch & Deutsch", desc: "Unterricht auf Englisch, Türkisch oder Deutsch zur gezielten Vorbereitung auf die offizielle CNCF CKAD-Prüfung." },
+      { title: "Unterrichtssprache: Englisch & Deutsch", desc: "Unterricht auf Englisch oder Deutsch zur gezielten Vorbereitung auf die offizielle CNCF CKAD-Prüfung." },
       { title: "Prüfungs-Geschwindigkeitstraining", desc: "Du lernst Imperative Commands, Aliases und YAML-Shortcuts für maximale Zeitersparnis." },
     ],
     summaryTable: [
@@ -2134,7 +2129,7 @@ title: "Zukunftssichere Nachfrage",
       ["Einstieg", "Mit Vorkenntnissen (Linux, Docker, YAML)"],
       ["Zertifizierungsziel", "Certified Kubernetes Application Developer (CKAD)"],
       ["Kapazität", "Max. 15 Plätze"],
-      ["Sprache", "Englisch / Türkisch / Deutsch"],
+      ["Sprache", "Englisch / Deutsch"],
       ["Förderung", "Fördermöglichkeiten & QCG im Beratungsgespräch"],
     ],
     fundingH2: "Kubernetes CKAD Kurs finanzieren",
@@ -2214,7 +2209,7 @@ title: "Zukunftssichere Nachfrage",
       },
       {
         q: "In welcher Sprache findet der Unterricht statt?",
-        a: "Der Unterricht findet live online in Kohorten auf Deutsch, Englisch oder Türkisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
+        a: "Der Unterricht findet live online in Kohorten auf Deutsch oder Englisch statt. Sämtliche behördlichen Förderunterlagen für deine Agentur für Arbeit oder dein Jobcenter stellen wir dir vollständig auf Deutsch aus.",
       },
     ],
     relatedH2: "Weitere IT-Kurse",
@@ -2260,7 +2255,7 @@ title: "Zukunftssichere Nachfrage",
     ],
     infoStrip: [
       ["4 Wochen", "Kompakte Orientierungsphase"],
-      ["Englisch / Türkisch / Deutsch", "Unterrichtssprache (Live)"],
+      ["Englisch / Deutsch", "Unterrichtssprache (Live)"],
       ["Ohne Vorwissen", "Speziell für Einsteiger"],
       ["Max. 15", "Teilnehmende pro Gruppe"],
       ["AVGS / Beratung", "Geförderte Orientierung"],
@@ -2464,12 +2459,12 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     pdfFileName: "clarusway-ai-engineering-bootcamp-syllabus.pdf",
     metaTitle: "AI Engineering and Data Science Bootcamp | Clarusway",
     metaDescription:
-      "Learn Python, SQL, Power BI, Machine Learning, LLMs and Agentic AI in 33 weeks in Germany. Instruction in English, Turkish & German, 100% funded with a Bildungsgutschein.",
-    breadcrumbLabel: "AI Engineering Bootcamp",
+      "Learn Python, SQL, Power BI, Machine Learning, LLMs and Agentic AI in 33 weeks in Germany. Instruction in English & German, 100% funded with a Bildungsgutschein.",
+    breadcrumbLabel: "AI Engineering Training",
     eyebrow: "Program: AI Engineering (Data Analytics, Data Science & Agentic AI)",
-    h1: "AI Engineering Bootcamp from Data Analytics and Data Science to Agentic AI",
+    h1: "AI Engineering Training from Data Analytics and Data Science to Agentic AI",
     heroIntro:
-      "The AI Engineering Bootcamp at Clarusway is a 33-week live online program that takes you from Python, SQL, and Power BI through Classical Machine Learning to building production LLM applications, RAG pipelines, and autonomous Agentic AI systems — 100% funded in Germany with a Bildungsgutschein (education voucher).",
+      "The AI Engineering Training at Clarusway is a 33-week live online program that takes you from Python, SQL, and Power BI through Classical Machine Learning to building production LLM applications, RAG pipelines, and autonomous Agentic AI systems — 100% funded in Germany with a Bildungsgutschein (education voucher).",
     heroSubnote:
       "Beginner-friendly starting at Module 1 or direct entry into Module 2 / Module 3 via technical assessment.",
     heroBadges: [
@@ -2490,14 +2485,14 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["32 Weeks", "Full-Time (1,280 Units)"],
-      ["English / Turkish / German", "Instruction Language (Live)"],
+      ["English / German", "Instruction Language (Live)"],
       ["3 Modules", "Flexible Entry Points"],
       ["Max. 15", "Students per Cohort"],
       ["AZAV Certified", "100% Bildungsgutschein"],
     ],
-    audienceH2: "Who is the AI Engineering bootcamp for?",
+    audienceH2: "Who is the AI Engineering training for?",
     audienceIntro:
-      "Thanks to its three-module structure, the AI Engineering Bootcamp accommodates both complete career changers and technical professionals looking to specialize in AI.",
+      "Thanks to its three-module structure, the AI Engineering Training accommodates both complete career changers and technical professionals looking to specialize in AI.",
     audienceCards: [
       {
         title: "Career Changers Starting from Scratch",
@@ -2520,7 +2515,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         ],
       },
     ],
-    programSelectorH2: "Modules, duration and start dates of the AI Engineering bootcamp",
+    programSelectorH2: "Modules, duration and start dates of the AI Engineering training",
     programSelectorSubtitle:
       "Choose the full 33-week AI Engineering track or select a modular combination matching your technical background and career goal.",
     directEntryInfo: {
@@ -2589,7 +2584,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         id: "ai-full",
         anchorId: "ds-for-beginner",
-        title: "AI Engineering Bootcamp (Full Track)",
+        title: "AI Engineering Training (Full Track)",
         subtitle: "Module 1 + Module 2 + Module 3",
         badge: "All 3 Modules · 33 Weeks",
         moduleIds: [1, 2, 3],
@@ -2597,7 +2592,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "33 Weeks",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["27 Jul 2026", "14 Sep 2026", "02 Nov 2026"],
         recommended: true,
         description:
@@ -2613,7 +2608,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "13 Weeks",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["27 Jul 2026", "14 Sep 2026", "02 Nov 2026"],
         recommended: false,
         description:
@@ -2629,7 +2624,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "20 Weeks",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["27 Jul 2026", "14 Sep 2026", "02 Nov 2026"],
         recommended: false,
         description:
@@ -2646,7 +2641,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "20 Weeks",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["24 Aug 2026", "12 Oct 2026", "30 Nov 2026"],
         recommended: false,
         description:
@@ -2662,14 +2657,14 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "13 Weeks",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["05 Oct 2026", "23 Nov 2026"],
         recommended: false,
         description:
           "Specialized 13-week module for software engineers and data professionals: PyTorch, LLMs, RAG, LangGraph, MCP, and AWS Bedrock.",
       },
     ],
-    curriculumH2: "What you learn in the AI Engineering bootcamp",
+    curriculumH2: "What you learn in the AI Engineering training",
     curriculumIntro:
       "Each module concludes with a real-world capstone project published to your GitHub portfolio so employers in Germany can verify your skills.",
     formatH2: "How the course works",
@@ -2681,8 +2676,8 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         desc: "Monday to Friday from 09:00 to 16:45 CET. You write code live with instructors and build production-grade data pipelines and AI agents.",
       },
       {
-        title: "Instruction Language: English, Turkish & German",
-        desc: "Flexible cohort instruction in English, Turkish, or German, matching international industry standards and German tech employer expectations.",
+        title: "Instruction Language: English & German",
+        desc: "Flexible cohort instruction in English or German, matching international industry standards and German tech employer expectations.",
       },
       {
         title: "Career Coaching for Expats in Germany",
@@ -2694,12 +2689,12 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       ["Total Duration", "33 Weeks (1,320 Units) or 7–20 Weeks modular"],
       ["Curriculum", "Module 1 (Analytics/BI) + Module 2 (ML) + Module 3 (Agentic AI)"],
       ["Class Size", "Max. 15 students per cohort"],
-      ["Instruction Language", "English / Turkish / German"],
+      ["Instruction Language", "English / German"],
       ["Funding", "AZAV-certified · 100% funded with a Bildungsgutschein"],
     ],
-    fundingH2: "Take the AI Engineering bootcamp for free with a Bildungsgutschein",
+    fundingH2: "Take the AI Engineering training for free with a Bildungsgutschein",
     fundingText:
-      "The AI Engineering Bootcamp and all modular entry options are AZAV-certified in Germany. If you are registered as unemployed or seeking work with the Agentur für Arbeit (Federal Employment Agency) or Jobcenter, a Bildungsgutschein (education voucher) covers 100% of the tuition fees. Employed professionals can apply for funding through the Qualifizierungschancengesetz (Qualification Opportunities Act).",
+      "The AI Engineering Training and all modular entry options are AZAV-certified in Germany. If you are registered as unemployed or seeking work with the Agentur für Arbeit (Federal Employment Agency) or Jobcenter, a Bildungsgutschein (education voucher) covers 100% of the tuition fees. Employed professionals can apply for funding through the Qualifizierungschancengesetz (Qualification Opportunities Act).",
     fundingBullets: [
       "100% coverage of tuition fees with a Bildungsgutschein",
       "Full 33-week track and individual modules are eligible for funding",
@@ -2709,7 +2704,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     fundingLinkTo: "/bildungsgutschein/",
     qcgLinkLabel: "Qualifizierungschancengesetz funding for employees",
     qcgLinkTo: "/qualifizierungschancengesetz/",
-    careerH2: "Career paths after the AI Engineering bootcamp",
+    careerH2: "Career paths after the AI Engineering training",
     careerIntro:
       "Depending on which modules you complete, you qualify for four high-demand data and AI roles in Germany. ",
     careerRoles: [
@@ -2787,7 +2782,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
           "Studying in English while getting full support with my Bildungsgutschein paperwork made the entire journey smooth and practical.",
       },
     ],
-    faqH2: "AI Engineering Bootcamp FAQ",
+    faqH2: "AI Engineering Training FAQ",
     faqs: [
       {
         q: "Do I need programming experience to start?",
@@ -2798,8 +2793,8 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         a: "Yes. Applicants who already know Python, SQL, and statistics can take a free technical assessment to enter directly into Module 2 (Data Science & Machine Learning) or Module 3 (AI Engineering & Agentic AI).",
       },
       {
-        q: "How long is the AI Engineering bootcamp?",
-        a: "The complete 3-module bootcamp takes 33 weeks full-time (1,320 instructional units of 45 minutes). You can also take Module 1 alone (13 weeks), Module 1+2 (20 weeks), Module 2+3 (20 weeks), or Module 3 alone (13 weeks).",
+        q: "How long is the AI Engineering training?",
+        a: "The complete 3-module training program takes 33 weeks full-time (1,320 instructional units of 45 minutes). You can also take Module 1 alone (13 weeks), Module 1+2 (20 weeks), Module 2+3 (20 weeks), or Module 3 alone (13 weeks).",
       },
       {
         q: "What is the difference between data science and AI engineering?",
@@ -2811,11 +2806,11 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Is the bootcamp free with a Bildungsgutschein?",
-        a: "Yes. The AI Engineering Bootcamp is AZAV-certified. With a Bildungsgutschein (education voucher) from the Agentur für Arbeit or Jobcenter, 100% of the course fees are covered.",
+        a: "Yes. The AI Engineering Training is AZAV-certified. With a Bildungsgutschein (education voucher) from the Agentur für Arbeit or Jobcenter, 100% of the course fees are covered.",
       },
       {
         q: "Do I need to speak German?",
-        a: "No German is required for the classes — the entire bootcamp, learning materials, and career coaching are in English. For your appointment at the Agentur für Arbeit or Jobcenter, Clarusway provides all required enrollment documents in German and guides you through the application process.",
+        a: "No German is required for the classes — the entire training program, learning materials, and career coaching are in English. For your appointment at the Agentur für Arbeit or Jobcenter, Clarusway provides all required enrollment documents in German and guides you through the application process.",
       },
     ],
     relatedH2: "More IT courses",
@@ -2852,12 +2847,12 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     slugDe: "/it-kurse/full-stack-entwickler-weiterbildung/",
     slugEn: "/it-courses/full-stack-developer/",
     pdfFileName: "clarusway-full-stack-developer-syllabus.pdf",
-    metaTitle: "Full Stack Web Development Bootcamp with AI | Clarusway",
+    metaTitle: "Full Stack Web Development Training with AI | Clarusway",
     metaDescription:
       "Learn React, TypeScript, Next.js, Node.js, PostgreSQL and AI coding workflows (Cursor, Claude Code, GitHub Copilot) in English. Funded with a Bildungsgutschein.",
     breadcrumbLabel: "Full Stack Developer Course",
     eyebrow: "Program: AI-Assisted Full Stack Development",
-    h1: "Full Stack Web Development Bootcamp with AI-Assisted Workflows",
+    h1: "Full Stack Web Development Training with AI-Assisted Workflows",
     heroIntro:
       "The AI-Assisted Full Stack Developer Course at Clarusway trains you in English to build modern web applications using React, TypeScript, Next.js, Node.js, PostgreSQL, and MongoDB while integrating AI-native development tools (Cursor, Claude Code, and GitHub Copilot) into your daily engineering workflow — 100% funded with a Bildungsgutschein (education voucher).",
     heroSubnote:
@@ -2872,7 +2867,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["4 Modules", "Flexible Combinations"],
-      ["English / Turkish / German", "Instruction Language (Live)"],
+      ["English / German", "Instruction Language (Live)"],
       ["AI-Assisted", "Cursor, Claude Code & Copilot"],
       ["Max. 15", "Students per Cohort"],
       ["AZAV Certified", "100% Bildungsgutschein"],
@@ -2977,7 +2972,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "Full Track",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["27 Jul 2026", "14 Sep 2026", "02 Nov 2026"],
         recommended: true,
         description:
@@ -2993,7 +2988,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "Frontend Focus",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["27 Jul 2026", "14 Sep 2026"],
         recommended: false,
         description:
@@ -3009,7 +3004,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "Advanced Track",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["24 Aug 2026", "12 Oct 2026"],
         recommended: false,
         description:
@@ -3045,7 +3040,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     formatIntro: "Daily live coding sessions in English paired with hands-on labs and Agile teamwork.",
     formatHighlights: [
       { title: "Live Coding & Code Reviews", desc: "Mon–Fri from 09:00 to 16:45 CET with experienced senior full-stack instructors." },
-      { title: "Instruction Language: English, Turkish & German", desc: "Practice technical communication, sprint standups, and Git workflows in English, Turkish, or German cohorts." },
+      { title: "Instruction Language: English & German", desc: "Practice technical communication, sprint standups, and Git workflows in English or German cohorts." },
       { title: "Real Team Project in Module 4", desc: "Work in an Agile Scrum team with pull requests, CI/CD checks, and production deployment." },
     ],
     summaryTable: [
@@ -3053,7 +3048,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       ["Structure", "4 Modules (Foundations, Frontend, Backend, Team Project)"],
       ["Tech Stack", "HTML/CSS, JS/TS, React, Next.js, Node.js, PostgreSQL, MongoDB"],
       ["AI Workflow", "Cursor, Claude Code, GitHub Copilot & LLM APIs"],
-      ["Instruction Language", "English / Turkish / German"],
+      ["Instruction Language", "English / German"],
       ["Funding", "AZAV-certified · 100% funded with a Bildungsgutschein"],
     ],
     fundingH2: "Take the Full Stack Developer course for free with a Bildungsgutschein",
@@ -3062,7 +3057,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     fundingBullets: [
       "100% tuition coverage with a Bildungsgutschein",
       "Full 4-module track and modular combinations eligible",
-      "German documentation prepared for your Agentur für Arbeit or Jobcenter advisor",
+      "documentation prepared for your Agentur für Arbeit or Jobcenter advisor",
     ],
     fundingLinkLabel: "how to get a Bildungsgutschein",
     fundingLinkTo: "/bildungsgutschein/",
@@ -3153,7 +3148,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     relatedH2: "More IT courses",
     relatedCourses: [
       {
-        title: "AI Engineering Bootcamp",
+        title: "AI Engineering Training",
         to: "/it-courses/ai-engineering/",
         duration: "32 Weeks",
         nextStart: "27 Jul 2026",
@@ -3190,7 +3185,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     eyebrow: "Program: AI-Enhanced Cyber Security Analyst (SOC & Cloud Security)",
     h1: "Cyber Security Analyst Course with AI-Enhanced SOC Training",
     heroIntro:
-      "The Cyber Security Analyst Course at Clarusway prepares you in four modules for roles in Security Operations Centers (SOC) and Cloud Security: from CompTIA Security+ Exam Prep (Module 1) and AI-Enhanced SOC Analyst Experience (Module 2) to Agentic AI in Security Operations (Module 3) and AWS Cloud Security (Module 4) — with instruction in English, Turkish & German, 100% funded with a Bildungsgutschein (education voucher).",
+      "The Cyber Security Analyst Course at Clarusway prepares you in four modules for roles in Security Operations Centers (SOC) and Cloud Security: from CompTIA Security+ Exam Prep (Module 1) and AI-Enhanced SOC Analyst Experience (Module 2) to Agentic AI in Security Operations (Module 3) and AWS Cloud Security (Module 4) — with instruction in English & German, 100% funded with a Bildungsgutschein (education voucher).",
     heroSubnote:
       "Beginner entry in Module 1 or direct entry to Module 2 via technical assessment · Live SIEM & Incident Response labs.",
     heroBadges: ["CompTIA Security+", "SIEM & Splunk", "MITRE ATT&CK", "Agentic AI SecOps", "SOAR Playbooks", "AWS Cloud Security"],
@@ -3203,7 +3198,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["4 Modules", "Modular Structure"],
-      ["English / Turkish / German", "Instruction Language (Live)"],
+      ["English / German", "Instruction Language (Live)"],
       ["Security+ Prep", "Integrated in Module 1"],
       ["Max. 15", "Students per Cohort"],
       ["AZAV Certified", "100% Bildungsgutschein"],
@@ -3316,7 +3311,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "Full Track",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["24 Aug 2026", "28 Sep 2026", "26 Oct 2026"],
         recommended: true,
         description:
@@ -3333,7 +3328,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "Advanced Track",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["28 Sep 2026", "26 Oct 2026", "30 Nov 2026"],
         recommended: false,
         description:
@@ -3349,7 +3344,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "Compact Track",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["24 Aug 2026", "28 Sep 2026"],
         recommended: false,
         description:
@@ -3363,7 +3358,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     formatIntro: "Live online instruction in English paired with daily cyber range and SIEM lab exercises.",
     formatHighlights: [
       { title: "Hands-On Cyber Range & SIEM Labs", desc: "Investigate real attack scenarios, analyze logs in Splunk/ELK, and execute incident response playbooks." },
-      { title: "Instruction Language: English, Turkish & German", desc: "Instruction available in English, Turkish, and German, preparing you for international cyber tools and certifications." },
+      { title: "Instruction Language: English & German", desc: "Instruction available in English, and German, preparing you for international cyber tools and certifications." },
       { title: "Direct Entry Option", desc: "Test straight into Module 2 if you already have networking and Linux foundations." },
     ],
     summaryTable: [
@@ -3371,7 +3366,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       ["Curriculum", "4 Modules: Security+, SOC Analyst, Agentic AI, AWS Cloud Security"],
       ["Entry", "Beginner (Module 1) or Direct Entry via Assessment (Module 2)"],
       ["Class Size", "Max. 15 students per cohort"],
-      ["Instruction Language", "English / Turkish / German"],
+      ["Instruction Language", "English / German"],
       ["Funding", "AZAV-certified · 100% funded with a Bildungsgutschein"],
     ],
     fundingH2: "Take the Cyber Security course for free with a Bildungsgutschein",
@@ -3380,7 +3375,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     fundingBullets: [
       "100% tuition coverage with a Bildungsgutschein",
       "Includes structured CompTIA Security+ exam preparation",
-      "German enrollment documents prepared for your advisor",
+      "enrollment documents prepared for your advisor",
     ],
     fundingLinkLabel: "how to get a Bildungsgutschein",
     fundingLinkTo: "/bildungsgutschein/",
@@ -3477,7 +3472,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Do I need to speak German?",
-        a: "No. All classes, labs, and career coaching are conducted in English. Clarusway provides all required German paperwork for your Agentur für Arbeit or Jobcenter advisor.",
+        a: "No. All classes, labs, and career coaching are conducted in English. Clarusway provides all required paperwork for your Agentur für Arbeit or Jobcenter advisor.",
       },
     ],
     relatedH2: "More IT courses",
@@ -3490,7 +3485,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         badge: "Cloud & DevOps",
       },
       {
-        title: "AI Engineering Bootcamp",
+        title: "AI Engineering Training",
         to: "/it-courses/ai-engineering/",
         duration: "32 Weeks",
         nextStart: "27 Jul 2026",
@@ -3520,10 +3515,10 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     eyebrow: "Program: AWS & DevOps Engineering – AI-Enhanced",
     h1: "AI-Enhanced AWS & DevOps Engineering Training",
     heroIntro:
-      "The AI-Enhanced AWS & DevOps Engineering program at Clarusway takes you from IT Basics with Python through three specialized building blocks (AI-Enhanced AWS Cloud Engineer, DevOps Engineering, and Azure Basics). Official AWS Select Tier Partner and AZAV-certified — 100% funded with a Bildungsgutschein (education voucher).",
+      "The AI-Enhanced AWS & DevOps Engineering program at Clarusway takes you from IT Basics with Python through three specialized modules (AI-Enhanced AWS Cloud Engineer, AI-Enhanced DevOps Engineer, and AI-Enhanced Azure Basics). AZAV-certified and 100% funded with a Bildungsgutschein (education voucher).",
     heroSubnote:
-      "Entry for beginners & IT professionals · Prepares for AWS SAA-C03 & Azure AZ-900 · Max. 15 students per cohort.",
-    heroBadges: ["AWS SAA-C03", "Docker", "Kubernetes", "Terraform", "Jenkins & CI/CD", "Microsoft Azure"],
+      "Entry for beginners & IT professionals · Prepares for AWS CLF-C02, SAA-C03 & Azure AZ-900 · Max. 15 students per training.",
+    heroBadges: ["AWS SAA-C03", "Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins & CI/CD", "Microsoft Azure"],
     terminalTitle: "terraform_apply.sh",
     terminalLines: [
       { text: "$ aws configure --profile production-eu", color: "#4ade80" },
@@ -3534,34 +3529,34 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       { text: "✓ Infrastructure deployed (12 added, 0 destroyed)", color: "#4ade80" },
     ],
     infoStrip: [
-      ["3 – 8 Months", "5 Modular Combinations"],
-      ["English / Turkish / German", "Instruction Language (Live)"],
-      ["AWS Partner", "Select Tier Consulting Partner"],
-      ["Max. 15", "Students per Cohort"],
+      ["3 – 10 Months", "5 Modular Combinations"],
+      ["Languages", "German & English"],
+      ["100% Live-Online", "Real-time classes, no pre-recorded videos"],
+      ["Max. 15 Students", "Small cohorts with daily 1-on-1 mentoring"],
       ["AZAV Certified", "100% Bildungsgutschein"],
     ],
-    audienceH2: "Who is the AWS & DevOps course for?",
+    audienceH2: "Who is the AWS and DevOps course for?",
     audienceIntro:
-      "The modular structure offers tailored entry points for both complete beginners and experienced system administrators or software developers.",
+      "The modular structure makes the course suitable for complete beginners as well as experienced IT professionals across a wide range of IT fields.",
     audienceCards: [
       {
         title: "Career Changers Starting from Scratch",
-        badge: "Full 8-Month Track",
-        desc: "Begin in Module 1 with Linux, networking, and AWS Cloud foundations before advancing to Docker, Kubernetes, Terraform, and Microsoft Azure.",
+        badge: "Full 10-Month Track",
+        desc: "Start with IT Basics with Python (computer fundamentals, Python, Linux, Git, networking & AI introduction) before advancing step-by-step to AWS Cloud, DevOps & Azure.",
         bullets: [
-          "No technical entrance exam required for Module 1",
-          "Daily live mentoring and guided AWS cloud labs",
-          "Real infrastructure milestone projects for your GitHub portfolio",
+          "No technical entrance exam required for IT Basics",
+          "Daily live mentoring with Python, Linux & Git foundations",
+          "Step-by-step progression into Cloud, DevOps & Azure",
         ],
       },
       {
-        title: "IT Professionals, SysAdmins & Developers",
-        badge: "Modular Specialization (2–6 Months)",
-        desc: "System administrators and developers can book individual modules such as DevOps Engineering (Module 2) or Azure Fundamentals (Module 3).",
+        title: "IT Professional? Choose the Modules That Fit Your Experience.",
+        badge: "Modular Combinations (3–8 Months)",
+        desc: "If you already have IT experience, you can select individual modules based on your background and goals, such as AWS Cloud (Module 1), DevOps Engineering (Module 2), or Azure Fundamentals (Module 3).",
         bullets: [
-          "Direct entry into Module 2 (DevOps) or Module 3 (Azure)",
-          "Compact full-time training in 2 to 6 months",
-          "Targeted preparation for AWS SAA-C03 and Azure AZ-900 exams",
+          "Direct entry into AWS Cloud (Module 1), DevOps (Module 2) or Azure (Module 3)",
+          "Compact full-time training in 3 to 8 months",
+          "Targeted preparation for AWS CLF-C02, SAA-C03 and Azure AZ-900 exams",
         ],
       },
     ],
@@ -3623,8 +3618,10 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
           "Ansible (Playbooks, Roles, Ansible Galaxy), Maven & Nexus",
           "Jenkins (CI/CD Pipelines & Multibranch Pipelines)",
           "Monitoring & Logging: Prometheus, Grafana & ELK Stack (Elasticsearch, Logstash, Kibana)",
-          "AI Literacy (AIOps, LLMOps, MLOps) & LangGraph for DevOps on AWS Bedrock",
-          "RAG Infrastructure, Observability for AI Applications (Langfuse) & AI Final Project",
+          "AI Literacy (AIOps, LLMOps, MLOps) & Prompt Engineering with Gemini",
+          "LangGraph for DevOps: Deploying an AI Agent on AWS Bedrock",
+          "Deploying a RAG-based System & Observability for AI Applications (Langfuse)",
+          "CI/CD for AI & AI Final Project",
         ],
       },
       {
@@ -3654,17 +3651,17 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         anchorId: "aws-eng-for-beginner",
         title: "AI-Enhanced AWS & DevOps Engineering (Full Track)",
         subtitle: "IT Basics with Python + Module 1, 2 & 3",
-        badge: "IT Basics + 3 Modules · 8 Months",
+        badge: "IT Basics + 3 Modules · 10 Months",
         moduleIds: [0, 1, 2, 3],
         startsAt: 0,
-        duration: "8 Months",
+        duration: "10 Months",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["24 Aug 2026", "12 Oct 2026", "30 Nov 2026", "28 Dec 2026"],
         recommended: true,
         description:
-          "The complete 8-month package — from IT Basics with Python and AWS Cloud Engineering through DevOps Engineering to Azure Basics (all AI-enhanced). Ideal for career changers.",
+          "The complete 10-month package — from IT Basics with Python and AWS Cloud Engineering through DevOps Engineering to Azure Basics (all AI-enhanced). Ideal for career changers.",
       },
       {
         id: "aws-devops",
@@ -3677,7 +3674,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "6 Months",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["24 Aug 2026", "12 Oct 2026", "30 Nov 2026"],
         recommended: false,
         description:
@@ -3693,7 +3690,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "3 Months",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["24 Aug 2026", "12 Oct 2026"],
         recommended: false,
         description:
@@ -3709,7 +3706,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "3 Months",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["12 Oct 2026", "30 Nov 2026"],
         recommended: false,
         description:
@@ -3725,7 +3722,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "2 Months",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["30 Nov 2026", "28 Dec 2026"],
         recommended: false,
         description:
@@ -3739,15 +3736,15 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     formatIntro: "Full-time live online instruction in English combined with daily cloud and DevOps lab sessions.",
     formatHighlights: [
       { title: "Daily Hands-On Cloud Labs", desc: "Mon–Fri from 09:00 to 16:45 CET. Provision real AWS resources, Kubernetes clusters, and Terraform stacks." },
-      { title: "Instruction Language: English, Turkish & German", desc: "Instruction available in English, Turkish, and German, preparing you for international cloud ecosystems and certifications." },
+      { title: "Instruction Language: English & German", desc: "Instruction available in English, and German, preparing you for international cloud ecosystems and certifications." },
       { title: "Real Milestone Projects", desc: "Publish documented infrastructure-as-code and CI/CD projects to your GitHub portfolio after every module." },
     ],
     summaryTable: [
       ["Schedule", "Mon–Fri, 09:00–16:45 CET"],
-      ["Duration", "8 Months (Full) · 6 Mo. (M1+M2) · 2–3 Mo. (Single Module)"],
+      ["Duration", "10 Months (Full) · 6 Mo. (M1+M2) · 2–3 Mo. (Single Module)"],
       ["Curriculum", "IT Basics + Module 1 (AWS) + Module 2 (DevOps) + Module 3 (Azure)"],
       ["Class Size", "Max. 15 students per cohort"],
-      ["Instruction Language", "English / Turkish / German"],
+      ["Instruction Language", "English / German"],
       ["Certifications", "AZAV Certificate + Prep for AWS CLF-C02, SAA-C03 & AZ-900"],
     ],
     fundingH2: "Take the AWS & DevOps course for free with a Bildungsgutschein",
@@ -3756,7 +3753,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     fundingBullets: [
       "100% coverage of tuition fees with a Bildungsgutschein",
       "Both single modules and the 8-month package are eligible",
-      "German enrollment documents prepared within 24 hours",
+      "enrollment documents prepared within 24 hours",
     ],
     fundingLinkLabel: "how to get a Bildungsgutschein",
     fundingLinkTo: "/bildungsgutschein/",
@@ -3807,18 +3804,13 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
     ],
     whyH2: "Why learn AWS and DevOps with Clarusway",
-    whyIntro: "Official AWS Partner training combined with daily infrastructure practice.",
+    whyIntro: "Accredited cloud training combined with daily infrastructure practice and AI automation.",
     whyItems: [
-      { title: "Official AWS Training Partner", desc: "Learn with up-to-date AWS architecture standards and experienced cloud instructors." },
-      { title: "Multi-Cloud Skills (AWS + Azure)", desc: "Module 3 adds Microsoft Azure — highly valued by German enterprise employers." },
+      { title: "Experienced Cloud Instructors", desc: "Learn with up-to-date AWS architecture standards and practicing cloud & DevOps engineers." },
+      { title: "Multi-Cloud Skills (AWS + Azure)", desc: "Module 3 adds Microsoft Azure — highly valued by enterprise employers." },
       { title: "Kubernetes & Terraform Focus", desc: "Intensive hands-on practice with Docker, Kubernetes, Terraform, and CI/CD automation." },
       { title: "AZAV-Certified & 100% Funded", desc: "All 5 program variants are eligible for a Bildungsgutschein." },
     ],
-    partnerHighlight: {
-      badge: "Official Partnership",
-      title: "AWS Select Tier Consulting Partner",
-      desc: "Clarusway is an official partner in the Amazon Web Services Partner Network. Students train on real-world cloud scenarios and prepare systematically for official AWS certifications.",
-    },
     reviewsH2: "What graduates say",
     reviews: [
       {
@@ -3862,7 +3854,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Do I need to speak German?",
-        a: "No. Instruction is available in English, Turkish, and German cohorts. Clarusway provides all official German documentation for your Agentur für Arbeit or Jobcenter advisor.",
+        a: "No. Instruction is available in English, and German cohorts. Clarusway provides all official documentation for your Agentur für Arbeit or Jobcenter advisor.",
       },
     ],
     relatedH2: "More IT courses",
@@ -3910,7 +3902,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["Full-Time", "Structured Live Program"],
-      ["English / Turkish / German", "Instruction Language (Live)"],
+      ["English / German", "Instruction Language (Live)"],
       ["Beginner Friendly", "No Prior Coding Needed"],
       ["Max. 15", "Students per Cohort"],
       ["AZAV Certified", "100% Bildungsgutschein"],
@@ -3962,7 +3954,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "Full Track",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["14 Sep 2026", "02 Nov 2026"],
         recommended: true,
         description: "Complete qualification as a QA Engineer and Software Development Engineer in Test (SDET).",
@@ -3974,14 +3966,14 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     formatIntro: "Daily live instruction in English combined with hands-on test automation labs.",
     formatHighlights: [
       { title: "Daily Automation Labs", desc: "Build real Page Object Model and BDD test suites on GitHub." },
-      { title: "Instruction Language: English, Turkish & German", desc: "Instruction in English, Turkish, or German, covering industry-standard QA terminology, Jira workflows, and test automation." },
+      { title: "Instruction Language: English & German", desc: "Instruction in English or German, covering industry-standard QA terminology, Jira workflows, and test automation." },
       { title: "Agile Sprint Practice", desc: "Participate in sprint ceremonies, bug triage, and automated regression runs." },
     ],
     summaryTable: [
       ["Schedule", "Mon–Fri, 09:00–16:45 CET"],
       ["Tech Stack", "Java, Selenium, Cucumber, Cypress, Playwright, Postman, SQL, Jenkins"],
       ["Class Size", "Max. 15 students"],
-      ["Instruction Language", "English / Turkish / German"],
+      ["Instruction Language", "English / German"],
       ["Funding", "AZAV-certified · 100% funded with a Bildungsgutschein"],
     ],
     fundingH2: "Take the SDET course for free with a Bildungsgutschein",
@@ -3990,7 +3982,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     fundingBullets: [
       "100% tuition coverage with a Bildungsgutschein",
       "Strong job market demand for automated software testers",
-      "German enrollment documents prepared for your advisor",
+      "enrollment documents prepared for your advisor",
     ],
     fundingLinkLabel: "how to get a Bildungsgutschein",
     fundingLinkTo: "/bildungsgutschein/",
@@ -4056,7 +4048,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Do I need to speak German?",
-        a: "No. Instruction is available in English, Turkish, and German cohorts, and Clarusway prepares all German documents for your advisor.",
+        a: "No. Instruction is available in English, and German cohorts, and Clarusway prepares all German documents for your advisor.",
       },
     ],
     relatedH2: "More IT courses",
@@ -4105,7 +4097,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["4 Weeks", "Intensive Specialization"],
-      ["English / Turkish / German", "Instruction Language (Live)"],
+      ["English / German", "Instruction Language (Live)"],
       ["CKAD", "CNCF Exam Preparation"],
       ["Max. 15", "Students per Cohort"],
       ["AZAV Certified", "Bildungsgutschein / QCG"],
@@ -4157,7 +4149,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         duration: "4 Weeks",
         schedule: "Mon–Fri, 09:00–16:45 CET",
         capacity: "Max. 15 Students",
-        language: "English / Turkish / German",
+        language: "English / German",
         dates: ["12 Oct 2026", "30 Nov 2026"],
         recommended: true,
         description: "Hands-on preparation for the Certified Kubernetes Application Developer (CKAD) exam.",
@@ -4169,14 +4161,14 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     formatIntro: "Because the CKAD exam is 100% performance-based in the terminal, you train every day on live Kubernetes clusters.",
     formatHighlights: [
       { title: "Real Kubernetes Clusters", desc: "Daily kubectl and YAML labs under real exam conditions." },
-      { title: "Instruction Language: English, Turkish & German", desc: "Instruction in English, Turkish, or German, preparing you for the hands-on CNCF CKAD exam environment." },
+      { title: "Instruction Language: English & German", desc: "Instruction in English or German, preparing you for the hands-on CNCF CKAD exam environment." },
       { title: "Timed Mock Exams", desc: "Build speed and accuracy for the 2-hour hands-on exam." },
     ],
     summaryTable: [
       ["Duration", "4 Weeks (Full-Time)"],
       ["Prerequisites", "Basic Linux CLI & Docker container knowledge"],
       ["Exam Goal", "Certified Kubernetes Application Developer (CKAD)"],
-      ["Instruction Language", "English / Turkish / German"],
+      ["Instruction Language", "English / German"],
       ["Funding", "AZAV-certified · Bildungsgutschein & QCG"],
     ],
     fundingH2: "Take the Kubernetes CKAD course for free with a Bildungsgutschein",
@@ -4245,7 +4237,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Do I need to speak German?",
-        a: "No. Instruction is available in English, Turkish, and German cohorts, and Clarusway prepares all German documents for your advisor.",
+        a: "No. Instruction is available in English, and German cohorts, and Clarusway prepares all German documents for your advisor.",
       },
     ],
     relatedH2: "More IT courses",
@@ -4291,25 +4283,25 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     infoStrip: [
       ["4 Weeks", "Orientation Phase"],
-      ["English / Turkish / German", "Instruction Language (Live)"],
+      ["English / German", "Instruction Language (Live)"],
       ["Beginner Friendly", "No Prior IT Knowledge Needed"],
       ["Max. 15", "Students per Group"],
       ["AVGS / Free", "Funded Orientation"],
     ],
     audienceH2: "Who is the IT Orientation course for?",
-    audienceIntro: "Before committing to a multi-month bootcamp, gain clarity on which IT career fits your strengths.",
+    audienceIntro: "Before committing to a multi-month training program, gain clarity on which IT career fits your strengths.",
     audienceCards: [
       {
         title: "Undecided Career Changers",
         badge: "Test Every IT Field",
-        desc: "Experience the real daily tasks of a Data Analyst, Full Stack Developer, SOC Analyst, and Cloud Engineer before choosing your main bootcamp.",
+        desc: "Experience the real daily tasks of a Data Analyst, Full Stack Developer, SOC Analyst, and Cloud Engineer before choosing your main training program.",
         bullets: ["Hands-on mini projects in each IT domain", "1-on-1 aptitude review with a career advisor", "Avoid choosing the wrong program"],
       },
       {
         title: "Job Seekers Preparing for a Bildungsgutschein",
         badge: "Stronger Advisor Pitch",
         desc: "Walk into your appointment at the Agentur für Arbeit or Jobcenter with a clear career goal and an aptitude recommendation.",
-        bullets: ["Funded with an AVGS (Aktivierungs- und Vermittlungsgutschein)", "Does not use up your later Bildungsgutschein entitlement", "Includes German documentation for your advisor"],
+        bullets: ["Funded with an AVGS (Aktivierungs- und Vermittlungsgutschein)", "Does not use up your later Bildungsgutschein entitlement", "Includes documentation for your advisor"],
       },
     ],
     programSelectorH2: "Which IT career fits you?",
@@ -4321,7 +4313,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     specialFeature: {
       h2: "Funded with an AVGS voucher",
       intro:
-        "An AVGS (Aktivierungs- und Vermittlungsgutschein — activation and placement voucher) from the Agentur für Arbeit or Jobcenter covers 100% of career orientation and aptitude assessment — without affecting your subsequent Bildungsgutschein for the main bootcamp.",
+        "An AVGS (Aktivierungs- und Vermittlungsgutschein — activation and placement voucher) from the Agentur für Arbeit or Jobcenter covers 100% of career orientation and aptitude assessment — without affecting your subsequent Bildungsgutschein for the main training program.",
       cards: [
         {
           badge: "Step 1",
@@ -4336,7 +4328,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         {
           badge: "Step 3",
           title: "Continue with a Bildungsgutschein",
-          desc: "Use your orientation report to apply for a Bildungsgutschein for your chosen main bootcamp.",
+          desc: "Use your orientation report to apply for a Bildungsgutschein for your chosen main training program.",
         },
       ],
       linkLabel: "Learn how the AVGS voucher works",
@@ -4353,7 +4345,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       ["Duration", "4 Weeks (Orientation)"],
       ["Prerequisites", "No prior IT knowledge required"],
       ["Domains Covered", "Data & AI, Web Development, Cyber Security, Cloud & DevOps, QA"],
-      ["Instruction Language", "English / Turkish / German"],
+      ["Instruction Language", "English / German"],
       ["Funding", "AVGS Voucher / Free Initial Consultation"],
     ],
     fundingH2: "Take the IT Orientation course for free with an AVGS",
@@ -4361,7 +4353,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       "You can attend the orientation course 100% free with an AVGS (activation and placement voucher) from the Agentur für Arbeit or Jobcenter, or start directly with a free 1-on-1 career consultation.",
     fundingBullets: [
       "100% covered with an AVGS from Agentur für Arbeit or Jobcenter",
-      "Preserves your full Bildungsgutschein entitlement for your main bootcamp",
+      "Preserves your full Bildungsgutschein entitlement for your main training program",
       "Free 1-on-1 consultation available anytime",
     ],
     fundingLinkLabel: "AVGS voucher guide",
@@ -4374,7 +4366,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         title: "AI Engineering & Data Analytics Track",
         desc: "For analytical thinkers: Python, SQL, Power BI, Machine Learning, and Agentic AI.",
-        guideLabel: "Explore the AI Engineering Bootcamp",
+        guideLabel: "Explore the AI Engineering Training",
         guideUrl: "/it-courses/ai-engineering/",
       },
       {
@@ -4460,7 +4452,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     relatedH2: "More IT courses",
     relatedCourses: [
       {
-        title: "AI Engineering Bootcamp",
+        title: "AI Engineering Training",
         to: "/it-courses/ai-engineering/",
         duration: "32 Weeks",
         nextStart: "27 Jul 2026",

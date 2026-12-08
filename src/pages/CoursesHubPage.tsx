@@ -27,18 +27,18 @@ export function CoursesHubPage() {
   // Exact Titles from German SEO Plan Page 23 & English SEO Plan Page 13
   // Note: Cannibalization rule strictly prohibits "Weiterbildung" in the Title & H1 of this page
   const metaTitle = isEn
-    ? "IT Bootcamps and Courses in English | Clarusway"
+    ? "IT Courses and Training Programs in English | Clarusway"
     : "IT Kurse mit Bildungsgutschein im Vergleich | Clarusway";
 
   const metaDescription = isEn
-    ? "Compare all AZAV-certified IT bootcamps at Clarusway: AI Engineering, Full Stack Development, Cyber Security, AWS & DevOps, and SDET. Live online, funded with Bildungsgutschein."
-    : "Alle IT-Kurse bei Clarusway im Vergleich: AI Engineering, Full Stack, Cyber Security, AWS & DevOps, SDET und Kubernetes. 100 % förderfähig mit Bildungsgutschein.";
+    ? "Compare all AZAV-certified IT courses at Clarusway: AI Engineering, Cloud & DevOps Engineering, Cyber Security, Full Stack Development, and SDET. Live online, funded with Bildungsgutschein."
+    : "Alle IT-Kurse bei Clarusway im Vergleich: AI Engineering, Cloud & DevOps, Cyber Security, Full Stack, SDET und Kubernetes. 100 % förderfähig mit Bildungsgutschein.";
 
-  // Comparison table rows (7 courses) matching Page 23–24 of German PDF
+  // Comparison table rows (7 courses) in standard order: AI -> Cloud & DevOps -> Cyber -> Full Stack -> SDET -> CKAD -> Orientation
   const comparisonRows = isEn
     ? [
         {
-          title: "AI Engineering Bootcamp",
+          title: "AI Engineering",
           subtitle: "AI Engineer Course with Agentic AI",
           to: "/it-courses/ai-engineering/",
           duration: "33 Weeks (or modular)",
@@ -49,14 +49,14 @@ export function CoursesHubPage() {
           funding: "Bildungsgutschein, QCG",
         },
         {
-          title: "AI-Assisted Full Stack Development",
-          subtitle: "Full Stack Developer Course",
-          to: "/it-courses/full-stack-developer/",
-          duration: "3 – 12 Months",
-          entry: "No prior programming knowledge",
-          modules: "4 Modules",
-          cert: "Clarusway Full Stack Engineer Certificate",
-          start: "27 Jul 2026",
+          title: "AI-Enhanced AWS & DevOps Engineering",
+          subtitle: "AWS & DevOps Training",
+          to: "/it-courses/devops-aws/",
+          duration: "3 – 10 Months",
+          entry: "Beginner or Assessment",
+          modules: "IT Basics + 3 Modules",
+          cert: "AWS Certified Cloud Practitioner, SAA-C03, AZ-900",
+          start: "24 Aug 2026",
           funding: "Bildungsgutschein, QCG",
         },
         {
@@ -71,14 +71,14 @@ export function CoursesHubPage() {
           funding: "Bildungsgutschein, QCG",
         },
         {
-          title: "AWS & DevOps Engineering – AI-Enhanced",
-          subtitle: "AWS & DevOps Training",
-          to: "/it-courses/devops-aws/",
-          duration: "3 – 8 Months",
-          entry: "Beginner or Assessment",
-          modules: "IT Basics + 3 Modules",
-          cert: "AWS Certified Cloud Practitioner, SAA-C03, AZ-900",
-          start: "24 Aug 2026",
+          title: "AI-Assisted Full Stack Development",
+          subtitle: "Full Stack Developer Course",
+          to: "/it-courses/full-stack-developer/",
+          duration: "3 – 11 Months",
+          entry: "No prior programming knowledge",
+          modules: "4 Modules",
+          cert: "Clarusway Full Stack Engineer Certificate",
+          start: "27 Jul 2026",
           funding: "Bildungsgutschein, QCG",
         },
         {
@@ -107,9 +107,9 @@ export function CoursesHubPage() {
           title: "IT Orientation Course",
           subtitle: "Career Orientation with AVGS",
           to: "/it-orientation-course/",
-          duration: "4 Weeks",
+          duration: "5 Weeks",
           entry: "No prior IT knowledge",
-          modules: "4 Exploration Modules",
+          modules: "5 Exploration Modules",
           cert: "Orientation Certificate",
           start: "03 Aug 2026",
           funding: "AVGS Voucher (100% Free)",
@@ -128,14 +128,14 @@ export function CoursesHubPage() {
           funding: "Bildungsgutschein, QCG",
         },
         {
-          title: "AI-Assisted Full Stack Development",
-          subtitle: "Full Stack Entwickler Weiterbildung ansehen",
-          to: "/it-kurse/full-stack-entwickler-weiterbildung/",
-          duration: "3 – 12 Monate",
-          entry: "Ohne Programmierkenntnisse",
-          modules: "4 Module",
-          cert: "Clarusway Full Stack Entwickler Zertifikat",
-          start: "27 Jul 2026",
+          title: "AWS & DevOps Engineering – KI-gestützt",
+          subtitle: "AWS & DevOps Weiterbildung ansehen",
+          to: "/it-kurse/aws-devops-weiterbildung/",
+          duration: "3 – 10 Monate",
+          entry: "Quereinsteiger oder mit IT-Basis",
+          modules: "IT Grundlagen + 3 Module",
+          cert: "AWS CLF-C02, SAA-C03, AZ-900",
+          start: "24 Aug 2026",
           funding: "Bildungsgutschein, QCG",
         },
         {
@@ -150,14 +150,14 @@ export function CoursesHubPage() {
           funding: "Bildungsgutschein, QCG",
         },
         {
-          title: "AWS & DevOps Engineering – KI-gestützt",
-          subtitle: "AWS & DevOps Weiterbildung ansehen",
-          to: "/it-kurse/aws-devops-weiterbildung/",
-          duration: "3 – 8 Monate",
-          entry: "Quereinsteiger oder mit IT-Basis",
-          modules: "IT Grundlagen + 3 Module",
-          cert: "AWS CLF-C02, SAA-C03, AZ-900",
-          start: "24 Aug 2026",
+          title: "AI-Assisted Full Stack Development",
+          subtitle: "Full Stack Entwickler Weiterbildung ansehen",
+          to: "/it-kurse/full-stack-entwickler-weiterbildung/",
+          duration: "3 – 11 Monate",
+          entry: "Ohne Programmierkenntnisse",
+          modules: "4 Module",
+          cert: "Clarusway Full Stack Entwickler Zertifikat",
+          start: "27 Jul 2026",
           funding: "Bildungsgutschein, QCG",
         },
         {
@@ -205,7 +205,7 @@ export function CoursesHubPage() {
           desc: "From Python and SQL foundations to Machine Learning and autonomous Agentic AI.",
           items: [
             {
-              title: "AI Engineering Bootcamp",
+              title: "AI Engineering",
               subtitle: "AI Engineer Course with Agentic AI",
               to: "/it-courses/ai-engineering/",
               meta: "33 Weeks · Modules 1 + 2 + 3",
@@ -238,10 +238,10 @@ export function CoursesHubPage() {
           desc: "Design resilient cloud architectures on AWS & Azure and automate container deployments.",
           items: [
             {
-              title: "AWS & DevOps Engineering – AI-Enhanced",
+              title: "AI-Enhanced AWS & DevOps Engineering",
               subtitle: "AWS & DevOps Training",
               to: "/it-courses/devops-aws/",
-              meta: "3 – 8 Months · IT Basics + 3 Modules",
+              meta: "3 – 10 Months · IT Basics + 3 Modules",
               summary: "Master AWS Cloud Architecture, Docker, Kubernetes, Terraform, and CI/CD pipelines.",
             },
             {
@@ -309,7 +309,7 @@ export function CoursesHubPage() {
               title: "AWS & DevOps Engineering – KI-gestützt",
               subtitle: "AWS & DevOps Weiterbildung ansehen",
               to: "/it-kurse/aws-devops-weiterbildung/",
-              meta: "3 – 8 Monate · IT Grundlagen + 3 Module",
+              meta: "3 – 10 Monate · IT Grundlagen + 3 Module",
               summary: "AWS Cloud Architecture, Docker, Kubernetes, Terraform, CI/CD und Azure Fundamentals mit KI.",
             },
             {
@@ -443,21 +443,21 @@ export function CoursesHubPage() {
               <ShieldCheckIcon className="w-4 h-4" />
               <span>
                 {isEn
-                  ? "AZAV-Certified IT Bootcamps in Germany"
+                  ? "AZAV-Certified IT Training Programs"
                   : "AZAV-zertifizierte Live-Online-Kurse"}
               </span>
             </div>
 
-            {/* Exact H1: German SEO Plan Page 23 / English SEO Plan Page 13 */}
+            {/* Exact H1 */}
             <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-medium tracking-[-0.025em] text-[#1a1d2e] mb-4 leading-tight">
               {isEn
-                ? "IT bootcamps in English, funded with a Bildungsgutschein"
+                ? "IT Courses in English & German, funded with a Bildungsgutschein"
                 : "Alle IT Kurse im Vergleich, gefördert mit Bildungsgutschein"}
             </h1>
 
             <p className="text-gray-600 text-base sm:text-lg leading-relaxed mb-6">
               {isEn
-                ? "Compare all AZAV-certified IT courses at Clarusway. Every program is taught live online with flexible cohort instruction in English, Turkish, and German (Monday–Friday, 09:00–16:45 CET) and is 100% fundable in Germany with a Bildungsgutschein (education voucher), AVGS, or Qualifizierungschancengesetz."
+                ? "Compare all AZAV-certified IT courses at Clarusway. Every program is taught live online with instruction in English or German (Monday–Friday, 09:00–16:45 CET) and is 100% fundable with a Bildungsgutschein (education voucher), AVGS, or Qualifizierungschancengesetz."
                 : "Vergleiche alle geförderten IT-Kurse von Clarusway. Jedes Programm wird im interaktiven Live-Online-Unterricht durchgeführt und kann dank modularer AZAV-Zulassung flexibel an dein Vorwissen und deine Bildungsförderung angepasst werden."}
             </p>
 
@@ -777,7 +777,7 @@ export function CoursesHubPage() {
                   {isEn ? "Offer Turnaround" : "Maßnahmeangebot"}
                 </span>
                 <p className="text-[11px] text-gray-500">
-                  {isEn ? "German paperwork prepared fast" : "Fertig vorbereitet für dein Jobcenter"}
+                  {isEn ? "Full application support" : "Fertig vorbereitet für dein Jobcenter"}
                 </p>
               </div>
 
@@ -838,7 +838,7 @@ export function CoursesHubPage() {
           </h2>
           <p className="text-gray-300 text-sm sm:text-base mb-8 max-w-2xl mx-auto">
             {isEn
-              ? "Speak with a Clarusway advisor, explore modular options, and receive your official German course offer within 24 hours."
+              ? "Speak with a Clarusway advisor, explore modular options, and receive your official course offer within 24 hours."
               : "Sprich mit unserer Studienberatung, kläre Fördermöglichkeiten und erhalte dein offizielles Maßnahmeangebot innerhalb von 24 Stunden."}
           </p>
           <div className="flex flex-wrap justify-center gap-4">

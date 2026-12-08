@@ -33,55 +33,55 @@ export function TrustKeyFactsBar({
     ? [
         {
           icon: CheckCircleIcon,
-          title: "0 € Tuition",
-          subtitle: "100% funded with Bildungsgutschein",
+          title: "From 0 € Tuition",
+          subtitle: "100% funded via Bildungsgutschein, or flexible self-pay",
         },
         {
           icon: VideoCameraIcon,
           title: "100% Live-Online",
-          subtitle: "Interactive instructors, no pre-recorded videos",
+          subtitle: "Real-time classes, no pre-recorded videos",
         },
         {
           icon: UsersIcon,
           title: "Max. 15 Students",
-          subtitle: "Small cohorts with 1-on-1 mentoring",
+          subtitle: "Small cohorts with daily 1-on-1 mentoring",
         },
         {
           icon: GlobeIcon,
-          title: "3 Cohort Languages",
-          subtitle: "German, English & Turkish",
+          title: "Languages",
+          subtitle: "German & English",
         },
         {
           icon: ShieldCheckIcon,
           title: "AZAV-Certified",
-          subtitle: "Recognized by Jobcenter & Agentur für Arbeit",
+          subtitle: "Recognized by Agentur für Arbeit / Jobcenter",
         },
       ]
     : [
         {
           icon: CheckCircleIcon,
-          title: "0 € Kosten",
-          subtitle: "100 % förderfähig mit Bildungsgutschein",
+          title: "Ab 0 € Kosten",
+          subtitle: "100 % Förderung mit Bildungsgutschein oder Selbstzahlung",
         },
         {
           icon: VideoCameraIcon,
           title: "100 % Live-Unterricht",
-          subtitle: "Interaktiv mit Dozenten, keine Videos",
+          subtitle: "Echtzeit-Unterricht, keine vorproduzierten Videos",
         },
         {
           icon: UsersIcon,
           title: "Max. 15 Teilnehmende",
-          subtitle: "Kleine Klassen mit 1-zu-1 Mentoring",
+          subtitle: "Kleine Gruppen mit täglichem 1-zu-1-Mentoring",
         },
         {
           icon: GlobeIcon,
-          title: "3 Unterrichtssprachen",
-          subtitle: "Deutsch, Englisch & Türkisch",
+          title: "Unterrichtssprachen",
+          subtitle: "Deutsch & Englisch",
         },
         {
           icon: ShieldCheckIcon,
           title: "AZAV-Zertifiziert",
-          subtitle: "Anerkannt bei Agentur für Arbeit & Jobcenter",
+          subtitle: "Anerkannt bei Agentur für Arbeit / Jobcenter",
         },
       ];
 

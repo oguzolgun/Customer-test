@@ -6,63 +6,169 @@ import { useLanguage, normalizePath } from "@/context/LanguageContext";
 const PRIMARY = "#e51a59";
 const DARK = "#1a1d2e";
 
-const deCoursesGroups = [
+interface CourseMenuModule {
+  label: string;
+  sub: string;
+  to: string;
+}
+
+interface CourseMenuItem {
+  label: string;
+  sub: string;
+  to: string;
+  modules?: CourseMenuModule[];
+}
+
+interface CourseMenuGroup {
+  groupLabel: string;
+  items: CourseMenuItem[];
+}
+
+const deCoursesGroups: CourseMenuGroup[] = [
   {
-    groupLabel: "Daten und KI",
+    groupLabel: "Daten & KI",
     items: [
-      { label: "AI Engineering", sub: "Von Data Analytics bis Agentic AI", to: "/it-kurse/ai-engineer-weiterbildung/" },
+      {
+        label: "AI Engineering",
+        sub: "Von Data Analytics bis Agentic AI",
+        to: "/it-kurse/ai-engineer-weiterbildung/",
+        modules: [
+          { label: "Modul 1: Data Analytics & BI", sub: "13 Wochen · Python, SQL, Power BI", to: "/it-kurse/ai-engineer-weiterbildung/#data-analyst" },
+          { label: "Modul 2: Data Science & ML", sub: "7 Wochen · Scikit-Learn, ML-Modelle", to: "/it-kurse/ai-engineer-weiterbildung/#ds-foundation" },
+          { label: "Modul 3: AI Engineering & Agentic AI", sub: "13 Wochen · LLMs, RAG, Agenten", to: "/it-kurse/ai-engineer-weiterbildung/#ai-mastery" },
+        ],
+      },
     ],
   },
   {
-    groupLabel: "Software",
+    groupLabel: "Cloud & DevOps",
     items: [
-      { label: "AI-Assisted Full Stack", sub: "KI-gestützte Webentwicklung", to: "/it-kurse/full-stack-entwickler-weiterbildung/" },
-      { label: "SDET", sub: "Testautomatisierung & QA", to: "/it-kurse/sdet-weiterbildung/" },
-    ],
-  },
-  {
-    groupLabel: "Cloud und Sicherheit",
-    items: [
-      { label: "AI-Enhanced Cyber Security", sub: "SOC Analyst & Cloud Security", to: "/it-kurse/cyber-security-weiterbildung/" },
-      { label: "AWS & DevOps Engineering – KI-gestützt", sub: "Cloud & DevOps Engineering mit KI", to: "/it-kurse/aws-devops-weiterbildung/" },
+      {
+        label: "AWS & DevOps Engineering – KI-gestützt",
+        sub: "IT Grundlagen + 3 KI-gestützte Module",
+        to: "/it-kurse/aws-devops-weiterbildung/",
+        modules: [
+          { label: "IT Grundlagen mit Python", sub: "Einstieg · Computer, Python, Linux, Git", to: "/it-kurse/aws-devops-weiterbildung/#aws-eng-for-beginner" },
+          { label: "Modul 1: AWS Cloud Engineer", sub: "3 Monate · AWS CLF-C02, SAA-C03, Amazon Q", to: "/it-kurse/aws-devops-weiterbildung/#aws-eng-for-pro" },
+          { label: "Modul 2: DevOps Engineering", sub: "3 Monate · Docker, K8s, Terraform, Bedrock", to: "/it-kurse/aws-devops-weiterbildung/" },
+          { label: "Modul 3: Azure Grundlagen", sub: "2 Monate · Azure AZ-900 & Copilot", to: "/it-kurse/aws-devops-weiterbildung/" },
+        ],
+      },
       { label: "Kubernetes CKAD", sub: "Zertifikatskurs in 4 Wochen", to: "/it-kurse/kubernetes-ckad-zertifikat-kurs/" },
+    ],
+  },
+  {
+    groupLabel: "Cyber Security",
+    items: [
+      {
+        label: "AI-Enhanced Cyber Security",
+        sub: "SOC Analyst & Cloud Security",
+        to: "/it-kurse/cyber-security-weiterbildung/",
+        modules: [
+          { label: "Modul 1: CompTIA Security+", sub: "Netzwerk, OS Hardening & SY0-701", to: "/it-kurse/cyber-security-weiterbildung/#cs-for-beginner" },
+          { label: "Modul 2: KI-SOC Analyst Praxis", sub: "SIEM (Splunk/ELK), EDR & Triage", to: "/it-kurse/cyber-security-weiterbildung/#cs-for-pro" },
+          { label: "Modul 3: Agentic AI in SecOps", sub: "SOAR-Playbooks & Bedrohungsabwehr", to: "/it-kurse/cyber-security-weiterbildung/" },
+          { label: "Modul 4: Cloud Security (AWS)", sub: "IAM, GuardDuty & OWASP LLM Top 10", to: "/it-kurse/cyber-security-weiterbildung/" },
+        ],
+      },
+    ],
+  },
+  {
+    groupLabel: "Software & QA",
+    items: [
+      {
+        label: "AI-Assisted Full Stack",
+        sub: "KI-gestützte Webentwicklung",
+        to: "/it-kurse/full-stack-entwickler-weiterbildung/",
+        modules: [
+          { label: "Modul 1: Frontend Grundlagen", sub: "HTML, CSS, JavaScript & Git", to: "/it-kurse/full-stack-entwickler-weiterbildung/#fs-for-beginner" },
+          { label: "Modul 2: React & Next.js", sub: "TypeScript, Tailwind & UI-Systeme", to: "/it-kurse/full-stack-entwickler-weiterbildung/#fs-for-pro" },
+          { label: "Modul 3: Backend & Datenbanken", sub: "Node.js, Express, PostgreSQL & APIs", to: "/it-kurse/full-stack-entwickler-weiterbildung/" },
+          { label: "Modul 4: AI-Assisted Engineering", sub: "Cursor, Claude Code & Cloud-Deploy", to: "/it-kurse/full-stack-entwickler-weiterbildung/" },
+        ],
+      },
+      { label: "SDET", sub: "Testautomatisierung & QA", to: "/it-kurse/sdet-weiterbildung/" },
     ],
   },
   {
     groupLabel: "Noch unsicher?",
     items: [
-      { label: "IT-Orientierungskurs", sub: "Den passenden IT-Beruf finden", to: "/it-orientierungskurs/" },
+      { label: "IT-Orientierungskurs", sub: "5 IT-Bereiche in 5 Wochen testen", to: "/it-orientierungskurs/" },
       { label: "Alle IT-Kurse", sub: "Vergleichstabelle & Übersicht", to: "/it-kurse/" },
     ],
   },
 ];
 
-const enCoursesGroups = [
+const enCoursesGroups: CourseMenuGroup[] = [
   {
     groupLabel: "Data & AI",
     items: [
-      { label: "AI Engineering", sub: "From Data Analytics to Agentic AI", to: "/it-courses/ai-engineering/" },
+      {
+        label: "AI Engineering",
+        sub: "From Data Analytics to Agentic AI",
+        to: "/it-courses/ai-engineering/",
+        modules: [
+          { label: "Module 1: Data Analytics & BI", sub: "13 Weeks · Python, SQL, Power BI", to: "/it-courses/ai-engineering/#data-analyst" },
+          { label: "Module 2: Data Science & ML", sub: "7 Weeks · Scikit-Learn, Predictive ML", to: "/it-courses/ai-engineering/#ds-foundation" },
+          { label: "Module 3: AI Engineering & Agentic AI", sub: "13 Weeks · LLMs, RAG, MCP, Agents", to: "/it-courses/ai-engineering/#ai-mastery" },
+        ],
+      },
     ],
   },
   {
-    groupLabel: "Software",
+    groupLabel: "Cloud & DevOps",
     items: [
-      { label: "AI-Assisted Full Stack", sub: "AI-assisted web development", to: "/it-courses/full-stack-developer/" },
-      { label: "SDET", sub: "Test automation & QA", to: "/it-courses/software-development-engineer-in-test/" },
-    ],
-  },
-  {
-    groupLabel: "Cloud & Security",
-    items: [
-      { label: "AI-Enhanced Cyber Security", sub: "SOC Analyst & Cloud Security", to: "/it-courses/cyber-security/" },
-      { label: "AWS & DevOps Engineering – AI-Enhanced", sub: "Cloud & DevOps Engineering with AI", to: "/it-courses/devops-aws/" },
+      {
+        label: "AI-Enhanced AWS & DevOps Engineering",
+        sub: "IT Basics + 3 AI-Enhanced Modules",
+        to: "/it-courses/devops-aws/",
+        modules: [
+          { label: "IT Basics with Python", sub: "2 Months · Fundamentals, Python, Linux, Git", to: "/it-courses/devops-aws/#aws-eng-for-beginner" },
+          { label: "Module 1: AI-Enhanced AWS Cloud Engineer", sub: "3 Months · AWS CLF-C02, SAA-C03, Amazon Q", to: "/it-courses/devops-aws/#aws-eng-for-pro" },
+          { label: "Module 2: AI-Enhanced DevOps Engineer", sub: "3 Months · Docker, K8s, Terraform, LangGraph", to: "/it-courses/devops-aws/" },
+          { label: "Module 3: AI-Enhanced Azure Basics", sub: "2 Months · Azure AZ-900 & Copilot", to: "/it-courses/devops-aws/" },
+        ],
+      },
       { label: "Kubernetes CKAD", sub: "4-Week certification course", to: "/it-courses/kubernetes-ckad-certification-course/" },
+    ],
+  },
+  {
+    groupLabel: "Cyber Security",
+    items: [
+      {
+        label: "AI-Enhanced Cyber Security",
+        sub: "SOC Analyst & Cloud Security",
+        to: "/it-courses/cyber-security/",
+        modules: [
+          { label: "Module 1: CompTIA Security+", sub: "Networking, OS Hardening & SY0-701", to: "/it-courses/cyber-security/#cs-for-beginner" },
+          { label: "Module 2: AI-Enhanced SOC Analyst", sub: "SIEM (Splunk/ELK), EDR & Alert Triage", to: "/it-courses/cyber-security/#cs-for-pro" },
+          { label: "Module 3: Agentic AI in SecOps", sub: "SOAR Playbooks & AI Threat Defense", to: "/it-courses/cyber-security/" },
+          { label: "Module 4: Cloud Security (AWS)", sub: "IAM, GuardDuty & OWASP LLM Top 10", to: "/it-courses/cyber-security/" },
+        ],
+      },
+    ],
+  },
+  {
+    groupLabel: "Software & QA",
+    items: [
+      {
+        label: "AI-Assisted Full Stack",
+        sub: "AI-assisted web development",
+        to: "/it-courses/full-stack-developer/",
+        modules: [
+          { label: "Module 1: Frontend Essentials", sub: "HTML, CSS, JavaScript & Git", to: "/it-courses/full-stack-developer/#fs-for-beginner" },
+          { label: "Module 2: React & Next.js", sub: "TypeScript, Tailwind & UI Systems", to: "/it-courses/full-stack-developer/#fs-for-pro" },
+          { label: "Module 3: Backend & Databases", sub: "Node.js, Express, PostgreSQL & APIs", to: "/it-courses/full-stack-developer/" },
+          { label: "Module 4: AI-Assisted Engineering", sub: "Cursor, Claude Code & Cloud Deploy", to: "/it-courses/full-stack-developer/" },
+        ],
+      },
+      { label: "SDET", sub: "Test automation & QA", to: "/it-courses/software-development-engineer-in-test/" },
     ],
   },
   {
     groupLabel: "Not sure yet",
     items: [
-      { label: "IT Orientation Course", sub: "Find the right IT career", to: "/it-orientation-course/" },
+      { label: "IT Orientation Course", sub: "Explore 5 IT fields in 5 weeks", to: "/it-orientation-course/" },
       { label: "All courses", sub: "Comparison table & overview", to: "/it-courses/" },
     ],
   },
@@ -118,6 +224,7 @@ export default function Navbar() {
   const normPath = normalizePath(location.pathname);
 
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+  const [hoveredCourseTo, setHoveredCourseTo] = useState<string>("");
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileAccordion, setMobileAccordion] = useState<string>("courses");
   const navRef = useRef<HTMLDivElement>(null);
@@ -207,43 +314,109 @@ export default function Navbar() {
                   ? "opacity-100 visible translate-y-0 pointer-events-auto"
                   : "opacity-0 invisible -translate-y-1 pointer-events-none"
               }`}
-              style={{ width: 680 }}
+              style={{ width: 820 }}
             >
-              <div className="rounded-2xl border border-gray-100 bg-white shadow-2xl p-5 grid grid-cols-2 gap-x-6 gap-y-5">
-                {coursesGroups.map((grp) => (
-                  <div key={grp.groupLabel} className="space-y-1">
-                    <div
-                      className="text-[11px] font-semibold uppercase tracking-[0.09em] mx-3 pb-1.5 mb-1.5 border-b border-gray-100"
-                      style={{ color: PRIMARY }}
-                    >
-                      {grp.groupLabel}
-                    </div>
-                    {grp.items.map((item) => {
-                      const active = normPath === item.to;
-                      return (
-                        <Link
-                          key={item.to}
-                          to={item.to}
-                          className="group block rounded-xl px-3 py-2 transition-colors hover:bg-pink-50/70"
-                          style={{
-                            background: active ? `${PRIMARY}10` : undefined,
-                            borderLeft: active ? `3px solid ${PRIMARY}` : "3px solid transparent",
-                          }}
-                        >
+              {(() => {
+                const allCoursesWithModules = coursesGroups.flatMap((g) => g.items).filter((i) => i.modules && i.modules.length > 0);
+                const selectedCourse =
+                  allCoursesWithModules.find((c) => c.to === hoveredCourseTo) || allCoursesWithModules[0];
+                return (
+                  <div className="rounded-2xl border border-gray-100 bg-white shadow-2xl overflow-hidden grid grid-cols-12">
+                    {/* Left 7 Cols: Separated Course Groups */}
+                    <div className="col-span-7 p-5 grid grid-cols-2 gap-x-5 gap-y-4">
+                      {coursesGroups.map((grp) => (
+                        <div key={grp.groupLabel} className="space-y-1">
                           <div
-                            className={`text-[13.5px] font-medium leading-snug transition-colors ${
-                              active ? "text-[#e51a59]" : "text-[#1a1d2e] group-hover:text-[#e51a59]"
-                            }`}
+                            className="text-[11px] font-semibold uppercase tracking-[0.09em] mx-3 pb-1.5 mb-1.5 border-b border-gray-100"
+                            style={{ color: PRIMARY }}
                           >
-                            {item.label}
+                            {grp.groupLabel}
                           </div>
-                          <div className="text-[12px] text-gray-500 leading-snug mt-0.5">{item.sub}</div>
+                          {grp.items.map((item) => {
+                            const active = normPath === item.to;
+                            const isSubActive = selectedCourse?.to === item.to && item.modules && item.modules.length > 0;
+                            return (
+                              <Link
+                                key={item.to}
+                                to={item.to}
+                                onMouseEnter={() => {
+                                  if (item.modules && item.modules.length > 0) {
+                                    setHoveredCourseTo(item.to);
+                                  }
+                                }}
+                                className="group flex items-center justify-between gap-2 rounded-xl px-3 py-2 transition-colors hover:bg-pink-50/70"
+                                style={{
+                                  background: active || isSubActive ? `${PRIMARY}10` : undefined,
+                                  borderLeft: active ? `3px solid ${PRIMARY}` : "3px solid transparent",
+                                }}
+                              >
+                                <div className="min-w-0">
+                                  <div
+                                    className={`text-[13px] font-medium leading-snug transition-colors ${
+                                      active || isSubActive ? "text-[#e51a59]" : "text-[#1a1d2e] group-hover:text-[#e51a59]"
+                                    }`}
+                                  >
+                                    {item.label}
+                                  </div>
+                                  <div className="text-[11.5px] text-gray-500 leading-snug mt-0.5 truncate">{item.sub}</div>
+                                </div>
+                                {item.modules && item.modules.length > 0 && (
+                                  <svg
+                                    width="12"
+                                    height="12"
+                                    viewBox="0 0 12 12"
+                                    fill="none"
+                                    aria-hidden="true"
+                                    className={`shrink-0 transition-transform ${isSubActive ? "text-[#e51a59] translate-x-0.5" : "text-gray-300 group-hover:text-[#e51a59]"}`}
+                                  >
+                                    <path d="M4.5 2.5L8 6l-3.5 3.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                                  </svg>
+                                )}
+                              </Link>
+                            );
+                          })}
+                        </div>
+                      ))}
+                    </div>
+
+                    {/* Right 5 Cols: Active Course Modules Submenu */}
+                    <div className="col-span-5 bg-[#f6f7fb] border-l border-gray-100 p-5 flex flex-col justify-between">
+                      <div>
+                        <div className="text-[10.5px] font-semibold uppercase tracking-[0.09em] text-gray-400 mb-1">
+                          {lang === "de" ? "Module & Einstieg" : "Program Modules"}
+                        </div>
+                        <div className="text-sm font-semibold text-[#1a1d2e] mb-3.5">
+                          {selectedCourse?.label}
+                        </div>
+                        <div className="space-y-2">
+                          {selectedCourse?.modules?.map((mod) => (
+                            <Link
+                              key={mod.label}
+                              to={mod.to}
+                              className="block rounded-xl bg-white px-3.5 py-2.5 border border-gray-200/70 hover:border-[#e51a59]/40 hover:shadow-xs transition-all group"
+                            >
+                              <div className="text-[12.5px] font-medium text-[#1a1d2e] group-hover:text-[#e51a59] transition-colors">
+                                {mod.label}
+                              </div>
+                              <div className="text-[11px] text-gray-500 mt-0.5">{mod.sub}</div>
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+
+                      {selectedCourse && (
+                        <Link
+                          to={selectedCourse.to}
+                          className="mt-4 inline-flex items-center gap-1.5 text-xs font-medium text-[#e51a59] hover:underline"
+                        >
+                          <span>{lang === "de" ? "Gesamten Lehrplan ansehen" : "View full program"}</span>
+                          <span aria-hidden="true">→</span>
                         </Link>
-                      );
-                    })}
+                      )}
+                    </div>
                   </div>
-                ))}
-              </div>
+                );
+              })()}
             </div>
           </div>
 
@@ -554,14 +727,28 @@ export default function Navbar() {
                     {grp.groupLabel}
                   </div>
                   {grp.items.map((item) => (
-                    <Link
-                      key={item.to}
-                      to={item.to}
-                      className="block px-2 py-1.5 rounded-lg text-xs font-medium hover:bg-pink-50"
-                      style={{ color: normPath === item.to ? PRIMARY : DARK }}
-                    >
-                      {item.label}
-                    </Link>
+                    <div key={item.to}>
+                      <Link
+                        to={item.to}
+                        className="block px-2 py-1.5 rounded-lg text-xs font-medium hover:bg-pink-50"
+                        style={{ color: normPath === item.to ? PRIMARY : DARK }}
+                      >
+                        {item.label}
+                      </Link>
+                      {item.modules && item.modules.length > 0 && (
+                        <div className="pl-3 ml-2 border-l border-gray-200 space-y-1 my-1">
+                          {item.modules.map((mod) => (
+                            <Link
+                              key={mod.label}
+                              to={mod.to}
+                              className="block px-2 py-1 rounded text-[11px] text-gray-600 hover:text-[#e51a59] hover:bg-pink-50/60"
+                            >
+                              {mod.label}
+                            </Link>
+                          ))}
+                        </div>
+                      )}
+                    </div>
                   ))}
                 </div>
               ))}

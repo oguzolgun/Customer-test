@@ -61,31 +61,31 @@ function AreaIcon({ type }: { type: string }) {
 // ============================================================================
 const HERO_COPY = {
   en: {
-    badge: "AZAV-Certified IT School in Germany · 100% Funded with Bildungsgutschein",
-    h1Lead: "Start your IT career in Germany, ",
-    h1Highlight: "trained in English",
-    rating: "4.9/5 — Career Karma Rating",
-    desc: "Live online bootcamps for career changers and tech professionals — in English, Turkish & German. All programs are AZAV-certified and 100% fundable with a Bildungsgutschein from the Agentur für Arbeit or Jobcenter.",
+    badge: "AZAV-Certified IT Academy · 100% Funded with Bildungsgutschein",
+    h1Lead: "Start your IT career — ",
+    h1Highlight: "live online, interactive and practice-oriented",
+    rating: "4.9/5 — Google & Career Karma Reviews",
+    desc: "Live online trainings for career changers and tech professionals — in English & German. All programs are AZAV-certified and 100% fundable with a Bildungsgutschein from the Agentur für Arbeit or Jobcenter.",
     primaryBtn: "Free consultation",
     secondaryBtn: "Compare all IT courses",
     checklist: [
       "0 € tuition with Bildungsgutschein",
-      "Instruction in English, Turkish & German",
-      "German paperwork prepared for you",
+      "Instruction in English & German",
+      "Full support throughout your application",
     ],
   },
   de: {
     badge: "AZAV-zertifizierter Bildungsträger · 100 % Förderung mit Bildungsgutschein",
     h1Lead: "IT Weiterbildung mit Bildungsgutschein, ",
     h1Highlight: "online, live und praxisnah",
-    rating: "4,9/5 — Career Karma Bewertung",
-    desc: "Live-Online-Weiterbildungen für Quereinsteiger und IT-Fachkräfte — auf Deutsch, Englisch oder Türkisch. Alle Programme sind AZAV-zertifiziert und zu 100 % über einen Bildungsgutschein der Agentur für Arbeit oder des Jobcenters förderbar.",
+    rating: "4,9/5 — Google & Career Karma Bewertungen",
+    desc: "Live-Online-Weiterbildungen für Quereinsteiger und IT-Fachkräfte — auf Deutsch oder Englisch. Alle Programme sind AZAV-zertifiziert und zu 100 % über einen Bildungsgutschein der Agentur für Arbeit oder des Jobcenters förderbar.",
     primaryBtn: "Kostenlose Beratung",
     secondaryBtn: "Alle IT-Kurse vergleichen",
     checklist: [
       "0 € Kursgebühr mit Bildungsgutschein",
-      "Unterricht auf Englisch, Türkisch & Deutsch",
-      "Förderunterlagen in 24h fertig vorbereitet",
+      "Unterricht auf Deutsch & Englisch",
+      "Volle Unterstützung bei der Antragstellung",
     ],
   },
 };
@@ -101,11 +101,11 @@ export function HomePage() {
     : "IT Weiterbildung online mit Bildungsgutschein | Clarusway";
 
   const metaDescription = isEn
-    ? "Live online IT bootcamps in Germany: AI Engineering, Full Stack, Cyber Security, AWS & DevOps, and SDET. Instruction in English, Turkish & German. 100% funded with a Bildungsgutschein."
-    : "Praxisnahe IT-Weiterbildungen in Cyber Security, Cloud & DevOps, KI & Data Science und Webentwicklung. AZAV-zertifiziert, 100 % förderbar mit Bildungsgutschein.";
+    ? "Live online IT trainings: AI Engineering, Cloud & DevOps Engineering, Cyber Security, Full Stack, and SDET. Instruction in English & German. 100% funded with a Bildungsgutschein."
+    : "Praxisnahe IT-Weiterbildungen in AI Engineering, Cloud & DevOps, Cyber Security, Full Stack und SDET. AZAV-zertifiziert, 100 % förderbar mit Bildungsgutschein.";
 
 
-  // 4 Areas matching Page 21 Block 4: "Welcher IT-Bereich passt zu dir?"
+  // 4 Areas matching Page 21 Block 4: "Welcher IT-Bereich passt zu dir?" (AI -> Cloud & DevOps -> Cyber -> Software)
   const itAreas = isEn
     ? [
         {
@@ -116,11 +116,11 @@ export function HomePage() {
           iconType: "ai",
         },
         {
-          title: "Software Development",
-          desc: "Modern full-stack web applications with React, TypeScript, Node.js, and AI coding workflows.",
-          to: "/it-courses/full-stack-developer/",
-          tag: "Full Stack Development",
-          iconType: "dev",
+          title: "Cloud and DevOps",
+          desc: "Deploy scalable cloud architectures on AWS and Azure with Docker, Kubernetes, and CI/CD.",
+          to: "/it-courses/devops-aws/",
+          tag: "Cloud & DevOps Engineering",
+          iconType: "cloud",
         },
         {
           title: "IT Security",
@@ -130,11 +130,11 @@ export function HomePage() {
           iconType: "sec",
         },
         {
-          title: "Cloud and DevOps",
-          desc: "Deploy scalable cloud architectures on AWS and Azure with Docker, Kubernetes, and CI/CD.",
-          to: "/it-courses/devops-aws/",
-          tag: "Cloud & DevOps Engineering",
-          iconType: "cloud",
+          title: "Software Development",
+          desc: "Modern full-stack web applications with React, TypeScript, Node.js, and AI coding workflows.",
+          to: "/it-courses/full-stack-developer/",
+          tag: "Full Stack Development",
+          iconType: "dev",
         },
       ]
     : [
@@ -146,11 +146,11 @@ export function HomePage() {
           iconType: "ai",
         },
         {
-          title: "Softwareentwicklung",
-          desc: "Moderne Full-Stack-Webanwendungen mit React, TypeScript, Node.js und KI-Workflows.",
-          to: "/it-kurse/full-stack-entwickler-weiterbildung/",
-          tag: "Full Stack Entwickler",
-          iconType: "dev",
+          title: "Cloud und DevOps",
+          desc: "Cloud-Infrastrukturen auf AWS und Azure bereitstellen mit Docker, Kubernetes und CI/CD.",
+          to: "/it-kurse/aws-devops-weiterbildung/",
+          tag: "Cloud & DevOps Engineering",
+          iconType: "cloud",
         },
         {
           title: "IT-Sicherheit",
@@ -160,11 +160,11 @@ export function HomePage() {
           iconType: "sec",
         },
         {
-          title: "Cloud und DevOps",
-          desc: "Cloud-Infrastrukturen auf AWS und Azure bereitstellen mit Docker, Kubernetes und CI/CD.",
-          to: "/it-kurse/aws-devops-weiterbildung/",
-          tag: "Cloud & DevOps Engineer",
-          iconType: "cloud",
+          title: "Softwareentwicklung",
+          desc: "Moderne Full-Stack-Webanwendungen mit React, TypeScript, Node.js und KI-Workflows.",
+          to: "/it-kurse/full-stack-entwickler-weiterbildung/",
+          tag: "Full Stack Entwickler",
+          iconType: "dev",
         },
       ];
 
@@ -179,12 +179,12 @@ export function HomePage() {
         {
           num: "02",
           title: "Apply for funding",
-          desc: "Within 24 hours, Clarusway prepares your official German course offer (Maßnahmeangebot) to present to your Agentur für Arbeit or Jobcenter advisor.",
+          desc: "Once you've chosen your career path, we'll prepare the official course offer (Maßnahmeangebot), which you can present to your advisor at the Agentur für Arbeit or Jobcenter.",
         },
         {
           num: "03",
           title: "Course start",
-          desc: "Your tuition is 100% funded with your Bildungsgutschein or AVGS voucher — you start your live online cohort with 0 € out-of-pocket costs.",
+          desc: "Your tuition is 100% funded with your Bildungsgutschein or AVGS voucher — you start your live online training with 0 € out-of-pocket costs.",
         },
       ]
     : [
@@ -196,7 +196,7 @@ export function HomePage() {
         {
           num: "02",
           title: "Förderung beantragen",
-          desc: "Innerhalb von 24 Stunden erstellen wir dein individuelles AZAV-Maßnahmeangebot zur Vorlage bei deiner Vermittlungsfachkraft.",
+          desc: "Nach Wahl deines Karrierepfads erstellen wir dein offizielles AZAV-Maßnahmeangebot zur Vorlage bei der Agentur für Arbeit oder dem Jobcenter.",
         },
         {
           num: "03",
@@ -209,7 +209,7 @@ export function HomePage() {
   const learningPillars = isEn
     ? [
         {
-          title: "Live instruction with instructors",
+          title: "Live classes with experienced instructors",
           desc: "Daily interactive classes from 09:00 to 16:45 CET with experienced teachers and real-time guidance instead of pre-recorded videos.",
         },
         {
@@ -218,16 +218,16 @@ export function HomePage() {
         },
         {
           title: "Practical projects for your portfolio",
-          desc: "Build real enterprise projects and capstone software to showcase on GitHub to German employers.",
+          desc: "Build real enterprise projects and capstone software to showcase on GitHub to employers.",
         },
         {
           title: "Career support until employment",
-          desc: "Our Career Management team prepares your LinkedIn profile, conducts mock technical interviews, and supports your career transition in Germany.",
+          desc: "Our Career Management team prepares your LinkedIn profile, conducts mock technical interviews, and supports your career transition.",
         },
       ]
     : [
         {
-          title: "Live-Unterricht mit Dozenten",
+          title: "Live-Unterricht mit erfahrenen Dozenten",
           desc: "Täglicher interaktiver Unterricht von 09:00 bis 16:45 Uhr mit praxiserfahrenen Dozenten statt isolierter Selbstlernvideos.",
         },
         {
@@ -240,46 +240,46 @@ export function HomePage() {
         },
         {
           title: "Karriere-Support bis zur Anstellung",
-          desc: "Individuelles Bewerbungstraining, LinkedIn-Optimierung und Simulation von Fachgesprächen speziell für den deutschen Arbeitsmarkt.",
+          desc: "Individuelles Bewerbungstraining, LinkedIn-Optimierung und Simulation von Fachgesprächen speziell für den Arbeitsmarkt.",
         },
       ];
 
-  // 7 Exact FAQ questions from Page 22 of German SEO Plan
+  // 7 Exact FAQ questions
   const faqs = isEn
     ? [
         {
-          q: "Which IT training is suitable for career changers?",
-          a: "All main Clarusway bootcamps (AI Engineering, Full Stack Development, Cyber Security, AWS & DevOps, and SDET) are specifically designed for career changers without prior programming or IT experience starting at Module 1. Those who want to explore different roles first can take the 4-week IT Orientation Course.",
+          q: "Which IT training program is right for career changers?",
+          a: "Clarusway's AI-enhanced IT programs—AI Engineering, AWS & DevOps, Cyber Security, Full Stack Development and SDET—are designed for career changers, including those with no prior IT or programming experience. Each program starts with Module 1 and builds your knowledge step by step. If you'd like to explore different IT career paths before choosing a program, you can take our five-week IT Orientation Course.",
         },
         {
-          q: "Is the IT training funded with a Bildungsgutschein?",
-          a: "Yes. All Clarusway programs and modules are AZAV-certified in Germany. With an approved Bildungsgutschein from the Agentur für Arbeit or Jobcenter, 100% of the tuition costs are covered. Employed professionals can receive funding via the Qualifizierungschancengesetz (QCG).",
+          q: "Can I use a Bildungsgutschein to fund my training?",
+          a: "Yes. Clarusway is an AZAV-certified training provider, and eligible courses can be funded through a Bildungsgutschein. If your Agentur für Arbeit or Jobcenter issues you a voucher for your chosen course, the course fees will be covered in full. Employed professionals may also be eligible for funding through the Qualifizierungschancengesetz (QCG), in coordination with their employer.",
         },
         {
           q: "Do I need prior IT knowledge?",
           a: "No prior technical or coding experience is required for Module 1. If you already have technical skills, you can take a technical placement assessment to enter directly into advanced modules.",
         },
         {
-          q: "How does the online instruction work?",
-          a: "Training takes place live online from Monday to Friday between 09:00 and 16:45 CET in interactive virtual classrooms with live instructors, hands-on lab exercises, and mentor support.",
+          q: "How do live online classes work?",
+          a: "Classes take place online from Monday to Friday, 09:00–16:45 Central European time. You'll join interactive virtual classes led by instructors, complete hands-on lab exercises, and receive support from mentors.",
         },
         {
-          q: "What language is the instruction taught in?",
-          a: "Instruction is offered in English, Turkish, and German cohorts. Our career and funding advisory team also guides you in English, German, or Turkish.",
+          q: "What language are the classes taught in?",
+          a: "Classes are taught in English or German, depending on the training. Regardless of your training's language, you can choose to receive career coaching in either English or German.",
         },
         {
-          q: "Which certificates do I receive?",
-          a: "You receive an official Clarusway certificate of completion upon graduation. Depending on your course, the curriculum also prepares you for industry certifications such as CompTIA Security+, AWS Certified Solutions Architect, CNCF CKAD, and Microsoft Azure AZ-900.",
+          q: "Which certificates will I receive?",
+          a: "You receive an official Clarusway certificate of completion upon graduation. Depending on your path, we offer the following international industry certifications: CompTIA Security+, AWS Certified Cloud Practitioner (CLF-C02), AWS Certified Solutions Architect – Associate (SAA-C03), Certified Kubernetes Application Developer (CKAD), Azure Fundamentals (AZ-900).",
         },
         {
-          q: "How long does an IT training at Clarusway take?",
-          a: "Program durations vary depending on the chosen track and module combination: from 4 weeks (IT Orientation, Kubernetes CKAD) to 3–8 months (AWS & DevOps, Cyber Security) and up to 33 weeks (AI Engineering).",
+          q: "How long do Clarusway's IT programs take?",
+          a: "Program length depends on your chosen career path and module combination. Training can last anywhere from 5 weeks to 11 months.",
         },
       ]
     : [
         {
           q: "Welche IT Weiterbildung eignet sich für Quereinsteiger?",
-          a: "Alle Hauptweiterbildungen bei Clarusway (AI Engineering, Full Stack Entwicklung, Cyber Security, AWS & DevOps und SDET) starten in Modul 1 ohne vorausgesetzte IT- oder Programmierkenntnisse und sind ideal für den Quereinstieg geeignet. Unentschlossene können im 4-wöchigen IT-Orientierungskurs alle Fachbereiche testen.",
+          a: "Alle KI-gestützten Hauptweiterbildungen bei Clarusway (AI Engineering, AWS & DevOps, Cyber Security, Full Stack Entwicklung und SDET) starten ohne vorausgesetzte IT- oder Programmierkenntnisse und sind ideal für den Quereinstieg geeignet. Unentschlossene können im 5-wöchigen IT-Orientierungskurs 5 Fachbereiche testen.",
         },
         {
           q: "Wird die IT Weiterbildung mit Bildungsgutschein gefördert?",
@@ -287,7 +287,7 @@ export function HomePage() {
         },
         {
           q: "Brauche ich Vorkenntnisse für eine IT Weiterbildung?",
-          a: "Nein. Für den Einstieg in Modul 1 sind keinerlei Vorkenntnisse nötig. Wer bereits Programmier- oder IT-Erfahrung mitbringt, kann über eine Einstufungsprüfung direkt in ein höheres Modul einsteigen.",
+          a: "Nein. Für den Einstieg sind keinerlei Vorkenntnisse nötig. Wer bereits Programmier- oder IT-Erfahrung mitbringt, kann über eine Einstufungsprüfung direkt in ein höheres Modul einsteigen.",
         },
         {
           q: "Wie läuft der Online-Unterricht ab?",
@@ -295,15 +295,15 @@ export function HomePage() {
         },
         {
           q: "In welcher Sprache findet der Unterricht statt?",
-          a: "Der Unterricht wird in Kohorten auf Deutsch, Englisch oder Türkisch angeboten. Auch die Studien- und Förderberatung begleitet dich in deiner Wunschsprache.",
+          a: "Der Unterricht wird je nach Kurs auf Deutsch oder Englisch angeboten. Unabhängig von der Kurssprache erhältst du das Karriere-Coaching wahlweise auf Deutsch oder Englisch.",
         },
         {
           q: "Welche Zertifikate erhalte ich?",
-          a: "Neben dem anerkannten Clarusway-Abschlusszertifikat bereitest du dich je nach Kurs auf weltweite Branchenzertifizierungen wie CompTIA Security+, AWS Solutions Architect, CNCF CKAD oder Microsoft Azure AZ-900 vor.",
+          a: "Neben dem anerkannten Clarusway-Abschlusszertifikat bereitest du dich je nach Kurs auf internationale Branchenzertifizierungen vor: CompTIA Security+, AWS Certified Cloud Practitioner (CLF-C02), AWS Solutions Architect – Associate (SAA-C03), CNCF CKAD und Microsoft Azure AZ-900.",
         },
         {
           q: "Wie lange dauert eine IT Weiterbildung bei Clarusway?",
-          a: "Die Dauer richtet sich nach Programm und Modulwahl: von 4 Wochen (IT-Orientierung, Kubernetes CKAD) über 3 bis 8 Monate (AWS & DevOps, Cyber Security) bis hin zu 33 Wochen (AI Engineering).",
+          a: "Die Dauer richtet sich nach Programm und Modulwahl: von 5 Wochen (IT-Orientierungskurs) über 3 bis 10 Monate (AWS & DevOps, Cyber Security) bis hin zu 11 Monaten (Full Stack).",
         },
       ];
 
@@ -619,14 +619,14 @@ export function HomePage() {
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
                   {isEn
-                    ? "The Activation and Placement Voucher (AVGS) funds the 4-week IT Orientation Course and 1-on-1 career coaching at 100% free of charge."
-                    : "Der Aktivierungs- und Vermittlungsgutschein ermöglicht den 4-wöchigen IT-Orientierungskurs und individuelles Coaching zu 100 % kostenlos."}
+                    ? "The Activation and Placement Voucher (AVGS) funds the 5-week IT Orientation Course and 1-on-1 career coaching at 100% free of charge."
+                    : "Der Aktivierungs- und Vermittlungsgutschein ermöglicht den 5-wöchigen IT-Orientierungskurs und individuelles Coaching zu 100 % kostenlos."}
                 </p>
 
                 {/* Voucher Highlight Box */}
                 <div className="my-4 py-2.5 px-3 bg-white rounded-xl border border-gray-200/80 flex items-center justify-between text-xs">
                   <span className="text-gray-500">{isEn ? "Format" : "Format & Dauer"}</span>
-                  <span className="font-medium text-[#141b2d] text-sm">{isEn ? "4 Weeks · 100% Live" : "4 Wochen · 100 % Live"}</span>
+                  <span className="font-medium text-[#1a1d2e] text-sm">{isEn ? "5 Weeks · 100% Live" : "5 Wochen · 100 % Live"}</span>
                 </div>
               </div>
 
@@ -717,7 +717,7 @@ export function HomePage() {
             </h2>
             <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
               {isEn
-                ? "From initial guidance to your first day in class — we prepare all German documentation for your advisor."
+                ? "From initial guidance to your first day in class — we prepare all documentation for your advisor."
                 : "Vom ersten Kennenlernen bis zum erfolgreichen Start begleiten wir dich durch den gesamten Prozess."}
             </p>
           </div>
@@ -753,10 +753,10 @@ export function HomePage() {
                     <CheckCircleIcon className="w-3.5 h-3.5 text-[#e51a59] shrink-0" />
                     <span>
                       {idx === 0
-                        ? isEn ? "30 min consultation via Zoom" : "30 Min. Beratung via Zoom"
+                        ? isEn ? "up to 1 hour consultation via Zoom" : "bis zu 1 Std. Beratung via Zoom"
                         : idx === 1
-                          ? isEn ? "Official offer ready in 24h" : "Maßnahmeangebot in 24 Std."
-                          : isEn ? "Live online cohort with instructor" : "Live-Unterricht mit Dozenten"}
+                          ? isEn ? "Official offer ready in minutes" : "Maßnahmeangebot in wenigen Minuten"
+                          : isEn ? "Live online training with instructor" : "Live-Unterricht mit Dozenten"}
                     </span>
                   </div>
                 </div>
@@ -799,7 +799,7 @@ export function HomePage() {
             </h2>
             <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
               {isEn
-                ? "Live interactive classrooms, daily senior mentor availability, and real team engineering projects simulate a genuine tech work environment."
+                ? "Live, interactive classes, daily access to mentors, and collaborative engineering projects give you a realistic experience of working in tech."
                 : "Live-Interaktion, tägliche Mentor-Sprechstunden und reale Entwicklungsprojekte bereiten dich optimal auf den Berufsalltag vor."}
             </p>
           </div>
@@ -835,12 +835,12 @@ export function HomePage() {
             </h2>
             <p className="text-xs sm:text-sm text-gray-500">
               {isEn
-                ? "State-inspected continuing education provider and verified partner in leading tech ecosystems."
-                : "Staatlich geprüfter Bildungsträger und anerkannter Partner führender Technologie-Netzwerke."}
+                ? "Accredited continuing education provider and verified partner in leading tech ecosystems."
+                : "Anerkannter Bildungsträger und verlässlicher Partner führender Technologie-Ökosysteme."}
             </p>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
             <div className="bg-white rounded-xl p-4 border border-gray-200 text-center shadow-2xs">
               <span className="block font-medium text-[#e51a59] text-base mb-0.5">AZAV</span>
               <span className="text-xs text-gray-600 font-normal">
@@ -848,16 +848,12 @@ export function HomePage() {
               </span>
             </div>
             <div className="bg-white rounded-xl p-4 border border-gray-200 text-center shadow-2xs">
-              <span className="block font-medium text-[#1a1d2e] text-base mb-0.5">AWS Partner</span>
-              <span className="text-xs text-gray-600 font-normal">Select Tier Consulting</span>
-            </div>
-            <div className="bg-white rounded-xl p-4 border border-gray-200 text-center shadow-2xs">
               <span className="block font-medium text-[#1a1d2e] text-base mb-0.5">KURSNET</span>
               <span className="text-xs text-gray-600 font-normal">Bundesagentur für Arbeit</span>
             </div>
             <div className="bg-white rounded-xl p-4 border border-gray-200 text-center shadow-2xs">
               <span className="block font-medium text-[#1a1d2e] text-base mb-0.5">mein NOW</span>
-              <span className="text-xs text-gray-600 font-normal">Nationales Onlineportal</span>
+              <span className="text-xs text-gray-600 font-normal">AfA (Agentur für Arbeit)</span>
             </div>
           </div>
         </div>
@@ -958,8 +954,8 @@ export function HomePage() {
         consultText={isEn ? "Free consultation" : "Kostenlose Beratung"}
         description={
           isEn
-            ? "Have questions about our modular programs, 100% Bildungsgutschein funding, or live online classes? Our team is happy to advise you personally."
-            : "Hast du Fragen zum modularen Lehrplan, zur 100 % Förderung mit Bildungsgutschein oder zum Live-Unterricht? Unsere Studienberatung hilft dir gerne persönlich weiter."
+            ? "Have questions about our modular programs, 100% Bildungsgutschein funding, or live online classes? Our team is happy to advise you."
+            : "Hast du Fragen zum modularen Lehrplan, zur 100 % Förderung mit Bildungsgutschein oder zum Live-Unterricht? Unsere Studienberatung hilft dir gerne weiter."
         }
         trackingSource="home_faq"
       />
@@ -979,7 +975,7 @@ export function HomePage() {
           </h2>
           <p className="text-gray-300 text-sm sm:text-base mb-8 max-w-2xl mx-auto">
             {isEn
-              ? "We review your eligibility for a Bildungsgutschein or AVGS and prepare your official German course offer within 24 hours."
+              ? "We review your eligibility for a Bildungsgutschein or AVGS and prepare your official course offer within 24 hours."
               : "Wir prüfen deinen Anspruch auf einen Bildungsgutschein oder AVGS und erstellen dein offizielles Maßnahmeangebot innerhalb von 24 Stunden."}
           </p>
           <div className="flex flex-wrap justify-center gap-4">

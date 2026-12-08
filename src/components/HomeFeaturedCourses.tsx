@@ -12,11 +12,11 @@ interface HomeFeaturedCoursesProps {
   isEn: boolean;
 }
 
-type CourseCategory = "all" | "ai-data" | "software-web" | "cloud-sec";
+type CourseCategory = "all" | "ai-data" | "cloud-devops" | "cyber-sec" | "software-web";
 
 interface CourseItem {
   id: string;
-  category: "ai-data" | "software-web" | "cloud-sec";
+  category: "ai-data" | "cloud-devops" | "cyber-sec" | "software-web";
   title: string;
   linkText: string;
   badge: string;
@@ -34,16 +34,18 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
   const categories: { id: CourseCategory; label: string; count: number }[] = isEn
     ? [
-        { id: "all", label: "All Career Tracks", count: 6 },
+        { id: "all", label: "All Training Programs", count: 6 },
         { id: "ai-data", label: "AI & Data", count: 1 },
+        { id: "cloud-devops", label: "Cloud & DevOps", count: 2 },
+        { id: "cyber-sec", label: "Cyber Security", count: 1 },
         { id: "software-web", label: "Software & QA", count: 2 },
-        { id: "cloud-sec", label: "Cloud & Security", count: 3 },
       ]
     : [
-        { id: "all", label: "Alle Fachbereiche", count: 6 },
+        { id: "all", label: "Alle Weiterbildungen", count: 6 },
         { id: "ai-data", label: "KI & Data", count: 1 },
+        { id: "cloud-devops", label: "Cloud & DevOps", count: 2 },
+        { id: "cyber-sec", label: "Cyber Security", count: 1 },
         { id: "software-web", label: "Software & QA", count: 2 },
-        { id: "cloud-sec", label: "Cloud & Security", count: 3 },
       ];
 
   const courses: CourseItem[] = isEn
@@ -52,7 +54,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           id: "ai-engineering",
           category: "ai-data",
           title: "AI Engineering",
-          linkText: "View AI Engineering bootcamp",
+          linkText: "View AI Engineering training",
           badge: "Data Analytics, ML & Agentic AI",
           duration: "33 Weeks (or 7–20 Wk. Modular)",
           nextStart: "27 Jul 2026",
@@ -63,24 +65,24 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           iconType: "ai",
         },
         {
-          id: "full-stack",
-          category: "software-web",
-          title: "AI-Assisted Full Stack Development",
-          linkText: "View Full Stack Developer course",
-          badge: "Web Development + AI Workflows",
-          duration: "3 – 12 Months (4 Modules)",
-          nextStart: "27 Jul 2026",
-          desc: "Build production web applications with React, TypeScript, Next.js, Node.js, and PostgreSQL while mastering AI coding workflows with Cursor, Claude Code, and Copilot.",
-          milestone: "Capstone: Production SaaS Platform with AI Copilot",
-          to: "/it-courses/full-stack-developer/",
-          tags: ["React & Next.js", "TypeScript", "Node.js", "Cursor & Claude Code"],
-          iconType: "code",
+          id: "aws-devops",
+          category: "cloud-devops",
+          title: "AI-Enhanced AWS & DevOps Engineering",
+          linkText: "View AWS & DevOps training",
+          badge: "Cloud & DevOps · AI-Enhanced",
+          duration: "3 – 10 Months (5 Combinations)",
+          nextStart: "24 Aug 2026",
+          desc: "From IT Basics with Python to AI-enhanced AWS Cloud Architecture, Docker, Kubernetes, Terraform, CI/CD, and Microsoft Azure.",
+          milestone: "Capstone: Multi-Region High-Availability K8s Cluster via Terraform",
+          to: "/it-courses/devops-aws/",
+          tags: ["AWS SAA-C03", "Kubernetes", "Terraform", "Ansible", "Azure AZ-900"],
+          iconType: "cloud",
         },
         {
           id: "cyber-security",
-          category: "cloud-sec",
+          category: "cyber-sec",
           title: "AI-Enhanced Cyber Security Analyst",
-          linkText: "View Cyber Security course",
+          linkText: "View Cyber Security training",
           badge: "SOC, Agentic AI & Cloud Security",
           duration: "4 Modules (Direct Entry Option)",
           nextStart: "24 Aug 2026",
@@ -91,24 +93,24 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           iconType: "shield",
         },
         {
-          id: "aws-devops",
-          category: "cloud-sec",
-          title: "AWS & DevOps Engineering – AI-Enhanced",
-          linkText: "View AWS & DevOps training",
-          badge: "AWS Select Tier Partner",
-          duration: "3 – 8 Months (5 Combinations)",
-          nextStart: "24 Aug 2026",
-          desc: "Master AWS Cloud Architecture, Docker, Kubernetes, Terraform, GitOps CI/CD pipelines, and Microsoft Azure Fundamentals.",
-          milestone: "Capstone: Multi-Region High-Availability K8s Cluster via Terraform",
-          to: "/it-courses/devops-aws/",
-          tags: ["AWS SAA-C03", "Kubernetes", "Terraform", "Azure AZ-900"],
-          iconType: "cloud",
+          id: "full-stack",
+          category: "software-web",
+          title: "AI-Assisted Full Stack Development",
+          linkText: "View Full Stack Developer training",
+          badge: "Web Development + AI Workflows",
+          duration: "3 – 11 Months (4 Modules)",
+          nextStart: "27 Jul 2026",
+          desc: "Build production web applications with React, TypeScript, Next.js, Node.js, and PostgreSQL while mastering AI coding workflows with Cursor, Claude Code, and Copilot.",
+          milestone: "Capstone: Production SaaS Platform with AI Copilot",
+          to: "/it-courses/full-stack-developer/",
+          tags: ["React & Next.js", "TypeScript", "Node.js", "Cursor & Claude Code"],
+          iconType: "code",
         },
         {
           id: "sdet",
           category: "software-web",
           title: "SDET",
-          linkText: "View SDET course",
+          linkText: "View SDET training",
           badge: "QA & Test Automation",
           duration: "Full-Time Track",
           nextStart: "14 Sep 2026",
@@ -120,7 +122,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
         },
         {
           id: "kubernetes-ckad",
-          category: "cloud-sec",
+          category: "cloud-devops",
           title: "Kubernetes CKAD Certification Course",
           linkText: "View Kubernetes CKAD course",
           badge: "4-Week CNCF Specialization",
@@ -149,22 +151,22 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           iconType: "ai",
         },
         {
-          id: "full-stack",
-          category: "software-web",
-          title: "AI-Assisted Full Stack Development",
-          linkText: "Full Stack Entwickler Weiterbildung ansehen",
-          badge: "Webentwicklung mit KI-Workflows",
-          duration: "3 – 12 Monate (4 Module)",
-          nextStart: "27 Jul 2026",
-          desc: "Moderne Webentwicklung mit React, TypeScript, Next.js, Node.js und PostgreSQL — unterstützt durch Cursor, Claude Code und GitHub Copilot.",
-          milestone: "Praxis-Projekt: Full-Stack SaaS Plattform mit KI-Workflows",
-          to: "/it-kurse/full-stack-entwickler-weiterbildung/",
-          tags: ["React & Next.js", "TypeScript", "Node.js", "KI-Coding-Tools"],
-          iconType: "code",
+          id: "aws-devops",
+          category: "cloud-devops",
+          title: "AWS & DevOps Engineering – KI-gestützt",
+          linkText: "AWS & DevOps Weiterbildung ansehen",
+          badge: "Cloud & DevOps · KI-gestützt",
+          duration: "3 – 10 Monate (5 Kombinationen)",
+          nextStart: "24 Aug 2026",
+          desc: "Von den IT Grundlagen mit Python über drei KI-gestützte Module: AWS Cloud Engineer, DevOps Engineering und Azure Grundlagen.",
+          milestone: "Praxis-Lab: Multi-Region Kubernetes Cluster mit Terraform",
+          to: "/it-kurse/aws-devops-weiterbildung/",
+          tags: ["AWS SAA-C03", "Kubernetes", "Terraform", "Ansible", "Azure AZ-900"],
+          iconType: "cloud",
         },
         {
           id: "cyber-security",
-          category: "cloud-sec",
+          category: "cyber-sec",
           title: "AI-Enhanced Cyber Security Analyst",
           linkText: "Cyber Security Weiterbildung ansehen",
           badge: "SOC Analyst & Cloud Security",
@@ -177,18 +179,18 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
           iconType: "shield",
         },
         {
-          id: "aws-devops",
-          category: "cloud-sec",
-          title: "AWS & DevOps Engineering – KI-gestützt",
-          linkText: "AWS & DevOps Weiterbildung ansehen",
-          badge: "AWS Select Tier Partner",
-          duration: "3 – 8 Monate (5 Kombinationen)",
-          nextStart: "24 Aug 2026",
-          desc: "Von den IT Grundlagen mit Python über drei KI-gestützte Module: AWS Cloud Engineer, DevOps Engineering und Azure Grundlagen.",
-          milestone: "Praxis-Lab: Multi-Region Kubernetes Cluster mit Terraform",
-          to: "/it-kurse/aws-devops-weiterbildung/",
-          tags: ["AWS SAA-C03", "Kubernetes", "Terraform", "Azure AZ-900"],
-          iconType: "cloud",
+          id: "full-stack",
+          category: "software-web",
+          title: "AI-Assisted Full Stack Development",
+          linkText: "Full Stack Entwickler Weiterbildung ansehen",
+          badge: "Webentwicklung mit KI-Workflows",
+          duration: "3 – 11 Monate (4 Module)",
+          nextStart: "27 Jul 2026",
+          desc: "Moderne Webentwicklung mit React, TypeScript, Next.js, Node.js und PostgreSQL — unterstützt durch Cursor, Claude Code und GitHub Copilot.",
+          milestone: "Praxis-Projekt: Full-Stack SaaS Plattform mit KI-Workflows",
+          to: "/it-kurse/full-stack-entwickler-weiterbildung/",
+          tags: ["React & Next.js", "TypeScript", "Node.js", "KI-Coding-Tools"],
+          iconType: "code",
         },
         {
           id: "sdet",
@@ -206,7 +208,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
         },
         {
           id: "kubernetes-ckad",
-          category: "cloud-sec",
+          category: "cloud-devops",
           title: "Kubernetes CKAD Zertifikat Kurs",
           linkText: "CKAD Zertifikat Kurs ansehen",
           badge: "4-Wochen CNCF Spezialisierung",
@@ -251,8 +253,8 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl">
               {isEn
-                ? "Every program is taught live online with interactive instructors and can be taken as a complete career pathway or in modular stages. 100% funded with Bildungsgutschein or AVGS."
-                : "Alle Programme finden im interaktiven Live-Online-Unterricht mit praxiserfahrenen Dozenten statt. 100 % förderfähig über den Bildungsgutschein oder AVGS der Agentur für Arbeit und des Jobcenters."}
+                ? "Every program is taught live online, with interactive classes led by expert instructors. You can complete a full career pathway or study in modular stages, choosing the option that best fits your goals. 100% funded with Bildungsgutschein or AVGS."
+                : "Alle Programme finden im interaktiven Live-Online-Unterricht mit erfahrenen Dozenten statt. Wähle einen vollständigen Karrierepfad oder einzelne Module passend zu deinen Zielen. 100 % förderfähig mit Bildungsgutschein oder AVGS."}
             </p>
           </div>
 
@@ -288,8 +290,8 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
                 {isEn
-                  ? "You know your target career. Choose from 6 specialized tracks (AI, Full Stack, Cyber Security, Cloud & DevOps, SDET, CKAD). 100% funded with a Bildungsgutschein."
-                  : "Du weißt bereits, wo du hinwillst. Wähle aus 6 spezialisierten Fachbereichen (KI & Data, Full Stack, Cyber Security, Cloud, SDET, CKAD). 100 % finanziert mit Bildungsgutschein."}
+                  ? "You know your target career. Choose from 5 specialized tracks (AI Engineering, Cloud & DevOps Engineering, Cyber Security, Full Stack, and SDET). 100% funded with a Bildungsgutschein."
+                  : "Du weißt bereits, wo du hinwillst. Wähle aus 5 spezialisierten Fachbereichen (AI Engineering, Cloud & DevOps Engineering, Cyber Security, Full Stack und SDET). 100 % finanziert mit Bildungsgutschein."}
               </p>
 
               <div className="grid grid-cols-1 min-[375px]:grid-cols-2 gap-2.5 sm:gap-3 mb-7 sm:mb-8 text-xs font-medium text-slate-700">
@@ -307,7 +309,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
                 </div>
                 <div className="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50/90 backdrop-blur-xs border border-slate-200/80">
                   <CheckCircleIcon className="w-4 h-4 text-[#e51a59] shrink-0" />
-                  <span>{isEn ? "DE · EN · TR Cohorts" : "DE · EN · TR Klassen"}</span>
+                  <span>{isEn ? "DE · EN Cohorts" : "DE · EN Klassen"}</span>
                 </div>
               </div>
             </div>
@@ -317,7 +319,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
               href="#career-tracks"
               className="w-full py-3.5 px-6 rounded-xl border border-[#1a1d2e]/35 text-[#1a1d2e] font-medium text-sm hover:bg-[#1a1d2e] hover:border-[#1a1d2e] hover:text-white transition-all duration-200 text-center flex items-center justify-center gap-2 shadow-xs active:scale-[0.98]"
             >
-              <span>{isEn ? "Explore 6 IT Career Tracks" : "Zu den 6 Fachbereichen"}</span>
+              <span>{isEn ? "Explore 5 IT Career Tracks" : "Zu den 5 Fachbereichen"}</span>
               <ArrowRightIcon className="w-4 h-4" />
             </a>
           </div>
@@ -342,14 +344,14 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
 
               <h3 className="text-2xl sm:text-3xl font-medium text-white mb-3 leading-snug tracking-[-0.02em]">
                 {isEn
-                  ? "Undecided? Test 4 IT Fields in 4 Weeks"
-                  : "Noch unentschlossen? 4-Wochen Orientierung"}
+                  ? "Undecided about your IT career? Explore 5 IT fields in 5 weeks."
+                  : "Noch unsicher? Entdecke 5 IT-Bereiche in 5 Wochen."}
               </h3>
 
               <p className="text-white/90 text-sm sm:text-base leading-relaxed mb-6">
                 {isEn
-                  ? "Not sure which tech path fits your strengths? Test AI & Data, Web, Cyber Security, and Cloud Architecture hands-on. Includes 1-on-1 coaching — 100% funded with AVGS."
-                  : "Noch nicht sicher, welcher Bereich zu dir passt? Erprobe KI & Data, Webentwicklung, Cyber Security und Cloud live und praxisnah ohne Risiko. Inklusive 1-zu-1 Mentoring – 100 % finanziert mit AVGS."}
+                  ? "Not sure which tech path fits your strengths? Test AI & Data, Cloud & DevOps, Cyber Security, Web Development, and Software Testing hands-on. Includes 1-on-1 coaching — 100% funded with AVGS."
+                  : "Noch nicht sicher, welcher Bereich zu dir passt? Erprobe KI & Data, Cloud & DevOps, Cyber Security, Webentwicklung und Software Testing live und praxisnah. Inklusive 1-zu-1 Mentoring – 100 % finanziert mit AVGS."}
               </p>
 
               {/* 4 Frosted Glass Benefit Chips */}
@@ -364,7 +366,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
                 </div>
                 <div className="flex items-center gap-2 p-2.5 rounded-lg backdrop-blur-md bg-white/15 border border-white/25 shadow-xs">
                   <CheckCircleIcon className="w-4 h-4 text-white shrink-0" />
-                  <span>{isEn ? "4 IT Fields Hands-on" : "4 Fachbereiche live"}</span>
+                  <span>{isEn ? "5 IT Fields Hands-on" : "5 Fachbereiche live"}</span>
                 </div>
                 <div className="flex items-center gap-2 p-2.5 rounded-lg backdrop-blur-md bg-white/15 border border-white/25 shadow-xs">
                   <CheckCircleIcon className="w-4 h-4 text-white shrink-0" />
@@ -400,7 +402,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
                 {isEn ? "Full & Modular Programs" : "Gesamt- & Modulprogramme"}
               </span>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e]">
-                {isEn ? "Explore Specialized Bootcamps" : "Die 6 Weiterbildungsprogramme im Detail"}
+                {isEn ? "Explore Our Specialized IT Training Programs" : "Unsere IT-Weiterbildungsprogramme im Detail"}
               </h3>
             </div>
 
