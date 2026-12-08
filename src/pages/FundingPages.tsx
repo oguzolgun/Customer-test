@@ -884,7 +884,7 @@ export function BildungsgutscheinPage() {
                 </p>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
                   {isEn
-                    ? "Clarusway generates your official German Maßnahmeangebot in accordance with § 81 SGB III. It includes the exact AZAV certification number, daily timetable, and labor market justification for your caseworker."
+                    ? "Clarusway generates your official Maßnahmeangebot in accordance with § 81 SGB III. It includes the exact AZAV certification number, daily timetable, and labor market justification for your caseworker."
                     : "Clarusway erstellt dein offizielles deutsches Maßnahmeangebot nach § 81 SGB III mit zertifizierter Maßnahmenummer, detailliertem Modulplan und schriftlicher Arbeitsmarkt-Begründung."}
                 </p>
 
@@ -1030,7 +1030,7 @@ export function BildungsgutscheinPage() {
               <ul className="space-y-2.5 text-xs sm:text-sm text-gray-700">
                 {(isEn
                   ? [
-                      "Clarusway's official German Maßnahmeangebot (including AZAV Maßnahmenummer and start date)",
+                      "Clarusway's official Maßnahmeangebot (including AZAV Maßnahmenummer and start date)",
                       "5 to 10 current English-speaking job postings in Germany matching your target role",
                       "An updated CV (Lebenslauf) and a brief explanation of why your previous role has limited prospects",
                       "Proof of your English proficiency and motivation for full-time online training",
@@ -1073,7 +1073,7 @@ export function BildungsgutscheinPage() {
               >
                 <span>
                   {isEn
-                    ? "Request your German Maßnahmeangebot now"
+                    ? "Request your Maßnahmeangebot now"
                     : "Jetzt individuelles Maßnahmeangebot anfordern"}
                 </span>
                 <ArrowRightIcon className="w-4 h-4" />

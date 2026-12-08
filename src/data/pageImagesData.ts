@@ -152,7 +152,7 @@ export const COURSE_IMAGES: Record<string, CourseImageConfig> = {
     landscapeWhy: {
       src: "/images/aws-devops/devops-engineer-remote-work-deploy-automate-scale.webp",
       alt: {
-        de: "Zertifizierte AWS Cloud Weiterbildung – Select Tier Partner von Amazon Web Services",
+        de: "Zertifizierte AWS Cloud Weiterbildung bei Clarusway",
         en: "Official AWS Training – Clarusway is an official AWS Training Partner",
       },
     },

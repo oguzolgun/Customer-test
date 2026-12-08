@@ -105,7 +105,7 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
         id: "foerderung",
         h2: "100 % Förderung über Bildungsgutschein oder AVGS",
         paragraphs: [
-          "Wenn du arbeitssuchend oder arbeitslos gemeldet bist, musst du die Kosten für deinen Quereinstieg nicht selbst tragen. Über einen AVGS kannst du zunächst den 4-wöchigen IT-Orientierungskurs besuchen und anschließend mit einem Bildungsgutschein deine Hauptweiterbildung zu 100 % finanzieren lassen.",
+          "Wenn du arbeitssuchend oder arbeitslos gemeldet bist, musst du die Kosten für deinen Quereinstieg nicht selbst tragen. Über einen AVGS kannst du zunächst den 5-wöchigen IT-Orientierungskurs besuchen und anschließend mit einem Bildungsgutschein deine Hauptweiterbildung zu 100 % finanzieren lassen.",
         ],
       },
     ],
