@@ -2074,7 +2074,7 @@ export function QcgPage() {
           </div>
 
           {/* Landscape Handshake Banner */}
-          <div className="mb-14 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
+          <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
             <img
               src={QCG_IMAGES.landscapeHandshake.src}
               alt={QCG_IMAGES.landscapeHandshake.alt[lang]}
@@ -2082,9 +2082,27 @@ export function QcgPage() {
               loading="lazy"
             />
           </div>
+        </div>
+      </section>
 
-          {/* QCG Inquiry Form */}
-          <div id="qcg-form" style={{ backgroundColor: DARK }} className="rounded-3xl p-8 sm:p-10 text-white max-w-3xl mb-16">
+      {/* H2: Qualifizierungschancengesetz FAQ */}
+      <FaqSection
+        title={isEn ? "Qualifizierungschancengesetz FAQ" : "Häufige Fragen zum QCG"}
+        items={qcgFaqs}
+        consultPath={isEn ? "/application-form/" : "/beratung/"}
+        consultText={isEn ? "Free consultation" : "Kostenlose Beratung"}
+        description={
+          isEn
+            ? "Learn how companies can fund employee upskilling with up to 100% government wage and training cost subsidies."
+            : "Erfahre, wie Unternehmen die Weiterbildung ihrer Mitarbeiter mit bis zu 100 % Zuschuss zu Lehrgangs- und Lohnkosten fördern lassen können."
+        }
+        trackingSource="qcg_faq"
+      />
+
+      {/* QCG Inquiry Form */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div id="qcg-form" style={{ backgroundColor: DARK }} className="rounded-3xl p-8 sm:p-10 text-white max-w-4xl mx-auto">
             <p className="font-heading text-2xl font-medium tracking-[-0.02em] mb-2">
               {isEn
                 ? "Request a QCG funding calculation for your team"
@@ -2142,20 +2160,6 @@ export function QcgPage() {
           </div>
         </div>
       </section>
-
-      {/* H2: Qualifizierungschancengesetz FAQ */}
-      <FaqSection
-        title={isEn ? "Qualifizierungschancengesetz FAQ" : "Häufige Fragen zum QCG"}
-        items={qcgFaqs}
-        consultPath={isEn ? "/application-form/" : "/beratung/"}
-        consultText={isEn ? "Free consultation" : "Kostenlose Beratung"}
-        description={
-          isEn
-            ? "Learn how companies can fund employee upskilling with up to 100% government wage and training cost subsidies."
-            : "Erfahre, wie Unternehmen die Weiterbildung ihrer Mitarbeiter mit bis zu 100 % Zuschuss zu Lehrgangs- und Lohnkosten fördern lassen können."
-        }
-        trackingSource="qcg_faq"
-      />
     </div>
   );
 }
