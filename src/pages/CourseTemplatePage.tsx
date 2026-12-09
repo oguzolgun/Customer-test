@@ -1008,11 +1008,11 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               </div>
             </div>
 
-            <div className="lg:col-span-6 relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-200/70 bg-white lg:min-h-[380px]">
+            <div className="lg:col-span-6 self-center rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-200/70 bg-white">
               <img
                 src={getImageSrc(courseImages?.squareOverview || courseImages.squareAudience1, lang)}
                 alt={(courseImages?.squareOverview || courseImages.squareAudience1).alt[lang]}
-                className="w-full h-full lg:absolute lg:inset-0 object-contain bg-[#f6f7fb] block"
+                className="w-full h-auto block"
                 loading="lazy"
               />
             </div>
