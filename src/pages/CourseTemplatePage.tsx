@@ -643,11 +643,19 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                           className="w-2.5 h-2.5 rounded-full shrink-0 mt-[6px]"
                           style={{ background: mod.color }}
                         />
-                        <h3 className="font-heading font-medium text-sm sm:text-base text-[#1a1d2e] leading-snug">
-                          {mod.title.startsWith("Modul") || mod.title.startsWith("Module") || mod.title === mod.label
-                            ? mod.title
-                            : `${mod.label}, ${mod.title}`}
-                        </h3>
+                        {data.slugDe === "/it-orientierungskurs/" ? (
+                          <p className="font-heading font-medium text-sm sm:text-base text-[#1a1d2e] leading-snug">
+                            {mod.title.startsWith("Modul") || mod.title.startsWith("Module") || mod.title === mod.label
+                              ? mod.title
+                              : `${mod.label}, ${mod.title}`}
+                          </p>
+                        ) : (
+                          <h3 className="font-heading font-medium text-sm sm:text-base text-[#1a1d2e] leading-snug">
+                            {mod.title.startsWith("Modul") || mod.title.startsWith("Module") || mod.title === mod.label
+                              ? mod.title
+                              : `${mod.label}, ${mod.title}`}
+                          </h3>
+                        )}
                       </div>
                       <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
                         <span className="inline-flex items-center gap-1 bg-white/90 px-2.5 py-1 rounded-full text-gray-700 shadow-xs border border-gray-100">
