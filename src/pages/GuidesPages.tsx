@@ -79,16 +79,29 @@ export function GuidesHubPage() {
       </section>
 
       <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
           {Object.entries(clusters).map(([clusterName, items]) => (
-            <div key={clusterName}>
-              <div className="mb-6 pb-3 border-b border-gray-200">
-                <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e]">
+            <div key={clusterName} className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start pt-2 border-t border-gray-100 first:border-t-0 first:pt-0">
+              <div className="lg:col-span-4 lg:sticky lg:top-24">
+                <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-3">
                   {clusterName}
                 </h2>
+                <p className="text-sm text-gray-600 leading-relaxed mb-5">
+                  {isEn
+                    ? "Practical guides, role comparisons, and certification insights for your IT career."
+                    : "Praxisnahe Leitfäden, Berufsbilder und Zertifizierungstipps für deinen IT-Einstieg."}
+                </p>
+                <Link
+                  to={isEn ? "/application-form/" : "/beratung/"}
+                  style={{ backgroundColor: PRIMARY }}
+                  className="inline-flex items-center gap-2 text-white font-medium px-5 py-2.5 rounded-full text-xs sm:text-sm hover:opacity-95 shadow-xs transition-opacity"
+                >
+                  <span>{isEn ? "Free consultation" : "Kostenlose Beratung"}</span>
+                  <ArrowRightIcon className="w-3.5 h-3.5" />
+                </Link>
               </div>
 
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="lg:col-span-8 grid sm:grid-cols-2 gap-6">
                 {items.map((article) => {
                   const url = isEn ? `/guides/${article.slug}/` : `/ratgeber/${article.slug}/`;
                   return (
@@ -270,7 +283,7 @@ export function GuideArticlePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             {/* Main Editorial Column (8 cols) */}
-            <div className="lg:col-span-8 min-w-0">
+            <div className="lg:col-span-8 lg:order-2 min-w-0">
               {/* Mobile Table of Contents */}
               <nav
                 aria-label={isEn ? "Table of contents" : "Inhaltsverzeichnis"}
@@ -540,7 +553,7 @@ export function GuideArticlePage() {
             </div>
 
             {/* Sticky Desktop Sidebar (4 cols) */}
-            <aside className="hidden lg:block lg:col-span-4 lg:sticky lg:top-24 space-y-6">
+            <aside className="hidden lg:block lg:col-span-4 lg:order-1 lg:sticky lg:top-24 space-y-6">
               {/* Table of Contents (Component B15) */}
               <nav
                 aria-label={isEn ? "Table of contents" : "Inhaltsverzeichnis"}
