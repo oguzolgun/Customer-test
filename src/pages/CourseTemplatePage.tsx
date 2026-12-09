@@ -156,7 +156,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
     },
     "aws-devops": {
       en: { name: "AI-Enhanced AWS & DevOps Engineering", alt: "AI-Enhanced AWS & DevOps Engineering Training", time: "P10M" },
-      de: { name: "AWS & DevOps Engineering – KI-gestützt", alt: "AWS & DevOps Engineering Weiterbildung", time: "P10M" },
+      de: { name: "AWS & DevOps Engineering, KI-gestützt", alt: "AWS & DevOps Engineering Weiterbildung", time: "P10M" },
     },
     "sdet": {
       en: { name: "Software Development Engineer in Test (SDET)", alt: "SDET Course", time: "P6M" },
@@ -418,7 +418,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
           let title = val;
           let subtitle = label;
           if (val.includes("Englisch") || val.includes("English")) {
-            title = lang === "en" ? "3 Cohort Languages" : "3 Unterrichtssprachen";
+            title = lang === "en" ? "2 Cohort Languages" : "2 Unterrichtssprachen";
             subtitle =
               lang === "en"
                 ? "German & English (Live)"

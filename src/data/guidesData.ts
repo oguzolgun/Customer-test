@@ -61,7 +61,7 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
       ["Data Analyst", "Mittel (Statistik & SQL)", "13 Wochen (Vollzeit)", "Junior Data Analyst / BI Specialist"],
       ["Full Stack / Frontend Entwickler", "Niedrig (Logik & Code)", "3 – 9 Monate", "Junior Frontend / Full Stack Developer"],
       ["SOC Analyst (Cyber Security)", "Niedrig (Analyse & Prozesse)", "4 – 6 Monate", "Junior SOC Analyst (Tier 1)"],
-      ["Cloud & DevOps Engineer", "Niedrig (Systeme & Automatisierung)", "3 – 8 Monate", "Junior Cloud / DevOps Engineer"],
+      ["Cloud & DevOps Engineer", "Niedrig (Systeme & Automatisierung)", "3 – 10 Monate", "Junior Cloud / DevOps Engineer"],
       ["Software Tester (SDET)", "Niedrig (Struktur & Qualität)", "4 – 6 Monate", "Junior QA Automation Engineer"],
     ],
     sections: [
@@ -1356,7 +1356,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     readTime: "7 min read",
     introParagraph1:
       "DevOps Engineers bridge the gap between software development and IT operations. They design automated CI/CD deployment pipelines, manage containerized clusters with Docker and Kubernetes, and provision cloud infrastructure on Amazon Web Services (AWS) and Microsoft Azure using Infrastructure-as-Code (Terraform).",
-    introCourseLinkLabel: "AWS Solutions Architect and DevOps Engineer Training",
+    introCourseLinkLabel: "AI-Enhanced AWS & DevOps Engineering",
     introCourseLinkTo: "/it-courses/devops-aws/",
     introFundingLinkLabel: "how to get a Bildungsgutschein",
     introFundingLinkTo: "/bildungsgutschein/",
@@ -1395,7 +1395,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
         a: "Yes. All modular variants are AZAV-certified and 100% covered with a Bildungsgutschein from the Agentur für Arbeit or Jobcenter.",
       },
     ],
-    ctaCourseTitle: "AWS Solutions Architect and DevOps Engineer Training",
+    ctaCourseTitle: "AI-Enhanced AWS & DevOps Engineering",
     ctaCourseDesc: "AZAV-Certified Training · 100% funded with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/devops-aws/",
     relatedSlugs: ["aws-certifications", "aws-cloud-practitioner"],
@@ -1415,7 +1415,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     readTime: "6 min read",
     introParagraph1:
       "Amazon Web Services (AWS) is the dominant cloud provider in Germany and Europe. Holding an official AWS certification validates your cloud architectural competence to German hiring managers and significantly increases interview callback rates for cloud and DevOps positions.",
-    introCourseLinkLabel: "AWS Solutions Architect and DevOps Engineer Training",
+    introCourseLinkLabel: "AI-Enhanced AWS & DevOps Engineering",
     introCourseLinkTo: "/it-courses/devops-aws/",
     introFundingLinkLabel: "funded with a Bildungsgutschein",
     introFundingLinkTo: "/bildungsgutschein/",
@@ -1469,7 +1469,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     readTime: "5 min read",
     introParagraph1:
       "The AWS Certified Cloud Practitioner (CLF-C02) validates an overall foundational understanding of the Amazon Web Services cloud platform, covering cloud concepts, security, technology, billing, and pricing models.",
-    introCourseLinkLabel: "AWS Solutions Architect and DevOps Engineer Training",
+    introCourseLinkLabel: "AI-Enhanced AWS & DevOps Engineering",
     introCourseLinkTo: "/it-courses/devops-aws/",
     introFundingLinkLabel: "how to get a Bildungsgutschein",
     introFundingLinkTo: "/bildungsgutschein/",

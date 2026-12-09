@@ -17,7 +17,7 @@ export default function Footer() {
             links: [
               { label: "Alle IT-Kurse", to: "/it-kurse/" },
               { label: "AI Engineering", to: "/it-kurse/ai-engineer-weiterbildung/" },
-              { label: "AWS & DevOps Engineering – KI-gestützt", to: "/it-kurse/aws-devops-weiterbildung/" },
+              { label: "AWS & DevOps Engineering, KI-gestützt", to: "/it-kurse/aws-devops-weiterbildung/" },
               { label: "AI-Enhanced Cyber Security Weiterbildung", to: "/it-kurse/cyber-security-weiterbildung/" },
               { label: "AI-Assisted Full Stack Entwickler Weiterbildung", to: "/it-kurse/full-stack-entwickler-weiterbildung/" },
               { label: "SDET Weiterbildung", to: "/it-kurse/sdet-weiterbildung/" },

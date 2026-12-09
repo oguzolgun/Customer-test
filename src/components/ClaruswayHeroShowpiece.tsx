@@ -55,22 +55,6 @@ export const HERO_COURSES: Record<"en" | "de", HeroCourseItem[]> = {
       to: "/it-courses/software-development-engineer-in-test/",
       iconId: "testing",
     },
-    {
-      id: "data-science",
-      name: "Data Science",
-      oneLiner: "Turn raw data into decisions with machine learning.",
-      tags: ["Python", "SQL", "ML"],
-      to: "/it-courses/ai-engineering/",
-      iconId: "data-science",
-    },
-    {
-      id: "data-analytics",
-      name: "Data Analytics",
-      oneLiner: "Analyze, visualize and tell stories with data.",
-      tags: ["SQL", "BI", "Dashboards"],
-      to: "/it-courses/data-analytics-bootcamp/",
-      iconId: "data-analytics",
-    },
   ],
   de: [
     {
@@ -112,22 +96,6 @@ export const HERO_COURSES: Record<"en" | "de", HeroCourseItem[]> = {
       tags: ["Testautomatisierung", "CI/CD", "Frameworks"],
       to: "/it-kurse/software-testing-weiterbildung/",
       iconId: "testing",
-    },
-    {
-      id: "data-science",
-      name: "Data Science",
-      oneLiner: "Aus Daten präzise Vorhersagen und ML-Modelle entwickeln.",
-      tags: ["Python", "SQL", "ML"],
-      to: "/it-kurse/ai-engineer-weiterbildung/",
-      iconId: "data-science",
-    },
-    {
-      id: "data-analytics",
-      name: "Data Analytics",
-      oneLiner: "Daten analysieren, visualisieren und Dashboards bauen.",
-      tags: ["SQL", "BI", "Dashboards"],
-      to: "/it-kurse/data-analytics-weiterbildung/",
-      iconId: "data-analytics",
     },
   ],
 };

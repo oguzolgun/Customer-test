@@ -110,7 +110,7 @@ export const HREFLANG_PAIRS: HreflangPair[] = [
     hasCounterpart: true,
   },
   {
-    deNew: "/ratgeber/data-analyst-werden/",
+    deNew: "/ratgeber/data-analyst/",
     deLegacy: "/blog/",
     en: "/guides/data-analyst/",
     hasCounterpart: true,

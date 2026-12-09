@@ -67,7 +67,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
         {
           id: "aws-devops",
           category: "cloud-devops",
-          title: "AI-Enhanced AWS & DevOps Engineering",
+          title: "Cloud and DevOps Engineering",
           linkText: "View AWS & DevOps training",
           badge: "Cloud & DevOps · AI-Enhanced",
           duration: "3 – 10 Months (5 Combinations)",
@@ -81,7 +81,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
         {
           id: "cyber-security",
           category: "cyber-sec",
-          title: "AI-Enhanced Cyber Security Analyst",
+          title: "Cyber Security",
           linkText: "View Cyber Security training",
           badge: "SOC, Agentic AI & Cloud Security",
           duration: "4 Modules (Direct Entry Option)",
@@ -95,7 +95,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
         {
           id: "full-stack",
           category: "software-web",
-          title: "AI-Assisted Full Stack Development",
+          title: "Full Stack Development",
           linkText: "View Full Stack Developer training",
           badge: "Web Development + AI Workflows",
           duration: "3 – 11 Months (4 Modules)",
@@ -139,7 +139,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
         {
           id: "aws-devops",
           category: "cloud-devops",
-          title: "AWS & DevOps Engineering – KI-gestützt",
+          title: "Cloud und DevOps Engineering",
           linkText: "AWS & DevOps Weiterbildung ansehen",
           badge: "Cloud & DevOps · KI-gestützt",
           duration: "3 – 10 Monate (5 Kombinationen)",
@@ -153,7 +153,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
         {
           id: "cyber-security",
           category: "cyber-sec",
-          title: "AI-Enhanced Cyber Security Analyst",
+          title: "Cyber Security",
           linkText: "Cyber Security Weiterbildung ansehen",
           badge: "SOC Analyst & Cloud Security",
           duration: "4 Module (Direkteinstieg möglich)",
@@ -167,7 +167,7 @@ export function HomeFeaturedCourses({ isEn }: HomeFeaturedCoursesProps) {
         {
           id: "full-stack",
           category: "software-web",
-          title: "AI-Assisted Full Stack Development",
+          title: "Full Stack Development",
           linkText: "Full Stack Entwickler Weiterbildung ansehen",
           badge: "Webentwicklung mit KI-Workflows",
           duration: "3 – 11 Monate (4 Module)",

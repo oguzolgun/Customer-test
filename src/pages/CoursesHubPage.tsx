@@ -128,7 +128,7 @@ export function CoursesHubPage() {
           funding: "Bildungsgutschein, QCG",
         },
         {
-          title: "AWS & DevOps Engineering – KI-gestützt",
+          title: "AWS & DevOps Engineering, KI-gestützt",
           subtitle: "AWS & DevOps Weiterbildung ansehen",
           to: "/it-kurse/aws-devops-weiterbildung/",
           duration: "3 – 10 Monate",
@@ -799,7 +799,7 @@ export function CoursesHubPage() {
               <Link to="/finanzierung/" className="hover:underline">
                 {isEn ? "→ All Funding Options in Germany" : "→ Alle Finanzierungswege im Überblick"}
               </Link>
-              <Link to="/ratgeber/quereinstieg-it/" className="hover:underline">
+              <Link to={isEn ? "/guides/" : "/ratgeber/quereinstieg-it/"} className="hover:underline">
                 {isEn ? "→ IT Career Change Guide" : "→ Ratgeber Quereinstieg in die IT"}
               </Link>
             </div>

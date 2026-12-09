@@ -1348,7 +1348,7 @@ export function AvgsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-6">
             {isEn
-              ? "AVGS vs. Bildungsgutschein: what is the difference?"
+              ? "The difference between AVGS and Bildungsgutschein"
               : "AVGS und Bildungsgutschein im Vergleich"}
           </h2>
 
@@ -1386,7 +1386,7 @@ export function AvgsPage() {
                       to={isEn ? "/it-courses/" : "/it-kurse/"}
                       className="text-[#e51a59] font-medium underline"
                     >
-                      {isEn ? "All main IT training programs (3–8 months)" : "Alle IT-Hauptweiterbildungen (3–8 Monate)"}
+                      {isEn ? "All main IT training programs (3–11 months)" : "Alle IT-Hauptweiterbildungen (3–11 Monate)"}
                     </Link>
                   </td>
                 </tr>
@@ -2035,7 +2035,7 @@ export function QcgPage() {
               {
                 title: isEn ? "AWS & DevOps Training" : "AWS & DevOps Weiterbildung",
                 to: isEn ? "/it-courses/devops-aws/" : "/it-kurse/aws-devops-weiterbildung/",
-                meta: isEn ? "3–8 Months · Cloud & CI/CD Pipelines" : "3–8 Monate · AWS, K8s & Terraform",
+                meta: isEn ? "3–10 Months · Cloud & CI/CD Pipelines" : "3–10 Monate · AWS, K8s & Terraform",
               },
               {
                 title: isEn ? "Cyber Security Analyst" : "Cyber Security Weiterbildung",
@@ -2171,7 +2171,7 @@ export function CorporateTrainingPage() {
 
   const metaTitle = isEn
     ? "Corporate IT Training in English | Clarusway"
-    : "IT Weiterbildung für Unternehmen und Mitarbeitende | Clarusway";
+    : "IT Schulungen und Weiterbildung für Unternehmen | Clarusway";
 
   const metaDescription = isEn
     ? "Upskill your engineering and data teams in Germany with AZAV-certified training in AI Engineering, Cloud/DevOps, Cyber Security, and Kubernetes — subsidized via QCG."
@@ -2203,7 +2203,7 @@ export function CorporateTrainingPage() {
         },
         {
           q: "In welchen Unterrichtssprachen wird geschult?",
-          a: "Unsere Live-Online-Kurse werden flexibel in englisch-, deutsch- oder türkischsprachigen Kohorten von praxiserfahrenen Dozenten geleitet.",
+          a: "Unsere Live-Online-Kurse werden flexibel in englisch- oder deutschsprachigen Kohorten von praxiserfahrenen Dozenten geleitet.",
         },
       ];
 

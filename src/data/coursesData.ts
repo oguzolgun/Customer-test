@@ -392,7 +392,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       ["Sprache", "Englisch / Deutsch"],
       ["Zertifikat", "AZAV-zertifiziert (bis zu 3 Modul-Zertifikate)"],
     ],
-    fundingH2: "KI Weiterbildung mit Bildungsgutschein",
+    fundingH2: "AI Engineer Weiterbildung mit Bildungsgutschein",
     fundingText:
       "Die AI Engineer Weiterbildung ist nach AZAV zertifiziert. Bei bewilligtem Bildungsgutschein übernehmen die Agentur für Arbeit oder das Jobcenter 100 % der Lehrgangsgebühren. Berufstätige und Unternehmen nutzen die Förderung über das Qualifizierungschancengesetz (§ 82 SGB III).",
     fundingBullets: [
@@ -785,8 +785,6 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
           desc: "Echtzeit-Autovervollständigung für TypeScript, React-Hooks, SQL-Schemas und API-Endpunkte direkt im täglichen Entwicklungsfluss.",
         },
       ],
-      linkLabel: "Ratgeber: KI in der Softwareentwicklung",
-      linkTo: "/ratgeber/ki-in-der-softwareentwicklung/",
     },
     techStackSection: {
       h2: "Technologien und Tools",
@@ -969,7 +967,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       {
         title: "AWS & DevOps Weiterbildung",
         to: "/it-kurse/aws-devops-weiterbildung/",
-        duration: "3 – 8 Monate",
+        duration: "3 – 10 Monate",
         nextStart: "24 Aug 2026",
         badge: "Cloud Engineer Pfad",
       },
@@ -1330,7 +1328,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       {
         title: "AWS & DevOps Weiterbildung",
         to: "/it-kurse/aws-devops-weiterbildung/",
-        duration: "3 – 8 Monate",
+        duration: "3 – 10 Monate",
         nextStart: "24 Aug 2026",
         badge: "Cloud & DevOps Engineer",
       },
@@ -1355,11 +1353,11 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
     metaTitle: "AWS & DevOps Engineering Weiterbildung, KI-gestützt | Clarusway",
     metaDescription:
       "Mit IT Grundlagen mit Python in 3 KI-gestützten Modulen zum AWS Cloud & DevOps Engineer (inkl. Azure Grundlagen & Amazon Q). 100 % mit Bildungsgutschein.",
-    breadcrumbLabel: "AWS & DevOps Engineering – KI-gestützt",
-    eyebrow: "Programm AWS & DevOps Engineering – KI-gestützt",
+    breadcrumbLabel: "AWS & DevOps Engineering, KI-gestützt",
+    eyebrow: "Programm AWS & DevOps Engineering, KI-gestützt",
     h1: "AWS & DevOps Engineering Weiterbildung, KI-gestützt",
     heroIntro:
-      "Die Weiterbildung AWS & DevOps Engineering – KI-gestützt qualifiziert dich von den IT Grundlagen mit Python über drei spezialisierte Module (AWS Cloud Engineer, DevOps Engineering und Azure Grundlagen – jeweils KI-gestützt) zum gefragten Cloud- & DevOps-Profi. AZAV-zertifiziert und zu 100 % mit Bildungsgutschein förderbar.",
+      "Die Weiterbildung AWS & DevOps Engineering, KI-gestützt qualifiziert dich von den IT Grundlagen mit Python über drei spezialisierte Module (AWS Cloud Engineer, DevOps Engineering und Azure Grundlagen, jeweils KI-gestützt) zum gefragten Cloud- & DevOps-Profi. AZAV-zertifiziert und zu 100 % mit Bildungsgutschein förderbar.",
     heroSubnote:
       "Einstieg für Quereinsteiger & IT-Profis · Vorbereitung auf AWS CLF-C02, SAA-C03 & Azure AZ-900 · Max. 15 Plätze pro Kurs.",
     heroBadges: ["AWS", "Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins & CI/CD", "Azure"],
@@ -1395,23 +1393,23 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         title: "IT-Fachkraft? Wähle die passenden Module für dein Vorwissen.",
-        badge: "Modulkombinationen (3–8 Monate)",
+        badge: "Modulkombinationen (3–10 Monate)",
         desc: "Wenn du bereits IT-Erfahrung mitbringst, kannst du gezielt einzelne Module buchen: AWS Cloud (Modul 1), DevOps Engineering (Modul 2) oder Azure Grundlagen (Modul 3).",
         bullets: [
           "Direkteinstieg in Modul 1 (AWS), Modul 2 (DevOps) oder Modul 3 (Azure)",
-          "Kompakte Vollzeit-Weiterbildung in 3 bis 8 Monaten",
+          "Kompakte Vollzeit-Weiterbildung in 3 bis 10 Monaten",
           "Gezielte Vorbereitung auf AWS CLF-C02, SAA-C03 und Azure AZ-900",
         ],
       },
     ],
-    programSelectorH2: "Programme und Dauer: AWS & DevOps Engineering – KI-gestützt",
+    programSelectorH2: "Programme und Dauer der AWS & DevOps Weiterbildung",
     programSelectorSubtitle:
       "Starte als Quereinsteiger mit den IT Grundlagen mit Python oder steige mit Vorwissen direkt in Modul 1, 2 oder 3 ein.",
     modules: [
       {
         id: 0,
         label: "IT Grundlagen",
-        title: "IT Grundlagen mit Python",
+        title: "IT Grundlagen",
         duration: "IT Grundlagen",
         color: "#475569",
         prerequisite: "Keine IT- oder Programmiervorkenntnisse erforderlich.",
@@ -1491,7 +1489,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       {
         id: "full",
         anchorId: "aws-eng-for-beginner",
-        title: "AWS & DevOps Engineering – KI-gestützt (Komplettpaket)",
+        title: "AWS & DevOps Engineering, KI-gestützt (Komplettpaket)",
         subtitle: "IT Grundlagen mit Python + Modul 1, 2 und 3",
         badge: "IT Grundlagen + 3 Module · 10 Monate",
         moduleIds: [0, 1, 2, 3],
@@ -1571,7 +1569,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
           "2-monatiges Aufbaumodul für Microsoft Azure Services, Copilot for Azure, Incident Management und Vorbereitung auf die AZ-900 Zertifizierung.",
       },
     ],
-    curriculumH2: "Inhalte: AWS & DevOps Engineering – KI-gestützt",
+    curriculumH2: "Inhalte der AWS & DevOps Weiterbildung",
     curriculumIntro:
       "Von den IT Grundlagen mit Python über drei KI-gestützte Module: AWS Cloud Engineer, DevOps Engineering und Azure Grundlagen.",
     formatH2: "Ablauf und Lernformat",
@@ -1968,7 +1966,7 @@ title: "Zukunftssichere Nachfrage",
       {
         title: "AWS & DevOps Weiterbildung",
         to: "/it-kurse/aws-devops-weiterbildung/",
-        duration: "3 – 8 Monate",
+        duration: "3 – 10 Monate",
         nextStart: "24 Aug 2026",
         badge: "Cloud & CI/CD",
       },
@@ -2030,8 +2028,8 @@ title: "Zukunftssichere Nachfrage",
     modules: [
       {
         id: 1,
-        label: "Woche 1–2",
-        title: "Application Design, Build & Deployment",
+        label: "Woche 1 und 2",
+        title: "Woche 1 und 2, Application Design, Build und Deployment",
         duration: "2 Wochen",
         color: PRIMARY,
         prerequisite: "Linux-CLI, Docker-Container und YAML-Grundkenntnisse.",
@@ -2045,8 +2043,8 @@ title: "Zukunftssichere Nachfrage",
       },
       {
         id: 2,
-        label: "Woche 3–4",
-        title: "Services, Networking, Observability & CKAD Exam Simulator",
+        label: "Woche 3 und 4",
+        title: "Woche 3 und 4, Services, Networking, Observability und CKAD Exam Simulator",
         duration: "2 Wochen",
         color: SECONDARY,
         prerequisite: "Abschluss von Woche 1–2.",
@@ -2187,7 +2185,7 @@ title: "Zukunftssichere Nachfrage",
       {
         title: "AWS & DevOps Weiterbildung",
         to: "/it-kurse/aws-devops-weiterbildung/",
-        duration: "3 – 8 Monate",
+        duration: "3 – 10 Monate",
         nextStart: "24 Aug 2026",
         badge: "Vollständiger Cloud & DevOps Pfad",
       },
@@ -2461,19 +2459,19 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       { text: "✓ RAG + MCP Multi-Agent workflow deployed to AWS Bedrock", color: "#4ade80" },
     ],
     infoStrip: [
-      ["32 Weeks", "Full-Time (1,280 Units)"],
+      ["33 Weeks", "Full-Time (1,280 Units)"],
       ["English / German", "Instruction Language (Live)"],
       ["3 Modules", "Flexible Entry Points"],
       ["Max. 15", "Students per Cohort"],
       ["AZAV Certified", "100% Bildungsgutschein"],
     ],
-    audienceH2: "Who is the AI Engineering training for?",
+    audienceH2: "Who is the AI Engineering course for?",
     audienceIntro:
       "Thanks to its three-module structure, the AI Engineering Training accommodates both complete career changers and technical professionals looking to specialize in AI.",
     audienceCards: [
       {
         title: "Career Changers Starting from Scratch",
-        badge: "Start at Module 1 (32 Weeks)",
+        badge: "Start at Module 1 (33 Weeks)",
         desc: "You do not need prior coding experience. Module 1 builds a rock-solid foundation in Python, SQL, statistics, and Business Intelligence before you advance to Machine Learning and Agentic AI.",
         bullets: [
           "No technical entrance exam required for Module 1",
@@ -2492,7 +2490,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         ],
       },
     ],
-    programSelectorH2: "Modules, duration and start dates of the AI Engineering training",
+    programSelectorH2: "Modules, duration and start dates of the AI Engineering course",
     programSelectorSubtitle:
       "Choose the full 33-week AI Engineering track or select a modular combination matching your technical background and career goal.",
     directEntryInfo: {
@@ -2641,7 +2639,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
           "Specialized 13-week module for software engineers and data professionals: PyTorch, LLMs, RAG, LangGraph, MCP, and AWS Bedrock.",
       },
     ],
-    curriculumH2: "What you learn in the AI Engineering training",
+    curriculumH2: "What you learn in the AI Engineering course",
     curriculumIntro:
       "Each module concludes with a real-world capstone project published to your GitHub portfolio so employers in Germany can verify your skills.",
     formatH2: "How the course works",
@@ -2669,7 +2667,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       ["Instruction Language", "English / German"],
       ["Funding", "AZAV-certified · 100% funded with a Bildungsgutschein"],
     ],
-    fundingH2: "Take the AI Engineering training for free with a Bildungsgutschein",
+    fundingH2: "Take the AI Engineering course for free with a Bildungsgutschein",
     fundingText:
       "The AI Engineering Training and all modular entry options are AZAV-certified in Germany. If you are registered as unemployed or seeking work with the Agentur für Arbeit (Federal Employment Agency) or Jobcenter, a Bildungsgutschein (education voucher) covers 100% of the tuition fees. Employed professionals can apply for funding through the Qualifizierungschancengesetz (Qualification Opportunities Act).",
     fundingBullets: [
@@ -2681,7 +2679,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     fundingLinkTo: "/bildungsgutschein/",
     qcgLinkLabel: "Qualifizierungschancengesetz funding for employees",
     qcgLinkTo: "/qualifizierungschancengesetz/",
-    careerH2: "Career paths after the AI Engineering training",
+    careerH2: "Career paths after the AI Engineering course",
     careerIntro:
       "Depending on which modules you complete, you qualify for four high-demand data and AI roles in Germany. ",
     careerRoles: [
@@ -2759,7 +2757,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
           "Studying in English while getting full support with my Bildungsgutschein paperwork made the entire journey smooth and practical.",
       },
     ],
-    faqH2: "AI Engineering Training FAQ",
+    faqH2: "AI Engineering Course FAQ",
     faqs: [
       {
         q: "Do I need programming experience to start?",
@@ -2814,7 +2812,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         badge: "QA Automation",
       },
     ],
-    ctaH2: "Start your AI Engineering career in Germany",
+    ctaH2: "Start your AI Engineering career",
     ctaText:
       "Book a free consultation in English — Clarusway helps you choose the right module entry and prepares your Bildungsgutschein paperwork.",
   },
@@ -3127,7 +3125,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         title: "AI Engineering Training",
         to: "/it-courses/ai-engineering/",
-        duration: "32 Weeks",
+        duration: "33 Weeks",
         nextStart: "27 Jul 2026",
         badge: "Data Science & Agentic AI",
       },
@@ -3139,14 +3137,14 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         badge: "QA & Test Automation",
       },
       {
-        title: "AWS Solutions Architect and DevOps Engineer Training",
+        title: "AI-Enhanced AWS & DevOps Engineering",
         to: "/it-courses/devops-aws/",
-        duration: "3 – 8 Months",
+        duration: "3 – 10 Months",
         nextStart: "24 Aug 2026",
         badge: "Cloud & Infrastructure",
       },
     ],
-    ctaH2: "Start your Full Stack Developer course in Germany",
+    ctaH2: "Start your Full Stack Developer course",
     ctaText: "Book a free consultation in English and receive your tailored Bildungsgutschein offer.",
   },
 
@@ -3455,7 +3453,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     relatedH2: "More IT courses",
     relatedCourses: [
       {
-        title: "AWS Solutions Architect and DevOps Engineer Training",
+        title: "AI-Enhanced AWS & DevOps Engineering",
         to: "/it-courses/devops-aws/",
         duration: "3 – 10 Months",
         nextStart: "24 Aug 2026",
@@ -3464,7 +3462,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         title: "AI Engineering Training",
         to: "/it-courses/ai-engineering/",
-        duration: "32 Weeks",
+        duration: "33 Weeks",
         nextStart: "27 Jul 2026",
         badge: "Data Science & Agentic AI",
       },
@@ -3476,7 +3474,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         badge: "Web Development",
       },
     ],
-    ctaH2: "Start your Cyber Security career in Germany",
+    ctaH2: "Start your Cyber Security career",
     ctaText: "Book a free consultation in English and learn how to fund your course 100% with a Bildungsgutschein.",
   },
 
@@ -3528,23 +3526,23 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         title: "IT Professional? Choose the Modules That Fit Your Experience.",
-        badge: "Modular Combinations (3–8 Months)",
+        badge: "Modular Combinations (3–10 Months)",
         desc: "If you already have IT experience, you can select individual modules based on your background and goals, such as AWS Cloud (Module 1), DevOps Engineering (Module 2), or Azure Fundamentals (Module 3).",
         bullets: [
           "Direct entry into AWS Cloud (Module 1), DevOps (Module 2) or Azure (Module 3)",
-          "Compact full-time training in 3 to 8 months",
+          "Compact full-time training in 3 to 10 months",
           "Targeted preparation for AWS CLF-C02, SAA-C03 and Azure AZ-900 exams",
         ],
       },
     ],
-    programSelectorH2: "Modules, duration and start dates: AWS & DevOps Engineering – AI-Enhanced",
+    programSelectorH2: "Modules, duration and start dates of the AWS & DevOps course",
     programSelectorSubtitle:
       "Start with IT Basics with Python as a beginner, or enter directly into Module 1, Module 2, or Module 3 based on your background.",
     modules: [
       {
         id: 0,
         label: "IT Basics",
-        title: "IT Basics with Python",
+        title: "IT Basics",
         duration: "IT Basics",
         color: "#475569",
         prerequisite: "No prior IT or programming experience required.",
@@ -3706,7 +3704,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
           "2-month expansion module covering Microsoft Azure services, Copilot for Azure, incident management, and AZ-900 exam preparation.",
       },
     ],
-    curriculumH2: "What you learn: AWS & DevOps Engineering – AI-Enhanced",
+    curriculumH2: "What you learn in the AWS & DevOps course",
     curriculumIntro:
       "Start with IT Basics with Python and advance through three AI-enhanced modules: AWS Cloud Engineer, DevOps Engineering, and Azure Basics.",
     formatH2: "How the course works",
@@ -3851,7 +3849,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         badge: "SOC & Cloud Security",
       },
     ],
-    ctaH2: "Start your AWS & DevOps course in Germany",
+    ctaH2: "Start your AWS & DevOps course",
     ctaText: "Book a free consultation in English — Clarusway helps you select the right module combination and apply for your Bildungsgutschein.",
   },
 
@@ -4038,14 +4036,14 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         badge: "Web Development",
       },
       {
-        title: "AWS Solutions Architect and DevOps Engineer Training",
+        title: "AI-Enhanced AWS & DevOps Engineering",
         to: "/it-courses/devops-aws/",
-        duration: "3 – 8 Months",
+        duration: "3 – 10 Months",
         nextStart: "24 Aug 2026",
         badge: "Cloud & CI/CD",
       },
     ],
-    ctaH2: "Start your SDET course in Germany",
+    ctaH2: "Start your SDET course",
     ctaText: "Book a free consultation in English and get your personalized Bildungsgutschein offer.",
   },
 
@@ -4100,16 +4098,16 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     modules: [
       {
         id: 1,
-        label: "Weeks 1–2",
-        title: "Application Design, Build & Deployment",
+        label: "Weeks 1 and 2",
+        title: "Weeks 1 and 2, Application Design, Build and Deployment",
         duration: "2 Weeks",
         color: PRIMARY,
         topics: ["Container Images, Pods, Init & Sidecar Containers", "Deployments, Rolling Updates, Rollbacks & CronJobs", "Helm Charts & Kustomize"],
       },
       {
         id: 2,
-        label: "Weeks 3–4",
-        title: "Configuration, Networking, Observability & CKAD Exam Sims",
+        label: "Weeks 3 and 4",
+        title: "Weeks 3 and 4, Configuration, Networking, Observability and CKAD Exam Sims",
         duration: "2 Weeks",
         color: SECONDARY,
         topics: ["ConfigMaps, Secrets, ServiceAccounts & SecurityContexts", "Services, Ingress & NetworkPolicies", "Liveness/Readiness Probes & Timed CKAD Mock Exams"],
@@ -4220,9 +4218,9 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     relatedH2: "More IT courses",
     relatedCourses: [
       {
-        title: "AWS Solutions Architect and DevOps Engineer Training",
+        title: "AI-Enhanced AWS & DevOps Engineering",
         to: "/it-courses/devops-aws/",
-        duration: "3 – 8 Months",
+        duration: "3 – 10 Months",
         nextStart: "24 Aug 2026",
         badge: "Complete Cloud & DevOps Track",
       },
@@ -4245,7 +4243,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     eyebrow: "Program: IT Career Orientation in English",
     h1: "IT Orientation Course, Explore 5 IT Fields in 5 Weeks",
     heroIntro:
-      "Want to start an IT career in Germany, but not sure whether Data & AI, Full Stack Development, Cyber Security, or Cloud & DevOps matches your strengths? In the Clarusway IT Orientation Course, you explore all core IT fields hands-on in English and build a personalized learning and funding roadmap for your Bildungsgutschein application.",
+      "Want to start an IT career in Germany, but not sure whether AI Engineering, AI-Enhanced AWS, AI-Assisted Full Stack Developer, AI-Enhanced Cyber Security, or SDET matches your strengths? In the Clarusway IT Orientation Course, you explore all five core IT fields hands-on in English and build a personalized learning and funding roadmap for your Bildungsgutschein application.",
     heroSubnote:
       "Ideal for undecided career changers · Hands-on intro to all IT tracks · Funded via AVGS or free career consultation.",
     heroBadges: ["Career Orientation", "Data & AI Intro", "Web Coding Intro", "Cyber Security Intro", "Cloud Intro", "AVGS / Consultation"],
@@ -4438,7 +4436,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         title: "AI Engineering Training",
         to: "/it-courses/ai-engineering/",
-        duration: "32 Weeks",
+        duration: "33 Weeks",
         nextStart: "27 Jul 2026",
         badge: "Data & Agentic AI",
       },
@@ -4457,7 +4455,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         badge: "SOC & Cloud Security",
       },
       {
-        title: "AWS Solutions Architect and DevOps Engineer Training",
+        title: "AI-Enhanced AWS & DevOps Engineering",
         to: "/it-courses/devops-aws/",
         duration: "3 – 10 Months",
         nextStart: "24 Aug 2026",

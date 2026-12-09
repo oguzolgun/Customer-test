@@ -44,7 +44,7 @@ const deCoursesGroups: CourseMenuGroup[] = [
     groupLabel: "Cloud & DevOps",
     items: [
       {
-        label: "AWS & DevOps Engineering – KI-gestützt",
+        label: "AWS & DevOps Engineering, KI-gestützt",
         sub: "IT Grundlagen + 3 KI-gestützte Module",
         to: "/it-kurse/aws-devops-weiterbildung/",
         modules: [
