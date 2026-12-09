@@ -1701,7 +1701,7 @@ export const DE_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Brauche ich Vorkenntnisse für die AWS & DevOps Weiterbildung?",
-        a: "Für das 8-monatige Komplettpaket und den Einstieg in Modul 1 sind keine IT-Vorkenntnisse erforderlich — Linux- und Netzwerkgrundlagen sind integriert. Für den Direkteinstieg in Modul 2 (DevOps) oder Modul 3 (Azure) werden entsprechende Cloud-Grundkenntnisse vorausgesetzt.",
+        a: "Für das 10-monatige Komplettpaket und den Einstieg in Modul 1 sind keine IT-Vorkenntnisse erforderlich — Linux- und Netzwerkgrundlagen sind integriert. Für den Direkteinstieg in Modul 2 (DevOps) oder Modul 3 (Azure) werden entsprechende Cloud-Grundkenntnisse vorausgesetzt.",
       },
       {
         q: "Auf welche AWS-Zertifizierung bereitet der Kurs vor?",
@@ -3333,7 +3333,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     formatIntro: "Live online instruction in English paired with daily cyber range and SIEM lab exercises.",
     formatHighlights: [
       { title: "Hands-On Cyber Range & SIEM Labs", desc: "Investigate real attack scenarios, analyze logs in Splunk/ELK, and execute incident response playbooks." },
-      { title: "Instruction Language: English & German", desc: "Instruction available in English, and German, preparing you for international cyber tools and certifications." },
+      { title: "Instruction Language: English & German", desc: "Instruction available in English and German, preparing you for international cyber tools and certifications." },
       { title: "Direct Entry Option", desc: "Test straight into Module 2 if you already have networking and Linux foundations." },
     ],
     summaryTable: [
@@ -3350,7 +3350,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     fundingBullets: [
       "100% tuition coverage with a Bildungsgutschein",
       "Includes structured CompTIA Security+ exam preparation",
-      "enrollment documents prepared for your advisor",
+      "Enrollment documents ready in minutes for your advisor",
     ],
     fundingLinkLabel: "how to get a Bildungsgutschein",
     fundingLinkTo: "/bildungsgutschein/",
@@ -3711,7 +3711,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     formatIntro: "Full-time live online instruction in English combined with daily cloud and DevOps lab sessions.",
     formatHighlights: [
       { title: "Daily Hands-On Cloud Labs", desc: "Mon–Fri from 09:00 to 16:45 CET. Provision real AWS resources, Kubernetes clusters, and Terraform stacks." },
-      { title: "Instruction Language: English & German", desc: "Instruction available in English, and German, preparing you for international cloud ecosystems and certifications." },
+      { title: "Instruction Language: English & German", desc: "Instruction available in English and German, preparing you for international cloud ecosystems and certifications." },
       { title: "Real Milestone Projects", desc: "Publish documented infrastructure-as-code and CI/CD projects to your GitHub portfolio after every module." },
     ],
     summaryTable: [
@@ -3727,8 +3727,8 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       "All five module combinations are AZAV-certified. With a Bildungsgutschein (education voucher) from the Agentur für Arbeit or Jobcenter, 100% of the tuition is covered.",
     fundingBullets: [
       "100% coverage of tuition fees with a Bildungsgutschein",
-      "Both single modules and the 8-month package are eligible",
-      "enrollment documents prepared within 24 hours",
+      "Both single modules and the 10-month package are eligible",
+      "Enrollment documents ready in minutes",
     ],
     fundingLinkLabel: "how to get a Bildungsgutschein",
     fundingLinkTo: "/bildungsgutschein/",
@@ -3817,7 +3817,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Can I join as a beginner?",
-        a: "Yes. Module 1 and the 8-month full package require no prior IT or coding knowledge — Linux and networking fundamentals are taught at the start of the course.",
+        a: "Yes. Module 1 and the 10-month full package require no prior IT or coding knowledge — Linux and networking fundamentals are taught at the start of the course.",
       },
       {
         q: "What is the difference between the beginner and professional entry?",
@@ -3829,7 +3829,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Do I need to speak German?",
-        a: "No. Instruction is available in English, and German cohorts. Clarusway provides all official documentation for your Agentur für Arbeit or Jobcenter advisor.",
+        a: "No. Instruction is available in English and German cohorts. Clarusway provides all official documentation for your Agentur für Arbeit or Jobcenter advisor.",
       },
     ],
     relatedH2: "More IT courses",
@@ -3957,7 +3957,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     fundingBullets: [
       "100% tuition coverage with a Bildungsgutschein",
       "Strong job market demand for automated software testers",
-      "enrollment documents prepared for your advisor",
+      "Enrollment documents ready in minutes for your advisor",
     ],
     fundingLinkLabel: "how to get a Bildungsgutschein",
     fundingLinkTo: "/bildungsgutschein/",
@@ -4023,7 +4023,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Do I need to speak German?",
-        a: "No. Instruction is available in English, and German cohorts, and Clarusway prepares all German documents for your advisor.",
+        a: "No. Instruction is available in English and German cohorts, and Clarusway prepares all German documents for your advisor.",
       },
     ],
     relatedH2: "More IT courses",
@@ -4212,7 +4212,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       },
       {
         q: "Do I need to speak German?",
-        a: "No. Instruction is available in English, and German cohorts, and Clarusway prepares all German documents for your advisor.",
+        a: "No. Instruction is available in English and German cohorts, and Clarusway prepares all German documents for your advisor.",
       },
     ],
     relatedH2: "More IT courses",

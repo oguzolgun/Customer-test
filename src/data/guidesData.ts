@@ -648,7 +648,7 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
     faqs: [
       {
         q: "Kann man ohne Vorwissen DevOps Engineer werden?",
-        a: "Ja, über unser 8-monatiges Komplettpaket startest du bei Linux-, Netzwerk- und AWS-Grundlagen in Modul 1 und arbeitest dich bis zu Kubernetes und Terraform vor.",
+        a: "Ja, über unser 10-monatiges Komplettpaket startest du bei Linux-, Netzwerk- und AWS-Grundlagen in Modul 1 und arbeitest dich bis zu Kubernetes und Terraform vor.",
       },
     ],
     ctaCourseTitle: "AWS & DevOps Weiterbildung zum Cloud Engineer",
@@ -696,7 +696,7 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
     faqs: [
       {
         q: "Wie schnell kann ich mich zum Cloud Engineer qualifizieren?",
-        a: "Bereits das 3-monatige Modul 1 (AWS Solutions Architect) legt das vollständige Fundament; das 6- oder 8-monatige Programm ergänzt DevOps und Azure.",
+        a: "Bereits das 3-monatige Modul 1 (AWS Solutions Architect) legt das vollständige Fundament; das 6- oder 10-monatige Programm ergänzt DevOps und Azure.",
       },
     ],
     ctaCourseTitle: "Starte deine Cloud-Karriere bei Clarusway",
@@ -1381,7 +1381,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
         id: "modular-track",
         h2: "Modular qualification from beginner to multi-cloud specialist",
         paragraphs: [
-          "Clarusway's AZAV-certified program offers 5 modular combination options: from the full 8-month multi-cloud track (AWS + DevOps + Azure) for beginners, to focused 3-month modules in AWS Solutions Architecture or DevOps Engineering for experienced IT professionals.",
+          "Clarusway's AZAV-certified program offers 5 modular combination options: from the full 10-month multi-cloud track (AWS + DevOps + Azure) for beginners, to focused 3-month modules in AWS Solutions Architecture or DevOps Engineering for experienced IT professionals.",
         ],
       },
     ],

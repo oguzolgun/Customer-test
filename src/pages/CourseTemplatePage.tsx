@@ -434,7 +434,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
             title = lang === "en" ? "Max. 15 Students" : "Max. 15 Teilnehmende";
             subtitle =
               lang === "en"
-                ? "Small cohorts with 1-on-1 mentoring"
+                ? "Small cohorts with daily 1-on-1 mentoring"
                 : "Kleine interaktive Live-Klasse";
           }
           return {
