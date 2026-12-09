@@ -126,7 +126,7 @@ export function ModularPathHeroVisual({
         <div className="flex items-start justify-between gap-4">
           <div>
             <p
-              className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.24em] font-medium"
+              className="flex items-center gap-2 text-[10px] uppercase tracking-[0.2em] font-semibold"
               style={{ color: "#e51a59" }}
             >
               <span className="relative flex h-1.5 w-1.5">
@@ -252,7 +252,7 @@ export function ModularPathHeroVisual({
                   />
                 )}
                 <span
-                  className={`relative grid h-10 w-10 place-items-center rounded-full border font-mono text-xs transition-all duration-300 ${
+                  className={`relative grid h-10 w-10 place-items-center rounded-full border font-heading font-semibold text-xs transition-all duration-300 ${
                     isActive
                       ? "border-[#e51a59] bg-[#e51a59] text-white shadow-[0_0_28px_rgba(225,20,86,0.55)] scale-105"
                       : isCompleted
@@ -286,7 +286,7 @@ export function ModularPathHeroVisual({
             <div className="flex items-start justify-between gap-3">
               <div>
                 <p
-                  className="font-mono text-[10px] uppercase tracking-[0.2em] font-medium"
+                  className="text-[10px] uppercase tracking-[0.18em] font-semibold"
                   style={{ color: "#e51a59" }}
                 >
                   {activeModule?.eyebrow}
@@ -300,7 +300,7 @@ export function ModularPathHeroVisual({
               </div>
 
               {activeModule?.badge && (
-                <span className="shrink-0 rounded-full border border-white/15 px-2.5 py-1 font-mono text-[10px] text-white/60">
+                <span className="shrink-0 rounded-full border border-white/15 px-2.5 py-1 text-[10px] font-medium text-white/60">
                   {activeModule.badge}
                 </span>
               )}
