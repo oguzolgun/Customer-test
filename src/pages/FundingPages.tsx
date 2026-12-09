@@ -122,7 +122,7 @@ export function FinancingHubPage() {
                 <img
                   src={getImageSrc(FUNDING_OVERVIEW_IMAGES.landscapeHero, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.landscapeHero.alt[lang]}
-                  className="w-full aspect-square object-cover"
+                  className="w-full h-auto object-contain"
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
@@ -290,7 +290,7 @@ export function FinancingHubPage() {
                 <img
                   src={getImageSrc(FUNDING_OVERVIEW_IMAGES.squareAdvisor, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.squareAdvisor.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -302,7 +302,7 @@ export function FinancingHubPage() {
                 <img
                   src={getImageSrc(FUNDING_OVERVIEW_IMAGES.squareDocuments, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.squareDocuments.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -410,7 +410,7 @@ export function FinancingHubPage() {
                 <img
                   src={getImageSrc(FUNDING_OVERVIEW_IMAGES.squareCareerChange, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.squareCareerChange.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -422,7 +422,7 @@ export function FinancingHubPage() {
                 <img
                   src={getImageSrc(FUNDING_OVERVIEW_IMAGES.squareApplication, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.squareApplication.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -483,7 +483,7 @@ export function FinancingHubPage() {
             <img
               src={getImageSrc(FUNDING_OVERVIEW_IMAGES.landscapeSuccess, lang)}
               alt={FUNDING_OVERVIEW_IMAGES.landscapeSuccess.alt[lang]}
-              className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
+              className="w-full h-auto object-contain"
               loading="lazy"
             />
           </div>
@@ -708,7 +708,7 @@ export function BildungsgutscheinPage() {
                 <img
                   src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.landscapeHero, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.landscapeHero.alt[lang]}
-                  className="w-full aspect-square object-cover"
+                  className="w-full h-auto object-contain"
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
@@ -857,7 +857,7 @@ export function BildungsgutscheinPage() {
                 <img
                   src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.squareStep1, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.squareStep1.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -869,7 +869,7 @@ export function BildungsgutscheinPage() {
                 <img
                   src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.squareStep2, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.squareStep2.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -955,7 +955,7 @@ export function BildungsgutscheinPage() {
                 <img
                   src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.squareStep3, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.squareStep3.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -967,7 +967,7 @@ export function BildungsgutscheinPage() {
                 <img
                   src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.squareStep4, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.squareStep4.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -1138,7 +1138,7 @@ export function BildungsgutscheinPage() {
             <img
               src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.landscapeFreshStart, lang)}
               alt={BILDUNGSGUTSCHEIN_IMAGES.landscapeFreshStart.alt[lang]}
-              className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
+              className="w-full h-auto object-contain"
               loading="lazy"
             />
           </div>
@@ -1312,7 +1312,7 @@ export function AvgsPage() {
                 <img
                   src={getImageSrc(AVGS_IMAGES.landscapeHero, lang)}
                   alt={AVGS_IMAGES.landscapeHero.alt[lang]}
-                  className="w-full aspect-square object-cover"
+                  className="w-full h-auto object-contain"
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
@@ -1458,7 +1458,7 @@ export function AvgsPage() {
                 <img
                   src={getImageSrc(AVGS_IMAGES.squareVideoCall, lang)}
                   alt={AVGS_IMAGES.squareVideoCall.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -1470,7 +1470,7 @@ export function AvgsPage() {
                 <img
                   src={getImageSrc(AVGS_IMAGES.squareCvReview, lang)}
                   alt={AVGS_IMAGES.squareCvReview.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -1562,7 +1562,7 @@ export function AvgsPage() {
                 <img
                   src={getImageSrc(AVGS_IMAGES.squareMockInterview, lang)}
                   alt={AVGS_IMAGES.squareMockInterview.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -1574,7 +1574,7 @@ export function AvgsPage() {
                 <img
                   src={getImageSrc(AVGS_IMAGES.squareHandshake, lang)}
                   alt={AVGS_IMAGES.squareHandshake.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -1629,7 +1629,7 @@ export function AvgsPage() {
             <img
               src={getImageSrc(AVGS_IMAGES.landscapeLandJob, lang)}
               alt={AVGS_IMAGES.landscapeLandJob.alt[lang]}
-              className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
+              className="w-full h-auto object-contain"
               loading="lazy"
             />
           </div>
@@ -1867,7 +1867,7 @@ export function QcgPage() {
                 <img
                   src={getImageSrc(QCG_IMAGES.landscapeHero, lang)}
                   alt={QCG_IMAGES.landscapeHero.alt[lang]}
-                  className="w-full aspect-square object-cover"
+                  className="w-full h-auto object-contain"
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
@@ -2133,11 +2133,11 @@ export function QcgPage() {
               )}
             </div>
 
-            <div className="lg:col-span-7 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
+            <div className="lg:col-span-7 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100 bg-[#f6f7fb] flex items-center justify-center">
               <img
                 src={getImageSrc(QCG_IMAGES.landscapeHandshake, lang)}
                 alt={QCG_IMAGES.landscapeHandshake.alt[lang]}
-                className="w-full h-full min-h-[320px] object-cover"
+                className="w-full h-full object-contain"
                 loading="lazy"
               />
             </div>
@@ -2303,7 +2303,7 @@ export function CorporateTrainingPage() {
                 <img
                   src={getImageSrc(CORPORATE_TRAINING_IMAGES.landscapeHero, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.landscapeHero.alt[lang]}
-                  className="w-full aspect-square object-cover"
+                  className="w-full h-auto object-contain"
                   loading="eager"
                   fetchPriority="high"
                   decoding="async"
@@ -2457,7 +2457,7 @@ export function CorporateTrainingPage() {
                 <img
                   src={getImageSrc(CORPORATE_TRAINING_IMAGES.squareWorkshop, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.squareWorkshop.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -2469,7 +2469,7 @@ export function CorporateTrainingPage() {
                 <img
                   src={getImageSrc(CORPORATE_TRAINING_IMAGES.squareOnline, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.squareOnline.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -2561,7 +2561,7 @@ export function CorporateTrainingPage() {
                 <img
                   src={getImageSrc(CORPORATE_TRAINING_IMAGES.squareCoaching, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.squareCoaching.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -2573,7 +2573,7 @@ export function CorporateTrainingPage() {
                 <img
                   src={getImageSrc(CORPORATE_TRAINING_IMAGES.squareRoadmap, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.squareRoadmap.alt[lang]}
-                  className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                  className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
                 />
               </div>
@@ -2655,7 +2655,7 @@ export function CorporateTrainingPage() {
             <img
               src={getImageSrc(CORPORATE_TRAINING_IMAGES.landscapeTeamLeader, lang)}
               alt={CORPORATE_TRAINING_IMAGES.landscapeTeamLeader.alt[lang]}
-              className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
+              className="w-full h-auto object-contain"
               loading="lazy"
             />
           </div>

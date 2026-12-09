@@ -501,7 +501,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                   <img
                     src={getImageSrc(courseImages.squareAudience1, lang)}
                     alt={courseImages.squareAudience1.alt[lang]}
-                    className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100/80"
+                    className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100/80"
                     loading="lazy"
                   />
                 </div>
@@ -514,7 +514,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                   <img
                     src={getImageSrc(courseImages.squareAudience2 || courseImages.squareAudience1, lang)}
                     alt={(courseImages.squareAudience2 || courseImages.squareAudience1).alt[lang]}
-                    className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100/80"
+                    className="w-full max-w-[480px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100/80"
                     loading="lazy"
                   />
                 </div>
@@ -1012,7 +1012,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               <img
                 src={getImageSrc(courseImages?.squareOverview || courseImages.squareAudience1, lang)}
                 alt={(courseImages?.squareOverview || courseImages.squareAudience1).alt[lang]}
-                className="w-full aspect-[4/3] lg:aspect-auto lg:h-full lg:absolute lg:inset-0 object-cover block"
+                className="w-full h-full lg:absolute lg:inset-0 object-contain bg-[#f6f7fb] block"
                 loading="lazy"
               />
             </div>
@@ -1205,7 +1205,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                   <img
                     src={getImageSrc(courseImages.squareFunding, lang)}
                     alt={courseImages.squareFunding.alt[lang]}
-                    className="w-full max-w-[420px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
+                    className="w-full max-w-[420px] h-auto object-contain rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                     loading="lazy"
                   />
                 </div>
@@ -1276,7 +1276,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               <img
                 src={getImageSrc(courseImages.landscapeCareer, lang)}
                 alt={courseImages.landscapeCareer.alt[lang]}
-                className="w-full max-h-[380px] sm:max-h-[420px] object-cover"
+                className="w-full h-auto object-contain"
                 loading="lazy"
               />
             </div>
@@ -1412,7 +1412,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               <img
                 src={getImageSrc(courseImages.landscapeWhy, lang)}
                 alt={courseImages.landscapeWhy.alt[lang]}
-                className="w-full max-h-[380px] sm:max-h-[420px] object-cover"
+                className="w-full h-auto object-contain"
                 loading="lazy"
               />
             </div>

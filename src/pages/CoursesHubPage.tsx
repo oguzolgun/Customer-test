@@ -487,7 +487,7 @@ export function CoursesHubPage() {
               <img
                 src={getImageSrc(COURSES_HUB_IMAGES.landscapeHero, lang)}
                 alt={COURSES_HUB_IMAGES.landscapeHero.alt[lang]}
-                className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
+                className="w-full h-auto object-contain"
                 loading="lazy"
                 decoding="async"
               />
@@ -635,7 +635,7 @@ export function CoursesHubPage() {
             <img
               src={getImageSrc(COURSES_HUB_IMAGES.landscapeAlumni, lang)}
               alt={COURSES_HUB_IMAGES.landscapeAlumni.alt[lang]}
-              className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
+              className="w-full h-auto object-contain"
               loading="lazy"
               decoding="async"
             />
