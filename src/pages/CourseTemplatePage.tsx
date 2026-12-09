@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext";
 import { CourseKey, getCourseData } from "../data/coursesData";
-import { COURSE_IMAGES } from "../data/pageImagesData";
+import { COURSE_IMAGES, getImageSrc } from "../data/pageImagesData";
 import { mapCourseKeyToModularPath } from "../data/modularPathsData";
 import { ModularPathHeroVisual } from "../components/ModularPathHeroVisual";
 import { SeoHead, trackClaruswayEvent } from "../components/SeoHead";
@@ -499,7 +499,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
 
                 <div className="flex justify-center">
                   <img
-                    src={courseImages.squareAudience1.src}
+                    src={getImageSrc(courseImages.squareAudience1, lang)}
                     alt={courseImages.squareAudience1.alt[lang]}
                     className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100/80"
                     loading="lazy"
@@ -512,7 +512,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
                 <div className="flex justify-center order-2 lg:order-1">
                   <img
-                    src={(courseImages.squareAudience2 || courseImages.squareAudience1).src}
+                    src={getImageSrc(courseImages.squareAudience2 || courseImages.squareAudience1, lang)}
                     alt={(courseImages.squareAudience2 || courseImages.squareAudience1).alt[lang]}
                     className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100/80"
                     loading="lazy"
@@ -1010,7 +1010,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
 
             <div className="lg:col-span-6 relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-200/70 bg-white lg:min-h-[380px]">
               <img
-                src={(courseImages?.squareOverview || courseImages.squareAudience1).src}
+                src={getImageSrc(courseImages?.squareOverview || courseImages.squareAudience1, lang)}
                 alt={(courseImages?.squareOverview || courseImages.squareAudience1).alt[lang]}
                 className="w-full aspect-[4/3] lg:aspect-auto lg:h-full lg:absolute lg:inset-0 object-cover block"
                 loading="lazy"
@@ -1203,7 +1203,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               <div className="mt-8 pt-8 border-t border-gray-100 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div className="lg:col-span-5 flex justify-center">
                   <img
-                    src={courseImages.squareFunding.src}
+                    src={getImageSrc(courseImages.squareFunding, lang)}
                     alt={courseImages.squareFunding.alt[lang]}
                     className="w-full max-w-[420px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                     loading="lazy"
@@ -1274,7 +1274,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
           {courseImages?.landscapeCareer && (
             <div className="mb-10 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
               <img
-                src={courseImages.landscapeCareer.src}
+                src={getImageSrc(courseImages.landscapeCareer, lang)}
                 alt={courseImages.landscapeCareer.alt[lang]}
                 className="w-full max-h-[380px] sm:max-h-[420px] object-cover"
                 loading="lazy"
@@ -1410,7 +1410,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
           {courseImages?.landscapeWhy && (
             <div className="mb-10 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
               <img
-                src={courseImages.landscapeWhy.src}
+                src={getImageSrc(courseImages.landscapeWhy, lang)}
                 alt={courseImages.landscapeWhy.alt[lang]}
                 className="w-full max-h-[380px] sm:max-h-[420px] object-cover"
                 loading="lazy"

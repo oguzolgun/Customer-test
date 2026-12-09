@@ -10,6 +10,7 @@ import {
   AVGS_IMAGES,
   QCG_IMAGES,
   CORPORATE_TRAINING_IMAGES,
+  getImageSrc,
 } from "../data/pageImagesData";
 import {
   ArrowRightIcon,
@@ -119,7 +120,7 @@ export function FinancingHubPage() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="w-full max-w-[460px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-100">
                 <img
-                  src={FUNDING_OVERVIEW_IMAGES.landscapeHero.src}
+                  src={getImageSrc(FUNDING_OVERVIEW_IMAGES.landscapeHero, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.landscapeHero.alt[lang]}
                   className="w-full aspect-square object-cover"
                   loading="eager"
@@ -287,7 +288,7 @@ export function FinancingHubPage() {
 
               <div className="flex justify-center">
                 <img
-                  src={FUNDING_OVERVIEW_IMAGES.squareAdvisor.src}
+                  src={getImageSrc(FUNDING_OVERVIEW_IMAGES.squareAdvisor, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.squareAdvisor.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -299,7 +300,7 @@ export function FinancingHubPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="flex justify-center order-2 lg:order-1">
                 <img
-                  src={FUNDING_OVERVIEW_IMAGES.squareDocuments.src}
+                  src={getImageSrc(FUNDING_OVERVIEW_IMAGES.squareDocuments, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.squareDocuments.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -407,7 +408,7 @@ export function FinancingHubPage() {
 
               <div className="flex justify-center">
                 <img
-                  src={FUNDING_OVERVIEW_IMAGES.squareCareerChange.src}
+                  src={getImageSrc(FUNDING_OVERVIEW_IMAGES.squareCareerChange, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.squareCareerChange.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -419,7 +420,7 @@ export function FinancingHubPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="flex justify-center order-2 lg:order-1">
                 <img
-                  src={FUNDING_OVERVIEW_IMAGES.squareApplication.src}
+                  src={getImageSrc(FUNDING_OVERVIEW_IMAGES.squareApplication, lang)}
                   alt={FUNDING_OVERVIEW_IMAGES.squareApplication.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -480,7 +481,7 @@ export function FinancingHubPage() {
           {/* Landscape Success Banner */}
           <div className="mt-16 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
             <img
-              src={FUNDING_OVERVIEW_IMAGES.landscapeSuccess.src}
+              src={getImageSrc(FUNDING_OVERVIEW_IMAGES.landscapeSuccess, lang)}
               alt={FUNDING_OVERVIEW_IMAGES.landscapeSuccess.alt[lang]}
               className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
               loading="lazy"
@@ -705,7 +706,7 @@ export function BildungsgutscheinPage() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="w-full max-w-[460px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-100">
                 <img
-                  src={BILDUNGSGUTSCHEIN_IMAGES.landscapeHero.src}
+                  src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.landscapeHero, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.landscapeHero.alt[lang]}
                   className="w-full aspect-square object-cover"
                   loading="eager"
@@ -854,7 +855,7 @@ export function BildungsgutscheinPage() {
 
               <div className="flex justify-center">
                 <img
-                  src={BILDUNGSGUTSCHEIN_IMAGES.squareStep1.src}
+                  src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.squareStep1, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.squareStep1.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -866,7 +867,7 @@ export function BildungsgutscheinPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="flex justify-center order-2 lg:order-1">
                 <img
-                  src={BILDUNGSGUTSCHEIN_IMAGES.squareStep2.src}
+                  src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.squareStep2, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.squareStep2.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -952,7 +953,7 @@ export function BildungsgutscheinPage() {
 
               <div className="flex justify-center">
                 <img
-                  src={BILDUNGSGUTSCHEIN_IMAGES.squareStep3.src}
+                  src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.squareStep3, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.squareStep3.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -964,7 +965,7 @@ export function BildungsgutscheinPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="flex justify-center order-2 lg:order-1">
                 <img
-                  src={BILDUNGSGUTSCHEIN_IMAGES.squareStep4.src}
+                  src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.squareStep4, lang)}
                   alt={BILDUNGSGUTSCHEIN_IMAGES.squareStep4.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -1135,7 +1136,7 @@ export function BildungsgutscheinPage() {
           {/* Landscape Fresh Start Banner */}
           <div className="mt-14 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
             <img
-              src={BILDUNGSGUTSCHEIN_IMAGES.landscapeFreshStart.src}
+              src={getImageSrc(BILDUNGSGUTSCHEIN_IMAGES.landscapeFreshStart, lang)}
               alt={BILDUNGSGUTSCHEIN_IMAGES.landscapeFreshStart.alt[lang]}
               className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
               loading="lazy"
@@ -1309,7 +1310,7 @@ export function AvgsPage() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="w-full max-w-[460px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-100">
                 <img
-                  src={AVGS_IMAGES.landscapeHero.src}
+                  src={getImageSrc(AVGS_IMAGES.landscapeHero, lang)}
                   alt={AVGS_IMAGES.landscapeHero.alt[lang]}
                   className="w-full aspect-square object-cover"
                   loading="eager"
@@ -1455,7 +1456,7 @@ export function AvgsPage() {
 
               <div className="flex justify-center">
                 <img
-                  src={AVGS_IMAGES.squareVideoCall.src}
+                  src={getImageSrc(AVGS_IMAGES.squareVideoCall, lang)}
                   alt={AVGS_IMAGES.squareVideoCall.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -1467,7 +1468,7 @@ export function AvgsPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="flex justify-center order-2 lg:order-1">
                 <img
-                  src={AVGS_IMAGES.squareCvReview.src}
+                  src={getImageSrc(AVGS_IMAGES.squareCvReview, lang)}
                   alt={AVGS_IMAGES.squareCvReview.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -1559,7 +1560,7 @@ export function AvgsPage() {
 
               <div className="flex justify-center">
                 <img
-                  src={AVGS_IMAGES.squareMockInterview.src}
+                  src={getImageSrc(AVGS_IMAGES.squareMockInterview, lang)}
                   alt={AVGS_IMAGES.squareMockInterview.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -1571,7 +1572,7 @@ export function AvgsPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="flex justify-center order-2 lg:order-1">
                 <img
-                  src={AVGS_IMAGES.squareHandshake.src}
+                  src={getImageSrc(AVGS_IMAGES.squareHandshake, lang)}
                   alt={AVGS_IMAGES.squareHandshake.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -1626,7 +1627,7 @@ export function AvgsPage() {
           {/* Landscape Career Banner */}
           <div className="mt-16 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
             <img
-              src={AVGS_IMAGES.landscapeLandJob.src}
+              src={getImageSrc(AVGS_IMAGES.landscapeLandJob, lang)}
               alt={AVGS_IMAGES.landscapeLandJob.alt[lang]}
               className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
               loading="lazy"
@@ -1864,7 +1865,7 @@ export function QcgPage() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="w-full max-w-[460px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-100">
                 <img
-                  src={QCG_IMAGES.landscapeHero.src}
+                  src={getImageSrc(QCG_IMAGES.landscapeHero, lang)}
                   alt={QCG_IMAGES.landscapeHero.alt[lang]}
                   className="w-full aspect-square object-cover"
                   loading="eager"
@@ -2076,7 +2077,7 @@ export function QcgPage() {
           {/* Landscape Handshake Banner */}
           <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
             <img
-              src={QCG_IMAGES.landscapeHandshake.src}
+              src={getImageSrc(QCG_IMAGES.landscapeHandshake, lang)}
               alt={QCG_IMAGES.landscapeHandshake.alt[lang]}
               className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
               loading="lazy"
@@ -2303,7 +2304,7 @@ export function CorporateTrainingPage() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="w-full max-w-[460px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-100">
                 <img
-                  src={CORPORATE_TRAINING_IMAGES.landscapeHero.src}
+                  src={getImageSrc(CORPORATE_TRAINING_IMAGES.landscapeHero, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.landscapeHero.alt[lang]}
                   className="w-full aspect-square object-cover"
                   loading="eager"
@@ -2457,7 +2458,7 @@ export function CorporateTrainingPage() {
 
               <div className="flex justify-center">
                 <img
-                  src={CORPORATE_TRAINING_IMAGES.squareWorkshop.src}
+                  src={getImageSrc(CORPORATE_TRAINING_IMAGES.squareWorkshop, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.squareWorkshop.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -2469,7 +2470,7 @@ export function CorporateTrainingPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="flex justify-center order-2 lg:order-1">
                 <img
-                  src={CORPORATE_TRAINING_IMAGES.squareOnline.src}
+                  src={getImageSrc(CORPORATE_TRAINING_IMAGES.squareOnline, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.squareOnline.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -2561,7 +2562,7 @@ export function CorporateTrainingPage() {
 
               <div className="flex justify-center">
                 <img
-                  src={CORPORATE_TRAINING_IMAGES.squareCoaching.src}
+                  src={getImageSrc(CORPORATE_TRAINING_IMAGES.squareCoaching, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.squareCoaching.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -2573,7 +2574,7 @@ export function CorporateTrainingPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="flex justify-center order-2 lg:order-1">
                 <img
-                  src={CORPORATE_TRAINING_IMAGES.squareRoadmap.src}
+                  src={getImageSrc(CORPORATE_TRAINING_IMAGES.squareRoadmap, lang)}
                   alt={CORPORATE_TRAINING_IMAGES.squareRoadmap.alt[lang]}
                   className="w-full max-w-[480px] aspect-square object-cover rounded-2xl sm:rounded-3xl shadow-md border border-gray-100"
                   loading="lazy"
@@ -2655,7 +2656,7 @@ export function CorporateTrainingPage() {
           {/* Landscape Team Leader Banner */}
           <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
             <img
-              src={CORPORATE_TRAINING_IMAGES.landscapeTeamLeader.src}
+              src={getImageSrc(CORPORATE_TRAINING_IMAGES.landscapeTeamLeader, lang)}
               alt={CORPORATE_TRAINING_IMAGES.landscapeTeamLeader.alt[lang]}
               className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
               loading="lazy"

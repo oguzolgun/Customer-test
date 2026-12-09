@@ -4,7 +4,7 @@ import { useLanguage } from "../context/LanguageContext";
 import { SeoHead, trackClaruswayEvent } from "../components/SeoHead";
 import { Breadcrumb } from "../components/Breadcrumb";
 import { FaqSection } from "../components/FaqSection";
-import { COURSES_HUB_IMAGES } from "../data/pageImagesData";
+import { COURSES_HUB_IMAGES, getImageSrc } from "../data/pageImagesData";
 import {
   ArrowRightIcon,
   CheckCircleIcon,
@@ -485,7 +485,7 @@ export function CoursesHubPage() {
 
             <div className="mt-8 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
               <img
-                src={COURSES_HUB_IMAGES.landscapeHero.src}
+                src={getImageSrc(COURSES_HUB_IMAGES.landscapeHero, lang)}
                 alt={COURSES_HUB_IMAGES.landscapeHero.alt[lang]}
                 className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
                 loading="lazy"
@@ -633,7 +633,7 @@ export function CoursesHubPage() {
           {/* Landscape Alumni Banner */}
           <div className="mt-12 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
             <img
-              src={COURSES_HUB_IMAGES.landscapeAlumni.src}
+              src={getImageSrc(COURSES_HUB_IMAGES.landscapeAlumni, lang)}
               alt={COURSES_HUB_IMAGES.landscapeAlumni.alt[lang]}
               className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
               loading="lazy"
