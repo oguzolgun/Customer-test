@@ -2074,14 +2074,73 @@ export function QcgPage() {
             ))}
           </div>
 
-          {/* Landscape Handshake Banner */}
-          <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-            <img
-              src={getImageSrc(QCG_IMAGES.landscapeHandshake, lang)}
-              alt={QCG_IMAGES.landscapeHandshake.alt[lang]}
-              className="w-full max-h-[380px] sm:max-h-[440px] object-cover"
-              loading="lazy"
-            />
+          {/* Landscape Handshake Banner & Vertical QCG Inquiry Form */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <div className="lg:col-span-7 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
+              <img
+                src={getImageSrc(QCG_IMAGES.landscapeHandshake, lang)}
+                alt={QCG_IMAGES.landscapeHandshake.alt[lang]}
+                className="w-full h-full min-h-[320px] object-cover"
+                loading="lazy"
+              />
+            </div>
+
+            <div id="qcg-form" style={{ backgroundColor: DARK }} className="lg:col-span-5 rounded-3xl p-7 sm:p-8 text-white flex flex-col justify-center">
+              <p className="font-heading text-xl sm:text-2xl font-medium tracking-[-0.02em] mb-2">
+                {isEn
+                  ? "Request a QCG funding calculation for your team"
+                  : "Unverbindliche QCG-Förderprüfung anfordern"}
+              </p>
+              <p className="text-gray-300 text-xs sm:text-sm mb-6 leading-relaxed">
+                {isEn
+                  ? "Clarusway prepares the complete Arbeitgeber-Service documentation for your HR department."
+                  : "Wir unterstützen Personalabteilungen und Beschäftigte bei der Antragstellung über den Arbeitgeber-Service der Agentur für Arbeit."}
+              </p>
+
+              {submitted ? (
+                <div className="bg-white/10 border border-[#e51a59]/40 rounded-xl p-5 text-sm text-[#fde8ef] font-medium">
+                  {isEn
+                    ? "✓ Thank you! A Clarusway corporate QCG advisor will contact you within 24 hours."
+                    : "✓ Vielen Dank! Unser QCG-Unternehmensberater meldet sich innerhalb von 24 Stunden bei Ihnen."}
+                </div>
+              ) : (
+                <form onSubmit={handleQcgSubmit} className="flex flex-col gap-3.5">
+                  <input
+                    type="text"
+                    required
+                    autoComplete="name"
+                    value={contactName}
+                    onChange={(e) => setContactName(e.target.value)}
+                    placeholder={isEn ? "Your name *" : "Ihr Name *"}
+                    className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-400"
+                  />
+                  <input
+                    type="text"
+                    autoComplete="organization"
+                    value={company}
+                    onChange={(e) => setCompany(e.target.value)}
+                    placeholder={isEn ? "Company name" : "Unternehmen"}
+                    className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-400"
+                  />
+                  <input
+                    type="email"
+                    required
+                    autoComplete="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    placeholder={isEn ? "Work email *" : "Geschäftliche E-Mail *"}
+                    className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-400"
+                  />
+                  <button
+                    type="submit"
+                    style={{ backgroundColor: PRIMARY }}
+                    className="w-full text-white font-medium px-6 py-3 rounded-xl text-sm hover:opacity-95 cursor-pointer"
+                  >
+                    {isEn ? "Request QCG consultation" : "QCG-Beratung anfordern"}
+                  </button>
+                </form>
+              )}
+            </div>
           </div>
         </div>
       </section>
@@ -2099,68 +2158,6 @@ export function QcgPage() {
         }
         trackingSource="qcg_faq"
       />
-
-      {/* QCG Inquiry Form */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div id="qcg-form" style={{ backgroundColor: DARK }} className="rounded-3xl p-8 sm:p-10 text-white max-w-4xl mx-auto">
-            <p className="font-heading text-2xl font-medium tracking-[-0.02em] mb-2">
-              {isEn
-                ? "Request a QCG funding calculation for your team"
-                : "Unverbindliche QCG-Förderprüfung anfordern"}
-            </p>
-            <p className="text-gray-300 text-xs sm:text-sm mb-6">
-              {isEn
-                ? "Clarusway prepares the complete Arbeitgeber-Service documentation for your HR department."
-                : "Wir unterstützen Personalabteilungen und Beschäftigte bei der Antragstellung über den Arbeitgeber-Service der Agentur für Arbeit."}
-            </p>
-
-            {submitted ? (
-              <div className="bg-white/10 border border-[#e51a59]/40 rounded-xl p-5 text-sm text-[#fde8ef] font-medium">
-                {isEn
-                  ? "✓ Thank you! A Clarusway corporate QCG advisor will contact you within 24 hours."
-                  : "✓ Vielen Dank! Unser QCG-Unternehmensberater meldet sich innerhalb von 24 Stunden bei Ihnen."}
-              </div>
-            ) : (
-              <form onSubmit={handleQcgSubmit} className="grid sm:grid-cols-2 gap-4">
-                <input
-                  type="text"
-                  required
-                  autoComplete="name"
-                  value={contactName}
-                  onChange={(e) => setContactName(e.target.value)}
-                  placeholder={isEn ? "Your name *" : "Ihr Name *"}
-                  className="bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-400"
-                />
-                <input
-                  type="text"
-                  autoComplete="organization"
-                  value={company}
-                  onChange={(e) => setCompany(e.target.value)}
-                  placeholder={isEn ? "Company name" : "Unternehmen"}
-                  className="bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-400"
-                />
-                <input
-                  type="email"
-                  required
-                  autoComplete="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder={isEn ? "Work email *" : "Geschäftliche E-Mail *"}
-                  className="bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-400"
-                />
-                <button
-                  type="submit"
-                  style={{ backgroundColor: PRIMARY }}
-                  className="text-white font-medium px-6 py-3 rounded-xl text-sm hover:opacity-95 cursor-pointer"
-                >
-                  {isEn ? "Request QCG consultation" : "QCG-Beratung anfordern"}
-                </button>
-              </form>
-            )}
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
