@@ -2,9 +2,8 @@ import React, { useEffect, useRef, useState } from "react";
 
 // ============================================================================
 // IT ORIENTATION — "5 WEEKS · 5 IT FIELDS" PARTICLE GLOBE
-// Same visual language as the homepage ClaruswayHeroShowpiece globe
-// (plum dome, rose land particles, pulsing Germany, orbit ring), plus an
-// icon of the active week formed by bright particles on the globe's face.
+// The active week's icon drawn in loose, frayed particles (homepage palette);
+// particles on the right peel away from the icon, like the homepage wave.
 // ============================================================================
 
 type IconId = "full-stack" | "testing" | "cyber" | "cloud" | "ai";
@@ -46,8 +45,6 @@ function WeekIcon({ id, className = "w-4 h-4" }: { id: IconId; className?: strin
     </svg>
   );
 }
-
-const GERMANY: [number, number] = [51.2, 9.0];
 
 // Seeded RNG for stable particle layouts
 function makeRng(seed: number) {
@@ -105,12 +102,11 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
     morphRef.current?.(active);
   }, [active]);
 
-  // THREE.JS SCENE
+  // THREE.JS SCENE — icon-only particle cloud, frayed, drifting off to the right
   useEffect(() => {
     const THREE = (window as any).THREE;
     if (!THREE || !canvasRef.current || !containerRef.current) return;
 
-    const DEG = Math.PI / 180;
     const REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const MOBILE = window.innerWidth < 640;
     const container = containerRef.current;
@@ -124,279 +120,120 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
     const PR = renderer.getPixelRatio();
 
     const scene = new THREE.Scene();
-    const R = 3.6;
-    const ORBIT_R = R * 1.16;
+    const S = 3.3; // icon half-size in world units
     const FOV = 34;
     const tanHalf = Math.tan((FOV * Math.PI) / 360);
     const camZ = (w: number, h: number) => {
       const aspect = w / Math.max(1, h);
-      const need = ORBIT_R * 1.08;
-      return Math.max(need / tanHalf, need / (aspect * tanHalf));
+      const needH = S * 1.25;
+      const needW = S * 1.45; // room for the drift on the right
+      return Math.max(needH / tanHalf, needW / (aspect * tanHalf));
     };
     const camera = new THREE.PerspectiveCamera(FOV, W / H, 0.1, 100);
-    camera.position.set(0, 0, camZ(W, H));
-    camera.lookAt(0, 0, 0);
+    camera.position.set(0.35, 0, camZ(W, H));
+    camera.lookAt(0.35, 0, 0);
 
-    const llToVec3 = (lat: number, lon: number, r: number) => {
-      const phi = (90 - lat) * DEG;
-      const th = (lon + 180) * DEG;
-      return new THREE.Vector3(-r * Math.sin(phi) * Math.cos(th), r * Math.cos(phi), r * Math.sin(phi) * Math.sin(th));
-    };
+    const group = new THREE.Group();
+    scene.add(group);
 
-    // Globe group (rotates); Germany starts facing the viewer, as on the homepage
-    const globe = new THREE.Group();
-    scene.add(globe);
-    const BASE_Y = -Math.PI / 2 - GERMANY[1] * DEG;
-    globe.rotation.x = 0.38;
-    globe.rotation.y = BASE_Y;
-    const gerDir = llToVec3(GERMANY[0], GERMANY[1], 1).normalize();
+    const N = MOBILE ? 4200 : 7000;
+    const rnd = makeRng(4242);
 
-    const uMouseLocal = { value: gerDir.clone() };
-    const uHover = { value: 0 };
-    const uReduced = { value: REDUCED ? 1 : 0 };
-    const uTime = { value: 0 };
-    const uIntro = { value: REDUCED ? Math.PI : 0.1 };
-
-    // --- Plum dome (homepage colours, without the wave erosion) ---
-    const domeGeo = new THREE.SphereGeometry(R * 0.965, 64, 64);
-    const domeMat = new THREE.ShaderMaterial({
-      transparent: true,
-      depthWrite: false,
-      uniforms: { uTime, uMouseLocal, uHover, uReduced },
-      vertexShader: `
-        varying vec3 vNormal; varying vec3 vView; varying vec3 vObjPos;
-        void main() {
-          vObjPos = normalize(position);
-          vec4 mv = modelViewMatrix * vec4(position, 1.0);
-          vNormal = normalize(normalMatrix * normal);
-          vView = normalize(-mv.xyz);
-          gl_Position = projectionMatrix * mv;
-        }`,
-      fragmentShader: `
-        uniform float uTime; uniform vec3 uMouseLocal; uniform float uHover; uniform float uReduced;
-        varying vec3 vNormal; varying vec3 vView; varying vec3 vObjPos;
-        void main() {
-          float t = uTime * 0.55 * (1.0 - uReduced);
-          float ndotv = clamp(dot(vNormal, vView), 0.0, 1.0);
-          float alpha = 0.92 * smoothstep(0.05, 0.46, ndotv);
-          vec3 p = normalize(vObjPos);
-          float hoverInfluence = uHover * exp(-length(p - normalize(uMouseLocal)) * 4.2);
-          vec3 q = vec3(sin(p.y * 3.4 + p.z * 2.1 + t * 0.6), sin(p.z * 3.1 - p.x * 2.6 + t * 0.5), sin(p.x * 2.9 + p.y * 2.4 - t * 0.45));
-          float flow = smoothstep(-0.4, 0.85, sin(p.x * 3.8 + q.y * 2.1 + t * 0.4) * cos(p.y * 3.4 - q.z * 1.9));
-          vec3 plumAbyss = vec3(0.176, 0.106, 0.239);
-          vec3 plumCenter = vec3(0.490, 0.118, 0.298);
-          vec3 wineCurrent = vec3(0.820, 0.145, 0.369);
-          vec3 crimsonGlow = vec3(0.957, 0.447, 0.714);
-          vec3 base = mix(plumAbyss, plumCenter, pow(max(ndotv, 0.0001), 0.65));
-          base = mix(base, wineCurrent, flow * 0.62);
-          base += crimsonGlow * hoverInfluence * 0.24;
-          gl_FragColor = vec4(base, alpha);
-        }`,
-    });
-    globe.add(new THREE.Mesh(domeGeo, domeMat));
-
-    // --- Rose halo ---
-    const haloGeo = new THREE.SphereGeometry(R * 1.11, 48, 48);
-    const haloMat = new THREE.ShaderMaterial({
-      side: THREE.BackSide,
-      transparent: true,
-      depthWrite: false,
-      uniforms: { uHover },
-      vertexShader: `varying vec3 vNormal; void main(){ vNormal = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
-      fragmentShader: `
-        uniform float uHover; varying vec3 vNormal;
-        void main(){
-          float rim = max(0.66 - dot(vNormal, vec3(0.0,0.0,1.0)), 0.0);
-          vec3 c = mix(vec3(0.898,0.145,0.310), vec3(0.949,0.651,0.737), 0.35);
-          gl_FragColor = vec4(c, rim*rim*rim*0.38*(0.22 + 0.08*uHover));
-        }`,
-    });
-    globe.add(new THREE.Mesh(haloGeo, haloMat));
-
-    // --- Land particles from the same earth-water mask, Germany pulses ---
-    let landGeo: any = null;
-    let landMat: any = null;
-    let disposed = false;
-    const buildLand = (mask: Uint8ClampedArray | null, mw: number, mh: number) => {
-      if (disposed || landGeo) return;
-      const n = MOBILE ? 9000 : 14000;
-      const pos: number[] = [];
-      const ger: number[] = [];
-      const seeds: number[] = [];
-      const rnd = makeRng(1337);
-      for (let i = 0; i < n; i++) {
-        const y = 1 - (i / (n - 1)) * 2;
-        const rr = Math.sqrt(Math.max(0, 1 - y * y));
-        const th = i * 2.399963229728653;
-        const x = Math.cos(th) * rr;
-        const z = Math.sin(th) * rr;
-        if (mask) {
-          const lat = Math.asin(y) / DEG;
-          const lon = Math.atan2(-z, x) / DEG;
-          const mx = Math.floor(((lon + 180) / 360) * mw) % mw;
-          const my = Math.min(mh - 1, Math.floor(((90 - lat) / 180) * mh));
-          if (mask[(my * mw + mx) * 4] > 110) continue;
-        }
-        const r = R + 0.015;
-        pos.push(x * r, y * r, z * r);
-        const d = Math.acos(Math.min(1, Math.max(-1, x * gerDir.x + y * gerDir.y + z * gerDir.z))) / DEG;
-        ger.push(d < 12 ? 1 : 0);
-        seeds.push(rnd());
-      }
-      landGeo = new THREE.BufferGeometry();
-      landGeo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
-      landGeo.setAttribute("aIsGermany", new THREE.Float32BufferAttribute(ger, 1));
-      landGeo.setAttribute("aSeed", new THREE.Float32BufferAttribute(seeds, 1));
-      landMat = new THREE.ShaderMaterial({
-        transparent: true,
-        depthWrite: false,
-        uniforms: { uTime, uPR: { value: PR }, uIntro, uGer: { value: gerDir }, uMouseLocal, uHover },
-        vertexShader: `
-          attribute float aIsGermany; attribute float aSeed;
-          uniform float uTime; uniform float uPR; uniform float uIntro; uniform vec3 uGer; uniform vec3 uMouseLocal; uniform float uHover;
-          varying float vAlpha; varying vec3 vColor;
-          void main(){
-            vec3 pn = normalize(position);
-            float hoverPush = uHover * exp(-length(pn - normalize(uMouseLocal)) * 4.5);
-            vec4 wp = modelMatrix * vec4(position + pn * hoverPush * 0.14, 1.0);
-            vec4 mv = viewMatrix * wp;
-            vec3 vn = normalize(normalMatrix * pn);
-            float facing = dot(vn, normalize(-mv.xyz));
-            float front = smoothstep(-0.18, 0.25, facing);
-            float sweep = 1.0 - smoothstep(uIntro - 0.15, uIntro + 0.25, acos(clamp(dot(pn, uGer), -1.0, 1.0)));
-            if (aIsGermany > 0.5) {
-              vColor = mix(vec3(0.898,0.145,0.310), vec3(1.0,0.88,0.94), 0.22 + 0.22*sin(uTime*3.2));
-              vAlpha = front * sweep * (0.92 + 0.08*sin(uTime*3.5));
-            } else {
-              vColor = mix(vec3(0.949,0.651,0.737), vec3(0.992,0.914,1.0), aSeed*0.45 + hoverPush*0.4);
-              vAlpha = mix(0.5, 0.9, pow(max(facing,0.0001), 0.65)) * front * sweep;
-            }
-            gl_PointSize = (aIsGermany > 0.5 ? 2.35 : (1.35 + hoverPush*0.7)) * uPR * (14.5 / -mv.z);
-            gl_Position = projectionMatrix * mv;
-          }`,
-        fragmentShader: `
-          varying float vAlpha; varying vec3 vColor;
-          void main(){ if (vAlpha <= 0.01) discard; float d = length(gl_PointCoord - 0.5); if (d > 0.5) discard;
-            gl_FragColor = vec4(vColor, vAlpha * (1.0 - smoothstep(0.16, 0.5, d))); }`,
-      });
-      globe.add(new THREE.Points(landGeo, landMat));
-    };
-    const img = new Image();
-    img.crossOrigin = "anonymous";
-    img.onload = () => {
-      const c = document.createElement("canvas");
-      c.width = 1024;
-      c.height = 512;
-      const g = c.getContext("2d");
-      if (!g) return buildLand(null, 1024, 512);
-      g.drawImage(img, 0, 0, 1024, 512);
-      try {
-        buildLand(g.getImageData(0, 0, 1024, 512).data, 1024, 512);
-      } catch {
-        buildLand(null, 1024, 512);
-      }
-    };
-    img.onerror = () => buildLand(null, 1024, 512);
-    img.src = "/images/earth-water.png";
-
-    // --- Orbit ring (solid hairline + dashed line), as on the homepage ---
-    const orbit = new THREE.Group();
-    orbit.rotation.x = 0.32;
-    orbit.rotation.z = -0.12;
-    scene.add(orbit);
-    const torusGeo = new THREE.TorusGeometry(ORBIT_R, 0.04, 8, 180);
-    torusGeo.rotateX(Math.PI / 2);
-    const torusMat = new THREE.MeshBasicMaterial({ color: 0xe5254f, transparent: true, opacity: 0.1, depthWrite: false });
-    orbit.add(new THREE.Mesh(torusGeo, torusMat));
-    const dashPts: any[] = [];
-    for (let i = 0; i <= 360; i++) {
-      const a = (i / 360) * Math.PI * 2;
-      dashPts.push(new THREE.Vector3(Math.cos(a) * ORBIT_R * 1.036, 0, Math.sin(a) * ORBIT_R * 1.036));
-    }
-    const dashGeo = new THREE.BufferGeometry().setFromPoints(dashPts);
-    const dashMat = new THREE.LineDashedMaterial({ color: 0xa62357, dashSize: 0.13, gapSize: 0.13, transparent: true, opacity: 0.32, depthWrite: false });
-    const dashLine = new THREE.Line(dashGeo, dashMat);
-    dashLine.computeLineDistances();
-    orbit.add(dashLine);
-    // A small satellite travelling on the orbit
-    const satGeo = new THREE.SphereGeometry(0.11, 16, 16);
-    const satMat = new THREE.MeshBasicMaterial({ color: 0xe51a59 });
-    const sat = new THREE.Mesh(satGeo, satMat);
-    orbit.add(sat);
-
-    // --- Week icon: bright particles lying on the globe's face (camera-facing) ---
-    const NI = MOBILE ? 2200 : 3400;
-    const ICON_SCALE = R * 0.6;
-    const LIFT = 0.28;
+    // Frayed targets: icon stroke + a loose halo of stray particles around it
     const targets = WEEK_ICONS.map((id, k) => {
-      const flat = sampleIcon(ICON_PATHS[id], NI, 21 + k);
-      const t = new Float32Array(NI * 3);
-      for (let i = 0; i < NI; i++) {
-        const x = flat[i * 2] * ICON_SCALE;
-        const y = flat[i * 2 + 1] * ICON_SCALE;
-        t[i * 3] = x;
-        t[i * 3 + 1] = y;
-        t[i * 3 + 2] = Math.sqrt(Math.max(0, R * R - x * x - y * y)) + LIFT + (Math.random() - 0.5) * 0.12;
+      const flat = sampleIcon(ICON_PATHS[id], N, 21 + k);
+      const r2 = makeRng(77 + k);
+      const t = new Float32Array(N * 3);
+      for (let i = 0; i < N; i++) {
+        const gx = r2() + r2() + r2() - 1.5; // ~gaussian
+        const gy = r2() + r2() + r2() - 1.5;
+        const stray = r2() < 0.22 ? 0.55 + r2() * 0.9 : 0.12; // some particles wander off the line
+        t[i * 3] = flat[i * 2] * S + gx * stray * 0.45;
+        t[i * 3 + 1] = flat[i * 2 + 1] * S + gy * stray * 0.45;
+        t[i * 3 + 2] = (r2() - 0.5) * S * 0.45 * (0.4 + stray);
       }
       return t;
     });
-    const cur = new Float32Array(NI * 3);
-    const from = new Float32Array(NI * 3);
-    const seed = new Float32Array(NI);
-    const dir = new Float32Array(NI * 3);
-    const rnd = makeRng(4242);
-    // Start: all icon particles gathered at Germany, so the first icon "rises" out of it
-    globe.updateMatrixWorld();
-    const gerWorld = gerDir.clone().multiplyScalar(R + LIFT).applyMatrix4(globe.matrixWorld);
-    for (let i = 0; i < NI; i++) {
+
+    const cur = new Float32Array(N * 3);
+    const from = new Float32Array(N * 3);
+    const seed = new Float32Array(N);
+    const rand3 = new Float32Array(N * 3);
+    const dir = new Float32Array(N * 3);
+    for (let i = 0; i < N; i++) {
       seed[i] = rnd();
+      rand3[i * 3] = rnd();
+      rand3[i * 3 + 1] = rnd();
+      rand3[i * 3 + 2] = rnd();
       const u = rnd() * 2 - 1;
       const a = rnd() * Math.PI * 2;
       const q = Math.sqrt(1 - u * u);
-      dir[i * 3] = Math.cos(a) * q;
+      dir[i * 3] = Math.cos(a) * q + 0.35;
       dir[i * 3 + 1] = u * 0.8;
-      dir[i * 3 + 2] = Math.abs(Math.sin(a) * q);
-      cur[i * 3] = gerWorld.x + (rnd() - 0.5) * 0.3;
-      cur[i * 3 + 1] = gerWorld.y + (rnd() - 0.5) * 0.3;
-      cur[i * 3 + 2] = gerWorld.z + (rnd() - 0.5) * 0.3;
+      dir[i * 3 + 2] = Math.sin(a) * q;
+      // start as a loose cloud
+      cur[i * 3] = (rnd() - 0.5) * S * 2.4;
+      cur[i * 3 + 1] = (rnd() - 0.5) * S * 2.0;
+      cur[i * 3 + 2] = (rnd() - 0.5) * S;
     }
-    const iconGeo = new THREE.BufferGeometry();
-    const iconPos = new THREE.BufferAttribute(cur, 3);
-    iconPos.setUsage(THREE.DynamicDrawUsage);
-    iconGeo.setAttribute("position", iconPos);
-    iconGeo.setAttribute("aSeed", new THREE.BufferAttribute(seed, 1));
-    const uMouseWorld = { value: new THREE.Vector3(99, 99, 0) };
-    const iconMat = new THREE.ShaderMaterial({
+    const geo = new THREE.BufferGeometry();
+    const posAttr = new THREE.BufferAttribute(cur, 3);
+    posAttr.setUsage(THREE.DynamicDrawUsage);
+    geo.setAttribute("position", posAttr);
+    geo.setAttribute("aSeed", new THREE.BufferAttribute(seed, 1));
+    geo.setAttribute("aRand", new THREE.BufferAttribute(rand3, 3));
+
+    const uTime = { value: 0 };
+    const uHover = { value: 0 };
+    const uMouse = { value: new THREE.Vector3(99, 99, 0) };
+    const mat = new THREE.ShaderMaterial({
       transparent: true,
       depthWrite: false,
-      uniforms: { uTime, uPR: { value: PR }, uMouseWorld, uHover, uR: { value: R } },
+      uniforms: { uTime, uHover, uMouse, uPR: { value: PR }, uS: { value: S }, uReduced: { value: REDUCED ? 1 : 0 } },
       vertexShader: `
-        attribute float aSeed;
-        uniform float uTime; uniform float uPR; uniform vec3 uMouseWorld; uniform float uHover; uniform float uR;
+        attribute float aSeed; attribute vec3 aRand;
+        uniform float uTime; uniform float uHover; uniform vec3 uMouse; uniform float uPR; uniform float uS; uniform float uReduced;
         varying float vAlpha; varying vec3 vColor;
         void main(){
           vec3 p = position;
-          float d = distance(p.xy, uMouseWorld.xy);
-          float h = uHover * exp(-d*d*0.5);
-          p += normalize(p + 1e-4) * h * 0.35;
+          float t = uTime * (1.0 - uReduced);
+          float nx = clamp(p.x / uS, -1.2, 1.4);
+
+          // living jitter (more on the right side)
+          float side = smoothstep(-0.6, 1.0, nx);
+          p += vec3(sin(t*1.1 + aRand.x*24.0), cos(t*0.95 + aRand.y*22.0), sin(t*1.05 + aRand.z*26.0)) * (0.03 + 0.07*side);
+
+          // drift: right-side particles peel away to the right in loops, then return to the icon
+          float drifter = step(0.42, aRand.x) * smoothstep(-0.45, 0.8, nx + (aRand.y - 0.5) * 0.6);
+          float ph = fract(t * (0.07 + 0.12 * aRand.z) + aSeed);
+          float travel = drifter * ph * ph;
+          p += vec3(1.0, (aRand.y - 0.5) * 0.9, (aRand.z - 0.5) * 0.7) * travel * uS * 1.25;
+          p.y += sin(t * 0.8 + aSeed * 12.0) * travel * 0.45;
+
+          // hover ripple
+          float d = distance(p.xy, uMouse.xy);
+          float h = uHover * exp(-d*d*0.6);
+          p.xy += normalize(p.xy - uMouse.xy + 1e-4) * h * 0.35;
+
           vec4 mv = modelViewMatrix * vec4(p, 1.0);
-          float tw = 0.78 + 0.22 * sin(uTime * 2.2 + aSeed * 30.0);
-          vec3 mist = vec3(0.996, 0.93, 0.97);
-          vec3 pink = vec3(0.957, 0.447, 0.714);
-          vColor = mix(mist, pink, step(0.78, aSeed) * 0.8 + h * 0.4);
-          float depth = smoothstep(-uR * 0.2, uR, p.z);
-          vAlpha = (0.55 + 0.45 * depth) * tw;
-          gl_PointSize = (1.75 + aSeed * 0.9 + h * 0.8) * uPR * (14.5 / -mv.z);
+          float depth = smoothstep(-uS*0.4, uS*0.4, p.z);
+          vec3 wine = vec3(0.541, 0.110, 0.290);   // #8A1C4A
+          vec3 berry = vec3(0.898, 0.102, 0.349);  // #E51A59
+          vec3 rose = vec3(0.949, 0.651, 0.737);   // #F2A6BC
+          vColor = mix(rose, wine, depth * 0.85);
+          vColor = mix(vColor, berry, step(0.8, aSeed) * 0.75 + h * 0.4);
+          vColor = mix(vColor, mix(rose, berry, aRand.z * 0.6), travel * 0.6);
+          float fadeOut = 1.0 - smoothstep(0.55, 1.0, ph) * drifter;
+          vAlpha = mix(0.45, 0.95, depth) * fadeOut * (1.0 - travel * 0.2);
+          gl_PointSize = (1.3 + aSeed * 0.95 + h * 0.7) * uPR * (16.0 / -mv.z) * (1.0 - travel * 0.25);
           gl_Position = projectionMatrix * mv;
         }`,
       fragmentShader: `
         varying float vAlpha; varying vec3 vColor;
-        void main(){ float d = length(gl_PointCoord - 0.5); if (d > 0.5) discard;
-          gl_FragColor = vec4(vColor, vAlpha * (1.0 - smoothstep(0.12, 0.5, d))); }`,
+        void main(){ if (vAlpha <= 0.01) discard; float d = length(gl_PointCoord - 0.5); if (d > 0.5) discard;
+          gl_FragColor = vec4(vColor, vAlpha * (1.0 - smoothstep(0.14, 0.5, d))); }`,
     });
-    const iconPts = new THREE.Points(iconGeo, iconMat);
-    iconPts.renderOrder = 10;
-    scene.add(iconPts);
+    group.add(new THREE.Points(geo, mat));
 
     let time = 0;
     let morphTarget: Float32Array | null = null;
@@ -408,52 +245,32 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
       from.set(cur);
       morphTarget = t;
       morphStart = time;
-      morphDur = REDUCED ? 0.01 : 1.7;
+      morphDur = REDUCED ? 0.01 : 1.8;
     };
     morphRef.current = morphTo;
 
-    // --- Pointer: hover ripple + drag-to-rotate ---
+    // Pointer: ripple + drag to turn
     let dragging = false;
     let lastX = 0;
-    let lastY = 0;
-    let velY = 0;
-    let velX = 0;
+    let vel = 0;
+    let ry = 0;
     let hoverTarget = 0;
     const ray = new THREE.Vector3();
-    const hit = new THREE.Vector3();
     const onMove = (e: PointerEvent) => {
       const b = canvas.getBoundingClientRect();
       if (b.width <= 0) return;
-      const nx = ((e.clientX - b.left) / b.width) * 2 - 1;
-      const ny = -((e.clientY - b.top) / b.height) * 2 + 1;
-      ray.set(nx, ny, 0.5).unproject(camera).sub(camera.position).normalize();
-      // plane z = 0 (icon hover)
-      const tp = -camera.position.z / ray.z;
-      uMouseWorld.value.copy(camera.position).addScaledVector(ray, tp);
-      // sphere hit (land/dome hover)
-      const bdot = camera.position.dot(ray);
-      const cterm = camera.position.dot(camera.position) - R * R;
-      const disc = bdot * bdot - cterm;
-      if (disc >= 0) {
-        hit.copy(camera.position).addScaledVector(ray, -bdot - Math.sqrt(disc));
-        globe.updateMatrixWorld();
-        globe.worldToLocal(hit);
-        uMouseLocal.value.copy(hit).normalize();
-        hoverTarget = 1;
-      } else hoverTarget = 0.4;
+      ray.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1, 0.5).unproject(camera).sub(camera.position).normalize();
+      uMouse.value.copy(camera.position).addScaledVector(ray, -camera.position.z / ray.z);
+      hoverTarget = 1;
       if (dragging) {
-        velY = (e.clientX - lastX) * 0.005;
-        velX = (e.clientY - lastY) * 0.003;
+        vel = (e.clientX - lastX) * 0.005;
         lastX = e.clientX;
-        lastY = e.clientY;
-        globe.rotation.y += velY;
-        globe.rotation.x = Math.max(0.1, Math.min(0.7, globe.rotation.x + velX));
+        ry = Math.max(-0.9, Math.min(0.9, ry + vel));
       }
     };
     const onDown = (e: PointerEvent) => {
       dragging = true;
       lastX = e.clientX;
-      lastY = e.clientY;
       if (e.pointerType !== "touch") canvas.setPointerCapture(e.pointerId);
     };
     const onUp = () => {
@@ -469,10 +286,8 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
     canvas.addEventListener("pointercancel", onUp);
     canvas.addEventListener("pointerleave", onLeave);
 
-    // --- Loop (paused while off-screen) ---
     let raf = 0;
     let last = 0;
-    let introP = REDUCED ? 1 : 0;
     const frame = (now: number) => {
       raf = requestAnimationFrame(frame);
       const dt = last ? Math.min((now - last) / 1000, 0.05) : 0.016;
@@ -480,41 +295,30 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
       time += dt;
       uTime.value = time;
 
-      if (introP < 1) {
-        introP = Math.min(1, introP + dt / 2.2);
-        uIntro.value = introP * Math.PI * 1.15;
-      }
-
-      if (!dragging && !REDUCED) {
-        velY *= 0.94;
-        velX *= 0.94;
-        // slow spin, gently drawn back so Germany stays near the front
-        const drift = (BASE_Y + Math.sin(time * 0.18) * 0.55 - globe.rotation.y) * 0.004;
-        globe.rotation.y += velY + drift + dt * 0.02;
-      }
-      if (!REDUCED) {
-        const a = time * 0.42;
-        sat.position.set(Math.cos(a) * ORBIT_R * 1.036, 0, Math.sin(a) * ORBIT_R * 1.036);
-      } else sat.position.set(ORBIT_R * 1.036, 0, 0);
-
       if (morphTarget) {
         const e = (time - morphStart) / morphDur;
         let done = true;
-        for (let i = 0; i < NI; i++) {
-          let k = (e - seed[i] * 0.35) / 0.65;
+        for (let i = 0; i < N; i++) {
+          let k = (e - seed[i] * 0.4) / 0.6;
           k = k < 0 ? 0 : k > 1 ? 1 : k;
           if (k < 1) done = false;
           k = k * k * (3 - 2 * k);
-          const burst = Math.sin(k * Math.PI) * (0.35 + seed[i]) * 0.9;
+          const burst = Math.sin(k * Math.PI) * (0.4 + seed[i]) * 1.1;
           for (let j = 0; j < 3; j++) {
             const q = i * 3 + j;
             cur[q] = from[q] + (morphTarget[q] - from[q]) * k + dir[q] * burst;
           }
         }
-        iconPos.needsUpdate = true;
+        posAttr.needsUpdate = true;
         if (done) morphTarget = null;
       }
 
+      if (!dragging) {
+        vel *= 0.92;
+        ry *= 0.985;
+      }
+      group.rotation.y = ry + (REDUCED ? 0 : Math.sin(time * 0.35) * 0.14);
+      group.rotation.x = REDUCED ? 0 : Math.sin(time * 0.27) * 0.08;
       uHover.value += (hoverTarget - uHover.value) * 0.08;
       renderer.render(scene, camera);
     };
@@ -541,11 +345,9 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
     });
     ro.observe(container);
 
-    // First icon rises out of Germany
-    const firstT = window.setTimeout(() => morphTo(0), REDUCED ? 0 : 900);
+    const firstT = window.setTimeout(() => morphTo(0), REDUCED ? 0 : 500);
 
     return () => {
-      disposed = true;
       morphRef.current = null;
       window.clearTimeout(firstT);
       stop();
@@ -556,9 +358,8 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
       canvas.removeEventListener("pointerup", onUp);
       canvas.removeEventListener("pointercancel", onUp);
       canvas.removeEventListener("pointerleave", onLeave);
-      [domeGeo, domeMat, haloGeo, haloMat, torusGeo, torusMat, dashGeo, dashMat, satGeo, satMat, iconGeo, iconMat].forEach((o: any) => o.dispose());
-      landGeo?.dispose();
-      landMat?.dispose();
+      geo.dispose();
+      mat.dispose();
       renderer.dispose();
     };
   }, []);
@@ -630,7 +431,7 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
             <canvas
               ref={canvasRef}
               className="w-full h-full block cursor-grab active:cursor-grabbing touch-pan-y"
-              aria-label={isEn ? "Particle globe showing the icon of the current course week" : "Partikel-Globus mit dem Symbol der aktuellen Kurswoche"}
+              aria-label={isEn ? "Particle cloud showing the icon of the current course week" : "Partikelwolke mit dem Symbol der aktuellen Kurswoche"}
             />
             {activeWeek && (
               <div className="absolute left-1/2 bottom-1 -translate-x-1/2 pointer-events-none">
