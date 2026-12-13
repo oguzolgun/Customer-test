@@ -91,10 +91,10 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
   const [paused, setPaused] = useState(false);
   const count = Math.min(weeks.length, WEEK_ICONS.length);
 
-  // Auto-advance every 4.5s like the homepage globe; pauses on hover/focus
+  // Auto-advance every 5.5s; pauses on hover/focus
   useEffect(() => {
     if (paused || count < 2) return;
-    const t = setInterval(() => setActive((a) => (a + 1) % count), 4500);
+    const t = setInterval(() => setActive((a) => (a + 1) % count), 5500);
     return () => clearInterval(t);
   }, [paused, count]);
 
@@ -245,7 +245,7 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
       from.set(cur);
       morphTarget = t;
       morphStart = time;
-      morphDur = REDUCED ? 0.01 : 1.8;
+      morphDur = REDUCED ? 0.01 : 1.1;
     };
     morphRef.current = morphTo;
 
@@ -290,7 +290,7 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
     let last = 0;
     const frame = (now: number) => {
       raf = requestAnimationFrame(frame);
-      const dt = last ? Math.min((now - last) / 1000, 0.05) : 0.016;
+      const dt = last ? Math.min((now - last) / 1000, 0.25) : 0.016;
       last = now;
       time += dt;
       uTime.value = time;
@@ -299,11 +299,11 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
         const e = (time - morphStart) / morphDur;
         let done = true;
         for (let i = 0; i < N; i++) {
-          let k = (e - seed[i] * 0.4) / 0.6;
+          let k = (e - seed[i] * 0.3) / 0.7;
           k = k < 0 ? 0 : k > 1 ? 1 : k;
           if (k < 1) done = false;
           k = k * k * (3 - 2 * k);
-          const burst = Math.sin(k * Math.PI) * (0.4 + seed[i]) * 1.1;
+          const burst = Math.sin(k * Math.PI) * (0.3 + seed[i]) * 0.45;
           for (let j = 0; j < 3; j++) {
             const q = i * 3 + j;
             cur[q] = from[q] + (morphTarget[q] - from[q]) * k + dir[q] * burst;
