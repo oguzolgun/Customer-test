@@ -10,6 +10,7 @@ import { Breadcrumb } from "../components/Breadcrumb";
 import { ProgramSelector } from "../components/ProgramSelector";
 import { TrustKeyFactsBar, getIconForCourseInfoStrip } from "../components/TrustKeyFactsBar";
 import { FaqSection } from "../components/FaqSection";
+import OrientationWeeksGlobe from "../components/OrientationWeeksGlobe";
 import {
   CheckCircleIcon,
   ArrowRightIcon,
@@ -602,7 +603,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
             </section>
           )}
         </>
-      ) : null}
+      ) : (
+        <OrientationWeeksGlobe weeks={data.modules} lang={lang} />
+      )}
 
       {/* =====================================================================
           5. MÜFREDAT / CURRICULUM + PDF DOWNLOAD (Components B5 + B6) — H2: curriculumH2
