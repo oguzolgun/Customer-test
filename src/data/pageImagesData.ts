@@ -759,3 +759,46 @@ export const CORPORATE_TRAINING_IMAGES = {
     },
   },
 };
+
+export const HOME_IMAGES = {
+  landscapeBildungsgutschein: {
+    src: "/images/home/it-training-bildungsgutschein-online.webp",
+    srcDe: "/images/startseite/it-weiterbildung-bildungsgutschein-online.webp",
+    width: 1672,
+    height: 941,
+    alt: {
+      de: "IT Weiterbildung online mit Bildungsgutschein, 100 % gefördert",
+      en: "Online IT training with Bildungsgutschein, 100% funded",
+    },
+  },
+  landscapeLiveOnline: {
+    src: "/images/home/live-online-it-training-hands-on.webp",
+    srcDe: "/images/startseite/it-weiterbildung-live-online-praxisnah.webp",
+    width: 1672,
+    height: 941,
+    alt: {
+      de: "IT Weiterbildung live online und praxisnah",
+      en: "Live online, hands-on IT training",
+    },
+  },
+  squareFunding: {
+    src: "/images/home/it-training-funding-bildungsgutschein-avgs-qcg.webp",
+    srcDe: "/images/startseite/foerderung-bildungsgutschein-avgs-qcg-beratung.webp",
+    width: 1254,
+    height: 1254,
+    alt: {
+      de: "Förderung der IT Weiterbildung mit Bildungsgutschein, AVGS oder QCG",
+      en: "IT training funding with Bildungsgutschein, AVGS or QCG",
+    },
+  },
+  squareMentors: {
+    src: "/images/home/it-training-learning-with-mentors.webp",
+    srcDe: "/images/startseite/it-weiterbildung-lernen-mit-mentoren.webp",
+    width: 1254,
+    height: 1254,
+    alt: {
+      de: "IT Weiterbildung bei Clarusway: Lernen mit Mentoren",
+      en: "IT training at Clarusway: learning with mentors",
+    },
+  },
+};

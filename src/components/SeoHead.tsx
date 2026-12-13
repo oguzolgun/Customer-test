@@ -16,6 +16,7 @@ export interface SeoHeadProps {
   title: string;
   description: string;
   path?: string;
+  ogImage?: string;
   breadcrumbs?: BreadcrumbItem[];
   faqs?: FaqItem[];
   noindex?: boolean;
@@ -53,6 +54,7 @@ export function SeoHead({
   title,
   description,
   path,
+  ogImage,
   breadcrumbs = [],
   faqs = [],
   noindex = false,
@@ -90,6 +92,11 @@ export function SeoHead({
     upsertMeta("name", "twitter:card", "summary_large_image");
     upsertMeta("name", "twitter:title", title);
     upsertMeta("name", "twitter:description", description);
+    if (ogImage) {
+      const fullOgImage = ogImage.startsWith("http") ? ogImage : `${domain}${ogImage}`;
+      upsertMeta("property", "og:image", fullOgImage);
+      upsertMeta("name", "twitter:image", fullOgImage);
+    }
 
     // Canonical link
     let canonicalEl = document.head.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
@@ -172,7 +179,7 @@ export function SeoHead({
       script.textContent = JSON.stringify(schemaObj);
       document.head.appendChild(script);
     });
-  }, [title, description, canonicalUrl, lang, hreflangPair, noindex, breadcrumbs, faqs, schemas]);
+  }, [title, description, canonicalUrl, domain, ogImage, lang, hreflangPair, noindex, breadcrumbs, faqs, schemas]);
 
   return null;
 }

@@ -6,6 +6,7 @@ import { ClaruswayHeroShowpiece } from "../components/ClaruswayHeroShowpiece";
 import { HomeFeaturedCourses } from "../components/HomeFeaturedCourses";
 import { TrustKeyFactsBar } from "../components/TrustKeyFactsBar";
 import { FaqSection } from "../components/FaqSection";
+import { HOME_IMAGES, getImageSrc } from "../data/pageImagesData";
 import {
   ArrowRightIcon,
   CheckCircleIcon,
@@ -308,12 +309,14 @@ export function HomePage() {
       ];
 
   const origin = isEn ? "https://en.clarusway.de" : "https://clarusway.de";
+  const heroOgImage = getImageSrc(HOME_IMAGES.landscapeBildungsgutschein, lang);
   const schema = [
     {
       "@context": "https://schema.org",
       "@type": "EducationalOrganization",
       name: "Clarusway GmbH",
       url: `${origin}/`,
+      image: `${origin}${heroOgImage}`,
       telephone: "+4921317762749",
       email: "info@clarusway.de",
       address: {
@@ -346,7 +349,13 @@ export function HomePage() {
 
   return (
     <div style={{ fontFamily: "'Inter', -apple-system, sans-serif", color: DARK }} className="bg-white">
-      <SeoHead title={metaTitle} description={metaDescription} path="/" schema={schema} />
+      <SeoHead
+        title={metaTitle}
+        description={metaDescription}
+        path="/"
+        ogImage={heroOgImage}
+        schema={schema}
+      />
 
       {/* =====================================================================
           B1: HERO SECTION — Balanced Layout with Medium Scale 3D Dotted Globe
@@ -483,6 +492,18 @@ export function HomePage() {
             </p>
           </div>
 
+          <figure className="mb-10 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-200/80 bg-white">
+            <img
+              src={getImageSrc(HOME_IMAGES.landscapeBildungsgutschein, lang)}
+              alt={HOME_IMAGES.landscapeBildungsgutschein.alt[lang]}
+              width={HOME_IMAGES.landscapeBildungsgutschein.width}
+              height={HOME_IMAGES.landscapeBildungsgutschein.height}
+              className="w-full h-auto block"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {itAreas.map((area, idx) => (
               <div
@@ -532,23 +553,59 @@ export function HomePage() {
           ===================================================================== */}
       <section className="py-12 sm:py-14 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mb-10">
-            <span
-              style={{ color: PRIMARY }}
-              className="text-xs font-medium uppercase tracking-widest block mb-2"
-            >
-              {isEn ? "Funding Options" : "Finanzierungswege"}
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-3">
-              {isEn
-                ? "Funding with Bildungsgutschein, AVGS or QCG"
-                : "Förderung mit Bildungsgutschein, AVGS oder QCG"}
-            </h2>
-            <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
-              {isEn
-                ? "Over 90% of our participants attend their IT training at 0 € tuition cost using official German public funding vouchers."
-                : "Über 90 % unserer Teilnehmenden in Deutschland absolvieren ihre Weiterbildung zu 100 % staatlich gefördert ohne private Kosten."}
-            </p>
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-10">
+            <div className="lg:col-span-7">
+              <span
+                style={{ color: PRIMARY }}
+                className="text-xs font-medium uppercase tracking-widest block mb-2"
+              >
+                {isEn ? "Funding Options" : "Finanzierungswege"}
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-3">
+                {isEn
+                  ? "Funding with Bildungsgutschein, AVGS or QCG"
+                  : "Förderung mit Bildungsgutschein, AVGS oder QCG"}
+              </h2>
+              <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
+                {isEn
+                  ? "Over 90% of our participants attend their IT training at 0 € tuition cost using official German public funding vouchers."
+                  : "Über 90 % unserer Teilnehmenden in Deutschland absolvieren ihre Weiterbildung zu 100 % staatlich gefördert ohne private Kosten."}
+              </p>
+
+              <ul className="space-y-2.5 text-sm text-gray-700">
+                {(isEn
+                  ? [
+                      "100% tuition coverage via Agentur für Arbeit or Jobcenter",
+                      "Official AZAV course offer (Maßnahmeangebot) prepared within 24 hours",
+                      "Personal step-by-step support throughout your funding application",
+                    ]
+                  : [
+                      "100 % Kostenübernahme über Agentur für Arbeit oder Jobcenter",
+                      "Offizielles AZAV-Maßnahmeangebot innerhalb von 24 Stunden",
+                      "Persönliche Begleitung durch den gesamten Förderungs- und Antragsprozess",
+                    ]
+                ).map((point, idx) => (
+                  <li key={idx} className="flex items-start gap-2.5">
+                    <CheckCircleIcon className="w-4 h-4 text-[#e51a59] shrink-0 mt-0.5" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="lg:col-span-5 flex justify-center lg:justify-end">
+              <figure className="w-full max-w-[420px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-100 bg-white">
+                <img
+                  src={getImageSrc(HOME_IMAGES.squareFunding, lang)}
+                  alt={HOME_IMAGES.squareFunding.alt[lang]}
+                  width={HOME_IMAGES.squareFunding.width}
+                  height={HOME_IMAGES.squareFunding.height}
+                  className="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6 mb-8">
@@ -804,22 +861,38 @@ export function HomePage() {
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {learningPillars.map((pillar, idx) => (
-              <div
-                key={idx}
-                style={{ backgroundColor: SOFT_BG }}
-                className="rounded-2xl p-6 border border-gray-100 flex flex-col justify-between"
-              >
-                <div>
-                  <div className="w-9 h-9 rounded-xl bg-[#fde8ef] text-[#e51a59] flex items-center justify-center mb-3">
-                    <CheckCircleIcon className="w-5 h-5" />
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <div className="lg:col-span-5 flex justify-center lg:justify-start">
+              <figure className="w-full max-w-[480px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-gray-100 bg-white">
+                <img
+                  src={getImageSrc(HOME_IMAGES.squareMentors, lang)}
+                  alt={HOME_IMAGES.squareMentors.alt[lang]}
+                  width={HOME_IMAGES.squareMentors.width}
+                  height={HOME_IMAGES.squareMentors.height}
+                  className="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </div>
+
+            <div className="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+              {learningPillars.map((pillar, idx) => (
+                <div
+                  key={idx}
+                  style={{ backgroundColor: SOFT_BG }}
+                  className="rounded-2xl p-6 border border-gray-100 flex flex-col justify-between"
+                >
+                  <div>
+                    <div className="w-9 h-9 rounded-xl bg-[#fde8ef] text-[#e51a59] flex items-center justify-center mb-3">
+                      <CheckCircleIcon className="w-5 h-5" />
+                    </div>
+                    <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{pillar.title}</p>
+                    <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{pillar.desc}</p>
                   </div>
-                  <p className="font-heading text-base font-medium text-[#1a1d2e] mb-2">{pillar.title}</p>
-                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{pillar.desc}</p>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -885,6 +958,18 @@ export function HomePage() {
               <ArrowRightIcon className="w-4 h-4" />
             </Link>
           </div>
+
+          <figure className="mb-10 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-200/80 bg-white">
+            <img
+              src={getImageSrc(HOME_IMAGES.landscapeLiveOnline, lang)}
+              alt={HOME_IMAGES.landscapeLiveOnline.alt[lang]}
+              width={HOME_IMAGES.landscapeLiveOnline.width}
+              height={HOME_IMAGES.landscapeLiveOnline.height}
+              className="w-full h-auto block"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
 
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-white rounded-2xl p-7 border border-gray-200 shadow-2xs flex flex-col justify-between">
