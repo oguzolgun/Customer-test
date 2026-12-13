@@ -82,7 +82,7 @@ function sampleIcon(paths: string[], count: number, seed: number): Float32Array 
   return out;
 }
 
-export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: OrientationWeek[]; lang: string }) {
+export default function OrientationWeeksGlobe({ weeks, lang, variant = "section" }: { weeks: OrientationWeek[]; lang: string; variant?: "hero" | "section" }) {
   const isEn = lang === "en";
   const containerRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -367,6 +367,66 @@ export default function OrientationWeeksGlobe({ weeks, lang }: { weeks: Orientat
   const list = weeks.slice(0, count);
   const activeIcon = WEEK_ICONS[active] || "full-stack";
   const activeWeek = list[active];
+
+  if (variant === "hero") {
+    return (
+      <div
+        className="w-full max-w-[520px] mx-auto flex flex-col items-center"
+        onMouseEnter={() => setPaused(true)}
+        onMouseLeave={() => setPaused(false)}
+      >
+        <div ref={containerRef} className="relative w-[min(88vw,360px)] h-[min(88vw,360px)] sm:w-[440px] sm:h-[440px] xl:w-[500px] xl:h-[500px] select-none">
+          <canvas
+            ref={canvasRef}
+            className="w-full h-full block cursor-grab active:cursor-grabbing touch-pan-y"
+            aria-label={isEn ? "Particle cloud showing the icon of the current course week" : "Partikelwolke mit dem Symbol der aktuellen Kurswoche"}
+          />
+          {activeWeek && (
+            <div className="absolute left-1/2 bottom-2 -translate-x-1/2 pointer-events-none max-w-[92%]">
+              <div
+                key={active}
+                className="flex items-center gap-2.5 pl-1.5 pr-3.5 py-1.5 rounded-[11px] bg-white/95 backdrop-blur-md border border-[#e51a59]/30 shadow-[0_10px_28px_rgba(229,26,89,0.14),0_2px_8px_rgba(26,29,46,0.06)]"
+                style={{ animation: "weekChipReveal 0.35s cubic-bezier(0.16, 1, 0.3, 1)" }}
+              >
+                <span className="w-6 h-6 shrink-0 rounded-[7px] bg-[#fde8ef] border border-[#e51a59]/20 flex items-center justify-center text-[#e51a59]">
+                  <WeekIcon id={activeIcon} className="w-3.5 h-3.5" />
+                </span>
+                <span className="flex flex-col leading-tight min-w-0">
+                  <span className="text-[8.5px] font-semibold uppercase tracking-[0.14em] text-[#e51a59]">
+                    {activeWeek.label} · {isEn ? FIELD_NAMES[activeIcon].en : FIELD_NAMES[activeIcon].de}
+                  </span>
+                  <span className="text-[12.5px] font-semibold text-[#1a1d2e] truncate">{activeWeek.title}</span>
+                </span>
+              </div>
+            </div>
+          )}
+        </div>
+        <div className="mt-3 flex flex-wrap justify-center gap-2" role="group" aria-label={isEn ? "Course weeks" : "Kurswochen"}>
+          {list.map((w, i) => {
+            const on = i === active;
+            return (
+              <button
+                key={w.id}
+                type="button"
+                aria-pressed={on}
+                aria-label={`${w.label}: ${w.title}`}
+                onMouseEnter={() => setActive(i)}
+                onFocus={() => setActive(i)}
+                onClick={() => setActive(i)}
+                className={`flex items-center gap-1.5 h-9 px-3 rounded-full border text-xs font-semibold transition-colors outline-none focus-visible:ring-2 focus-visible:ring-[#e51a59] focus-visible:ring-offset-2 ${
+                  on ? "bg-[#e51a59] border-[#e51a59] text-white" : "bg-white border-gray-200 text-[#1a1d2e] hover:border-[#e51a59]/50"
+                }`}
+              >
+                <WeekIcon id={WEEK_ICONS[i]} className="w-3.5 h-3.5" />
+                <span>{isEn ? `Week ${i + 1}` : `Woche ${i + 1}`}</span>
+              </button>
+            );
+          })}
+        </div>
+        <style>{`@keyframes weekChipReveal { from { opacity: 0; transform: translateY(6px) scale(0.96); } to { opacity: 1; transform: none; } }`}</style>
+      </div>
+    );
+  }
 
   return (
     <section className="py-16 bg-[#f6f7fb] overflow-hidden">

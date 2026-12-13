@@ -370,6 +370,8 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
                   lang={lang}
                 />
               </div>
+            ) : data.isOrientation ? (
+              <OrientationWeeksGlobe weeks={data.modules} lang={lang} variant="hero" />
             ) : (
               <div className="w-full max-w-[440px]">
                 <div className="w-full rounded-2xl overflow-hidden shadow-2xl border border-gray-800 bg-[#1a1d2e] p-6 text-white">
@@ -603,9 +605,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
             </section>
           )}
         </>
-      ) : (
-        <OrientationWeeksGlobe weeks={data.modules} lang={lang} />
-      )}
+      ) : null}
 
       {/* =====================================================================
           5. MÜFREDAT / CURRICULUM + PDF DOWNLOAD (Components B5 + B6) — H2: curriculumH2
