@@ -437,8 +437,8 @@ export function CoursesHubPage() {
         style={{ background: "linear-gradient(135deg, #fff8f9 0%, #fff 60%)" }}
         className="py-14 md:py-18"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] gap-10 lg:gap-12 items-center">
+          <div className="min-w-0">
             <div className="inline-flex items-center gap-2 bg-[#fde8ef] text-[#e51a59] text-xs font-medium px-3.5 py-1.5 rounded-full mb-4">
               <ShieldCheckIcon className="w-4 h-4" />
               <span>
@@ -482,16 +482,18 @@ export function CoursesHubPage() {
                 </span>
               </Link>
             </div>
+          </div>
 
-            <div className="mt-8 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-              <img
-                src={getImageSrc(COURSES_HUB_IMAGES.landscapeHero, lang)}
-                alt={COURSES_HUB_IMAGES.landscapeHero.alt[lang]}
-                className="w-full h-auto object-contain"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
+          {/* Hero visual — right column on desktop, below the CTAs on mobile */}
+          <div className="min-w-0 rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_18px_50px_rgba(26,29,46,0.10)] border border-gray-100">
+            <img
+              src={getImageSrc(COURSES_HUB_IMAGES.landscapeHero, lang)}
+              alt={COURSES_HUB_IMAGES.landscapeHero.alt[lang]}
+              className="w-full h-auto object-contain"
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+            />
           </div>
         </div>
       </section>
