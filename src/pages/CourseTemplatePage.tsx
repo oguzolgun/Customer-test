@@ -490,17 +490,11 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               role="list"
               className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3"
             >
-              {data.heroBadges.map((badge, idx) => (
+              {data.heroBadges.map((badge) => (
                 <li
                   key={badge}
-                  className="glass-tech-card rounded-2xl px-4 py-2.5 sm:px-4.5 sm:py-3 inline-flex items-center gap-2.5 select-none"
+                  className="glass-tech-card rounded-2xl px-4 py-2.5 sm:px-5 sm:py-3 inline-flex items-center justify-center select-none"
                 >
-                  <span
-                    aria-hidden="true"
-                    className="w-6 h-6 rounded-lg bg-[#e51a59]/10 border border-[#e51a59]/15 text-[#e51a59] flex items-center justify-center shrink-0 text-[10px] font-semibold font-mono"
-                  >
-                    {String(idx + 1).padStart(2, "0")}
-                  </span>
                   <span className="text-[13px] sm:text-[13.5px] font-medium text-[#1a1d2e] tracking-[-0.01em] whitespace-nowrap">
                     {badge}
                   </span>
