@@ -65,41 +65,26 @@ function ModuleChip({
   if (dark) {
     return (
       <div
-        className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium w-fit"
+        className="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-medium w-fit"
         style={{
           background: active ? "rgba(255,255,255,0.2)" : "rgba(255,255,255,0.06)",
           color: active ? "#fff" : "rgba(255,255,255,0.35)",
           border: `1.5px solid ${active ? "rgba(255,255,255,0.4)" : "rgba(255,255,255,0.12)"}`,
         }}
       >
-        <span
-          className="w-3.5 h-3.5 rounded-full flex items-center justify-center text-[9px] font-medium"
-          style={{ background: active ? "rgba(255,255,255,0.25)" : "rgba(255,255,255,0.05)" }}
-        >
-          {String(mod.id).slice(0, 2).toUpperCase()}
-        </span>
         {mod.label}
       </div>
     );
   }
   return (
     <div
-      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium w-fit"
+      className="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-medium w-fit"
       style={{
         background: active ? mod.color : "#eee",
         color: active ? "#fff" : "#888",
         border: `1.5px solid ${active ? mod.color : "#ddd"}`,
       }}
     >
-      <span
-        className="w-3.5 h-3.5 rounded-full flex items-center justify-center text-[9px] font-medium"
-        style={{
-          background: active ? "rgba(255,255,255,0.25)" : "#ccc",
-          color: active ? "#fff" : "#666",
-        }}
-      >
-        {String(mod.id).slice(0, 2).toUpperCase()}
-      </span>
       {mod.label}
     </div>
   );
