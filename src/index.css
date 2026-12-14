@@ -8,6 +8,13 @@
     --color-dark: #1a1d2e;
     --color-soft-bg: #f6f7fb;
     --color-soft-pink: #fde8ef;
+    --in-oklab: ;
+  }
+
+  @supports (background: linear-gradient(in oklab, white, black)) {
+    :root {
+      --in-oklab: in oklab;
+    }
   }
 
   html,
@@ -54,4 +61,59 @@
 .no-scrollbar {
   -ms-overflow-style: none;  /* IE and Edge */
   scrollbar-width: none;  /* Firefox */
+}
+
+/* Frosted glass tech-stack band & cards below course key facts bar */
+.glass-tech-band {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(180deg var(--in-oklab), #f3f5fb 0%, #f9f5f8 52%, #ffffff 100%);
+}
+
+.glass-tech-card {
+  background: linear-gradient(
+    135deg var(--in-oklab),
+    rgb(255 255 255 / 0.74),
+    rgb(255 255 255 / 0.44)
+  );
+  -webkit-backdrop-filter: blur(16px) saturate(165%);
+  backdrop-filter: blur(16px) saturate(165%);
+  border: 1px solid rgb(255 255 255 / 0.88);
+  box-shadow:
+    0 1px 2px rgb(26 29 46 / 0.04),
+    0 10px 24px -8px rgb(26 29 46 / 0.1),
+    inset 0 1px 0 rgb(255 255 255 / 0.96),
+    inset 0 -1px 0 rgb(229 26 89 / 0.06);
+  transition:
+    box-shadow 180ms ease-out,
+    border-color 180ms ease-out,
+    background 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .glass-tech-card {
+    transition:
+      transform 180ms ease-out,
+      box-shadow 180ms ease-out,
+      border-color 180ms ease-out,
+      background 180ms ease-out;
+  }
+
+  .glass-tech-card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.glass-tech-card:hover {
+  background: linear-gradient(
+    135deg var(--in-oklab),
+    rgb(255 255 255 / 0.88),
+    rgb(255 255 255 / 0.62)
+  );
+  border-color: color-mix(in oklab, var(--color-primary) 28%, white);
+  box-shadow:
+    0 2px 4px rgb(26 29 46 / 0.05),
+    0 14px 28px -8px rgb(229 26 89 / 0.14),
+    inset 0 1px 0 rgb(255 255 255 / 1);
 }

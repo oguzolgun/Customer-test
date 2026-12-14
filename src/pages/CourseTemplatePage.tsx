@@ -290,20 +290,9 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
         className="relative overflow-hidden"
         style={{ background: "linear-gradient(135deg, #fff8f9 0%, #fff 60%)" }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-          {/* Left Column — Hook, Heading, Badges, CTAs */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-9 sm:pt-7 sm:pb-10 lg:pt-8 lg:pb-12 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+          {/* Left Column — Hook, Heading, Rating, CTAs */}
           <div>
-            <div className="flex flex-wrap gap-2 mb-5">
-              {data.heroBadges.map((badge) => (
-                <span
-                  key={badge}
-                  className="text-xs font-medium px-3 py-1 rounded-full border border-gray-200 bg-white text-gray-600 shadow-2xs"
-                >
-                  {badge}
-                </span>
-              ))}
-            </div>
-
             <h1
               className="font-medium text-3xl sm:text-4xl md:text-5xl leading-[1.15] tracking-[-0.025em] mb-4"
               style={{ color: DARK }}
@@ -447,6 +436,80 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
           };
         })}
       />
+
+      {/* =====================================================================
+          2B. TECH STACK & FOCUS — FROSTED GLASS CARDS STRIP
+          ===================================================================== */}
+      {data.heroBadges && data.heroBadges.length > 0 && (
+        <section
+          aria-label={
+            data.isOrientation
+              ? lang === "en"
+                ? "Course exploration topics"
+                : "Einblicke im Orientierungskurs"
+              : lang === "en"
+                ? "Core technologies and tools"
+                : "Technologien und Tools im Lehrplan"
+          }
+          className="glass-tech-band border-b border-gray-200/70 py-7 sm:py-8"
+        >
+          {/* Ambient luminous mesh orbs behind frosted cards so backdrop-filter visibly refracts */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -top-20 left-[6%] w-72 h-72 rounded-full blur-3xl opacity-90"
+            style={{ background: "radial-gradient(circle, rgba(229, 26, 89, 0.16) 0%, transparent 70%)" }}
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -bottom-24 left-1/2 -translate-x-1/2 w-96 h-64 rounded-full blur-3xl opacity-85"
+            style={{ background: "radial-gradient(circle, rgba(99, 102, 241, 0.13) 0%, transparent 72%)" }}
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -top-16 right-[8%] w-72 h-72 rounded-full blur-3xl opacity-85"
+            style={{ background: "radial-gradient(circle, rgba(244, 63, 94, 0.14) 0%, transparent 70%)" }}
+          />
+
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div className="flex flex-col items-center text-center mb-4">
+              <span
+                style={{ color: PRIMARY }}
+                className="text-[11px] font-medium uppercase tracking-[0.14em]"
+              >
+                {data.isOrientation
+                  ? lang === "en"
+                    ? "What You'll Explore"
+                    : "Deine Einblicke im Kurs"
+                  : lang === "en"
+                    ? "Core Technologies & Tools"
+                    : "Technologien & Tools im Lehrplan"}
+              </span>
+            </div>
+
+            <ul
+              role="list"
+              className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3"
+            >
+              {data.heroBadges.map((badge, idx) => (
+                <li
+                  key={badge}
+                  className="glass-tech-card rounded-2xl px-4 py-2.5 sm:px-4.5 sm:py-3 inline-flex items-center gap-2.5 select-none"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="w-6 h-6 rounded-lg bg-[#e51a59]/10 border border-[#e51a59]/15 text-[#e51a59] flex items-center justify-center shrink-0 text-[10px] font-semibold font-mono"
+                  >
+                    {String(idx + 1).padStart(2, "0")}
+                  </span>
+                  <span className="text-[13px] sm:text-[13.5px] font-medium text-[#1a1d2e] tracking-[-0.01em] whitespace-nowrap">
+                    {badge}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* =====================================================================
           3. KİME UYGUN / TARGET AUDIENCE (Component B3) — H2: audienceH2
