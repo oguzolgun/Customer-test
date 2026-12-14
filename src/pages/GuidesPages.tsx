@@ -78,15 +78,18 @@ export function GuidesHubPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <section className="py-14 sm:py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 divide-y divide-gray-200/80">
           {Object.entries(clusters).map(([clusterName, items]) => (
-            <div key={clusterName} className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start pt-2 border-t border-gray-100 first:border-t-0 first:pt-0">
-              <div className="lg:col-span-4 lg:sticky lg:top-24">
+            <div
+              key={clusterName}
+              className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 lg:items-center py-12 lg:py-14 first:pt-0 last:pb-0"
+            >
+              <div className="lg:col-span-4 lg:pr-4">
                 <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-[#1a1d2e] mb-3">
                   {clusterName}
                 </h2>
-                <p className="text-sm text-gray-600 leading-relaxed mb-5">
+                <p className="text-sm text-gray-600 leading-relaxed mb-5 max-w-sm">
                   {isEn
                     ? "Practical guides, role comparisons, and certification insights for your IT career."
                     : "Praxisnahe Leitfäden, Berufsbilder und Zertifizierungstipps für deinen IT-Einstieg."}
