@@ -157,6 +157,8 @@ function SeoSitemapDrawer() {
                     ["AVGS Voucher", "/avgs/"],
                     ["QCG Employees", "/qualifizierungschancengesetz/"],
                     ["Guides Hub", "/guides/"],
+                    ["Career Change IT", "/guides/career-change-into-it/"],
+                    ["Funded Training", "/guides/funded-it-training-germany/"],
                     ["Data Analyst Guide", "/guides/data-analyst/"],
                     ["AI Engineer Guide", "/guides/ai-engineer/"],
                     ["Full Stack Guide", "/guides/full-stack-developer/"],
@@ -634,11 +636,11 @@ export default function App() {
               {/* Excluded English Guides -> Guides Hub or Cluster Guide */}
               <Route
                 path="/guides/unemployed-in-germany/*"
-                element={<Navigate to="/guides/" replace />}
+                element={<Navigate to="/guides/funded-it-training-germany/" replace />}
               />
               <Route
                 path="/guides/agentur-fur-arbeit-jobcenter/*"
-                element={<Navigate to="/guides/" replace />}
+                element={<Navigate to="/guides/funded-it-training-germany/" replace />}
               />
               <Route
                 path="/guides/it-jobs-in-germany-english-speakers/*"
@@ -657,12 +659,8 @@ export default function App() {
                 element={<Navigate to="/guides/full-stack-developer/" replace />}
               />
               <Route
-                path="/guides/what-is-agentic-ai/*"
-                element={<Navigate to="/guides/ai-engineer/" replace />}
-              />
-              <Route
                 path="/guides/agentic-ai/*"
-                element={<Navigate to="/guides/ai-engineer/" replace />}
+                element={<Navigate to="/guides/what-is-agentic-ai/" replace />}
               />
 
               {/* Fallback */}

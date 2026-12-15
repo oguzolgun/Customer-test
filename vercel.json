@@ -133,22 +133,22 @@
     },
     {
       "source": "/guides/unemployed-in-germany/(.*)",
-      "destination": "/guides/",
+      "destination": "/guides/funded-it-training-germany/",
       "permanent": true
     },
     {
       "source": "/guides/unemployed-in-germany",
-      "destination": "/guides/",
+      "destination": "/guides/funded-it-training-germany/",
       "permanent": true
     },
     {
       "source": "/guides/agentur-fur-arbeit-jobcenter/(.*)",
-      "destination": "/guides/",
+      "destination": "/guides/funded-it-training-germany/",
       "permanent": true
     },
     {
       "source": "/guides/agentur-fur-arbeit-jobcenter",
-      "destination": "/guides/",
+      "destination": "/guides/funded-it-training-germany/",
       "permanent": true
     },
     {
@@ -192,23 +192,13 @@
       "permanent": true
     },
     {
-      "source": "/guides/what-is-agentic-ai/(.*)",
-      "destination": "/guides/ai-engineer/",
-      "permanent": true
-    },
-    {
-      "source": "/guides/what-is-agentic-ai",
-      "destination": "/guides/ai-engineer/",
-      "permanent": true
-    },
-    {
       "source": "/guides/agentic-ai/(.*)",
-      "destination": "/guides/ai-engineer/",
+      "destination": "/guides/what-is-agentic-ai/",
       "permanent": true
     },
     {
       "source": "/guides/agentic-ai",
-      "destination": "/guides/ai-engineer/",
+      "destination": "/guides/what-is-agentic-ai/",
       "permanent": true
     }
   ],

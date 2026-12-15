@@ -253,7 +253,7 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseDesc:
       "33 Wochen Vollzeit (oder modularer Direkteinstieg ab Modul 2/3) — 100 % förderbar mit Bildungsgutschein.",
     ctaCourseTo: "/it-kurse/ai-engineer-weiterbildung/",
-    relatedSlugs: ["data-analyst", "was-ist-agentic-ai"],
+    relatedSlugs: ["data-analyst", "agentic-ai"],
   },
 
   "data-analyst": {
@@ -313,7 +313,7 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseTitle: "Data Analytics Weiterbildung in 13 Wochen",
     ctaCourseDesc: "Lerne Python, SQL, Power BI und Tableau im Live-Unterricht — 100 % förderbar mit Bildungsgutschein.",
     ctaCourseTo: "/it-kurse/ai-engineer-weiterbildung/#data-analyst",
-    relatedSlugs: ["ai-engineer", "was-ist-agentic-ai"],
+    relatedSlugs: ["ai-engineer", "agentic-ai"],
   },
 
   "agentic-ai": {
@@ -956,6 +956,161 @@ export const DE_GUIDES: Record<string, GuideArticleData> = {
    ENGLISH GUIDES & BLOGS (/guides/:slug) — Expat Cluster + Career/Cert Guides
    ============================================================================ */
 export const EN_GUIDES: Record<string, GuideArticleData> = {
+  "career-change-into-it": {
+    slug: "career-change-into-it",
+    lang: "en",
+    cluster: "Career & Funding",
+    badge: "Career Guide",
+    metaTitle: "Career Change into IT: Paths, Jobs and Funding | Clarusway",
+    metaDescription:
+      "How to switch into IT in Germany without a computer science degree: the best entry-level IT jobs and 100% funding with a Bildungsgutschein.",
+    h1: "Career change into IT: paths, requirements and funding",
+    author: "Clarusway Editorial Team",
+    updatedAt: "October 22, 2026",
+    readTime: "7 min read",
+    introParagraph1:
+      "Starting over in IT is realistic even without a computer science degree, provided you choose a clearly defined role and build hands-on project experience.",
+    introCourseLinkLabel: "IT Orientation Course and our funded IT courses",
+    introCourseLinkTo: "/it-courses/",
+    introFundingLinkLabel: "funded IT training with a Bildungsgutschein (education voucher)",
+    introFundingLinkTo: "/bildungsgutschein/",
+    introParagraph2:
+      "In this guide, we compare the most accessible IT jobs for career changers in Germany, outline concrete requirements and entry prospects, and explain how the Agentur für Arbeit (Federal Employment Agency) or the Jobcenter can cover 100% of your training.",
+    tableTitle: "The 5 best IT jobs for career changers compared",
+    tableHeaders: ["IT Role", "Math Level", "Typical Time to Entry", "Typical Entry Role"],
+    tableRows: [
+      ["Data Analyst", "Medium (statistics & SQL)", "13 weeks (full-time)", "Junior Data Analyst / BI Specialist"],
+      ["Full Stack / Frontend Developer", "Low (logic & code)", "3 – 9 months", "Junior Frontend / Full Stack Developer"],
+      ["SOC Analyst (Cyber Security)", "Low (analysis & processes)", "4 – 6 months", "Junior SOC Analyst (Tier 1)"],
+      ["Cloud & DevOps Engineer", "Low (systems & automation)", "3 – 10 months", "Junior Cloud / DevOps Engineer"],
+      ["Software Tester (SDET)", "Low (structure & quality)", "4 – 6 months", "Junior QA Automation Engineer"],
+    ],
+    sections: [
+      {
+        id: "why-career-changers",
+        h2: "Why the IT job market is looking for career changers",
+        paragraphs: [
+          "According to the industry association Bitkom, Germany is short of tens of thousands of IT professionals across every sector of the economy. For junior applications, employers increasingly look for demonstrable hands-on projects (a GitHub portfolio), certifications (e.g. AWS SAA-C03 or CompTIA Security+), and the ability to get up to speed quickly with modern AI-assisted workflows.",
+        ],
+        bullets: [
+          "Domain knowledge from your previous job (e.g. finance, logistics, marketing or administration) is a real advantage in data and IT projects.",
+          "Structured live training lets you build, within a few months, exactly the portfolio that HR departments look at.",
+        ],
+      },
+      {
+        id: "which-role",
+        h2: "Which IT role fits your strengths?",
+        paragraphs: [
+          "Instead of picking up a random programming language, base your choice on your personal strengths:",
+        ],
+        h3Cards: [
+          {
+            title: "Analytical & good with numbers → Data Analytics & AI Engineering",
+            desc: "You enjoy working with spreadsheets, spotting patterns, and want to support business decisions with Python, SQL and Power BI.",
+          },
+          {
+            title: "Creative & product-minded → Full Stack Web Development",
+            desc: "You want to build visible web applications, from the user interface (React) to the database (Node.js, PostgreSQL).",
+          },
+          {
+            title: "Vigilant & systematic → Cyber Security (SOC Analyst)",
+            desc: "You protect systems, investigate security incidents in the SIEM lab and fend off cyber attacks.",
+          },
+          {
+            title: "Infrastructure & automation → AWS Cloud & DevOps",
+            desc: "You build scalable server and container environments with AWS, Docker, Kubernetes and Terraform.",
+          },
+        ],
+      },
+      {
+        id: "funding",
+        h2: "100% funding via Bildungsgutschein or AVGS",
+        paragraphs: [
+          "If you are registered as a jobseeker or as unemployed, you do not have to pay for your career change yourself. With an AVGS (activation and placement voucher), you can first attend the 5-week IT Orientation Course and then have your main training funded at 100% with a Bildungsgutschein.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Am I too old for a career change into IT at 35 or 45?",
+        a: "No. Many of our successful graduates switch into IT between the ages of 30 and 50. Employers highly value your previous work experience, reliability and communication skills.",
+      },
+      {
+        q: "Is training without a computer science degree enough to land a first IT job?",
+        a: "Yes, as long as the training is hands-on and you can show real projects and recognized certifications.",
+      },
+    ],
+    ctaCourseTitle: "Start with the IT Orientation Course or your preferred program",
+    ctaCourseDesc:
+      "Find out in a free consultation which IT path fits your profile and how to get 100% funding.",
+    ctaCourseTo: "/it-orientation-course/",
+    relatedSlugs: ["funded-it-training-germany", "data-analyst", "soc-analyst"],
+  },
+
+  "funded-it-training-germany": {
+    slug: "funded-it-training-germany",
+    lang: "en",
+    cluster: "Career & Funding",
+    badge: "Funding Guide",
+    metaTitle: "Funded Training via Agentur für Arbeit & Jobcenter | Clarusway",
+    metaDescription:
+      "How to apply for funded IT training through the Agentur für Arbeit or Jobcenter in Germany: eligibility, process, and arguments for your appointment.",
+    h1: "How to get funded IT training through the Agentur für Arbeit and Jobcenter",
+    author: "Clarusway Funding Advisory Team",
+    updatedAt: "October 22, 2026",
+    readTime: "6 min read",
+    introParagraph1:
+      "The Agentur für Arbeit (Federal Employment Agency) and the Jobcenters are among the most important funders of professional training in Germany. With a Bildungsgutschein (education voucher, § 81 SGB III), AZAV-certified IT training is funded at 100%.",
+    introCourseLinkLabel: "AZAV-certified IT training programs",
+    introCourseLinkTo: "/it-courses/",
+    introFundingLinkLabel: "how to apply for a Bildungsgutschein step by step",
+    introFundingLinkTo: "/bildungsgutschein/",
+    introParagraph2:
+      "Here you will learn who is responsible for you, which documents your placement officer needs, and how to make a convincing case for your application.",
+    tableTitle: "Agentur für Arbeit vs. Jobcenter: Who is responsible?",
+    tableHeaders: ["Agency", "Benefits Received", "Funding Instruments", "Legal Basis"],
+    tableRows: [
+      ["Agentur für Arbeit", "Unemployment benefit I (ALG I) or registered jobseeker without benefits", "Bildungsgutschein, AVGS, QCG", "SGB III (§ 45, § 81, § 82)"],
+      ["Jobcenter", "Bürgergeld (basic income support for jobseekers)", "Bildungsgutschein, AVGS, Weiterbildungsgeld (training allowance)", "SGB II in conjunction with SGB III"],
+    ],
+    sections: [
+      {
+        id: "preparation",
+        h2: "How to convince your placement officer",
+        paragraphs: [
+          "A Bildungsgutschein is a discretionary benefit. Your chances increase significantly if you arrive at your appointment well prepared and show that you have researched the job market thoroughly.",
+        ],
+        bullets: [
+          "Bring the official Clarusway course offer (Maßnahmeangebot, including the AZAV measure number) to your appointment.",
+          "Print out 5 to 10 current job postings for your target role (e.g. Data Analyst, SOC Analyst or Cloud Engineer).",
+          "Explain objectively why returning to your previous occupation is difficult or why you lack up-to-date IT qualifications.",
+        ],
+      },
+      {
+        id: "training-allowance",
+        h2: "Financial security during your training",
+        paragraphs: [
+          "During full-time training with a Bildungsgutschein, your unemployment benefit I (ALG I) or Bürgergeld continues to be paid. In addition, a monthly Weiterbildungsgeld (training allowance) may be paid for programs that lead to a qualification or certification.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How quickly does Clarusway issue the course offer for my appointment?",
+        a: "You receive your completed course offer as a PDF by email within 24 hours of your free consultation.",
+      },
+      {
+        q: "Can I get a Bildungsgutschein if I am about to become unemployed?",
+        a: "Yes. As soon as your fixed-term contract is ending or you have received notice of termination and you register as a jobseeker, funding can be considered.",
+      },
+    ],
+    ctaCourseTitle: "Get your free course offer within 24 hours",
+    ctaCourseDesc:
+      "Book your no-obligation consultation — we prepare all the documents for your appointment at the Agentur für Arbeit or Jobcenter.",
+    ctaCourseTo: "/bildungsgutschein/",
+    relatedSlugs: ["career-change-into-it", "ai-engineer", "devops-engineer"],
+  },
+
   "data-analyst": {
     slug: "data-analyst",
     lang: "en",
@@ -966,7 +1121,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       "What does a data analyst do in Germany? Daily tasks, SQL & Python skills, career path, and 100% funded training with a Bildungsgutschein.",
     h1: "What does a data analyst do? Tasks, skills and career path",
     author: "Clarusway Data & AI Team",
-    updatedAt: "October 24, 2026",
+    updatedAt: "October 22, 2026",
     readTime: "6 min read",
     introParagraph1:
       "Data Analysts turn raw company data into actionable business decisions using SQL, Python, Power BI, and Tableau. For English-speaking professionals and career changers in Germany, Data Analytics offers one of the most accessible and in-demand paths into tech.",
@@ -1021,7 +1176,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseTitle: "AI Engineering Bootcamp: Module 1 Data Analytics",
     ctaCourseDesc: "13 weeks live online in English · 100% covered with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/ai-engineering/",
-    relatedSlugs: ["ai-engineer", "full-stack-developer"],
+    relatedSlugs: ["ai-engineer", "what-is-agentic-ai", "full-stack-developer"],
   },
 
   "ai-engineer": {
@@ -1034,7 +1189,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       "What is an AI engineer in Germany? Core skills (Python, PyTorch, RAG, Agentic AI, MCP), career path, and 33-week bootcamp funded with a Bildungsgutschein.",
     h1: "What is an AI engineer? Role, skills and roadmap",
     author: "Clarusway Data & AI Team",
-    updatedAt: "October 24, 2026",
+    updatedAt: "October 22, 2026",
     readTime: "7 min read",
     introParagraph1:
       "AI Engineers are among the fastest-growing and highest-compensated specialists in the German tech market. While traditional Data Scientists focus on exploratory statistical models, AI Engineers integrate Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and autonomous Agentic AI workflows into scalable production software.",
@@ -1087,7 +1242,55 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseTitle: "AI Engineering Bootcamp: From Data Analytics to Agentic AI",
     ctaCourseDesc: "33 weeks full-time in English · 100% covered with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/ai-engineering/",
-    relatedSlugs: ["data-analyst", "full-stack-developer"],
+    relatedSlugs: ["data-analyst", "what-is-agentic-ai", "full-stack-developer"],
+  },
+
+  "what-is-agentic-ai": {
+    slug: "what-is-agentic-ai",
+    lang: "en",
+    cluster: "Data & AI",
+    badge: "Technology Guide",
+    metaTitle: "What Is Agentic AI? AI Agents Explained | Clarusway",
+    metaDescription:
+      "What does agentic AI mean? How autonomous AI agents solve complex tasks with LangGraph, RAG and the Model Context Protocol (MCP).",
+    h1: "What is agentic AI and how do AI agents work?",
+    author: "Clarusway Data & AI Team",
+    updatedAt: "October 22, 2026",
+    readTime: "6 min read",
+    introParagraph1:
+      "While classic chatbots only respond to individual prompts, agentic AI plans and completes multi-step tasks on its own: AI agents call interfaces (APIs), search databases via RAG and correct their own intermediate steps.",
+    introCourseLinkLabel: "AI Engineering Bootcamp (Module 3: Agentic AI)",
+    introCourseLinkTo: "/it-courses/ai-engineering/",
+    introFundingLinkLabel: "funding with a Bildungsgutschein",
+    introFundingLinkTo: "/bildungsgutschein/",
+    introParagraph2:
+      "We show you the difference between simple language models, RAG and true multi-agent architectures.",
+    tableTitle: "Classic LLMs vs. RAG vs. Agentic AI",
+    tableHeaders: ["Level", "Capability", "Typical Frameworks"],
+    tableRows: [
+      ["Standard LLM", "Answers questions based on static training data", "OpenAI API, Claude API"],
+      ["RAG system", "Retrieves current company documents before answering", "LangChain, ChromaDB, Qdrant"],
+      ["Agentic AI", "Plans steps, uses external tools/databases and works as a team", "LangGraph, CrewAI, Model Context Protocol (MCP)"],
+    ],
+    sections: [
+      {
+        id: "how-it-works",
+        h2: "How do AI agents work in practice?",
+        paragraphs: [
+          "An AI agent combines a language model (reasoning engine) with short- and long-term memory and clearly defined tools (tool calling / MCP). This allows it to run workflows autonomously, for example in customer service, data analysis or a Security Operations Center.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Where can you learn to build agentic AI?",
+        a: "In Module 3 of our AI Engineering Bootcamp and in Module 3 of our Cyber Security Analyst Course (Agentic AI in Security Operations).",
+      },
+    ],
+    ctaCourseTitle: "Learn agentic AI hands-on",
+    ctaCourseDesc: "Build production-ready RAG and multi-agent systems in the AI Engineering Bootcamp.",
+    ctaCourseTo: "/it-courses/ai-engineering/",
+    relatedSlugs: ["ai-engineer", "data-analyst", "soc-analyst"],
   },
 
   "full-stack-developer": {
@@ -1100,7 +1303,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       "What is a full stack developer in 2026? React, TypeScript, Next.js, Node.js, AI coding tools (Cursor, Claude Code), and funded English bootcamp.",
     h1: "What is a full stack developer? Skills and career path",
     author: "Clarusway Software Engineering Team",
-    updatedAt: "October 24, 2026",
+    updatedAt: "October 22, 2026",
     readTime: "7 min read",
     introParagraph1:
       "Full Stack Developers build entire web applications from end to end: responsive user interfaces on the frontend, scalable APIs and microservices on the backend, and relational databases for persistent storage. In 2026, German software companies increasingly expect developers to pair solid TypeScript fundamentals with AI-assisted development workflows.",
@@ -1146,7 +1349,55 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseTitle: "AI-Assisted Full Stack Developer Course",
     ctaCourseDesc: "4 modular building blocks in English · 100% funded with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/full-stack-developer/",
-    relatedSlugs: ["devops-engineer", "ai-engineer"],
+    relatedSlugs: ["frontend-vs-backend-vs-full-stack", "software-tester", "devops-engineer"],
+  },
+
+  "frontend-vs-backend-vs-full-stack": {
+    slug: "frontend-vs-backend-vs-full-stack",
+    lang: "en",
+    cluster: "Software Development",
+    badge: "Comparison Guide",
+    metaTitle: "Frontend vs. Backend vs. Full Stack Compared | Clarusway",
+    metaDescription:
+      "What is the difference between frontend, backend and full stack development? Tasks and programming languages compared side by side.",
+    h1: "Frontend vs. backend vs. full stack: which path is right for you?",
+    author: "Clarusway Software Engineering Team",
+    updatedAt: "October 22, 2026",
+    readTime: "5 min read",
+    introParagraph1:
+      "Anyone looking to get into web development immediately comes across the terms frontend, backend and full stack. In our modular course, you can specialize in one area or combine all layers.",
+    introCourseLinkLabel: "AI-Assisted Full Stack Developer Course",
+    introCourseLinkTo: "/it-courses/full-stack-developer/",
+    introFundingLinkLabel: "funding with a Bildungsgutschein",
+    introFundingLinkTo: "/bildungsgutschein/",
+    introParagraph2:
+      "The overview below shows the differences in tasks, tools and project requirements.",
+    tableTitle: "Frontend, backend and full stack compared side by side",
+    tableHeaders: ["Area", "Focus", "Typical Technologies", "Project Focus"],
+    tableRows: [
+      ["Frontend", "Implementing designs & user interaction in the browser", "HTML/CSS, TypeScript, React, Next.js", "Interactive web apps & dashboards"],
+      ["Backend", "Servers, APIs, databases & security", "Node.js, PostgreSQL, MongoDB, Docker", "Robust APIs & database schemas"],
+      ["Full Stack", "The entire system from UI to database", "React/Next.js + Node.js + SQL/NoSQL", "Complete, scalable web applications"],
+    ],
+    sections: [
+      {
+        id: "recommendation",
+        h2: "Why full stack training pays off for beginners",
+        paragraphs: [
+          "With full stack training, you can apply for pure frontend and backend roles as well as full stack positions, tripling your options on the job market.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I book only the frontend path at Clarusway?",
+        a: "Yes. By combining Module 1 (Web Foundations) and Module 2 (Frontend Development), you can qualify specifically as a Frontend Developer.",
+      },
+    ],
+    ctaCourseTitle: "Modular web development at Clarusway",
+    ctaCourseDesc: "Choose between a frontend focus or the complete 4-module full stack path.",
+    ctaCourseTo: "/it-courses/full-stack-developer/",
+    relatedSlugs: ["full-stack-developer"],
   },
 
   "soc-analyst": {
@@ -1159,7 +1410,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       "What does a SOC Analyst do in Germany? Tiers 1, 2, and 3, SIEM & SOAR tools, NIS-2 compliance, and English course funded with a Bildungsgutschein.",
     h1: "What does a SOC analyst do? Tasks, skills and career path",
     author: "Clarusway Cyber Security Team",
-    updatedAt: "October 24, 2026",
+    updatedAt: "October 22, 2026",
     readTime: "6 min read",
     introParagraph1:
       "A SOC Analyst (Security Operations Center Analyst) monitors enterprise IT networks, investigates suspicious security alerts in real time, and defends organizations against cyber attacks, data breaches, and ransomware. Due to the European Union's NIS-2 directive, German companies are facing unprecedented regulatory pressure to staff 24/7 security teams.",
@@ -1205,7 +1456,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseTitle: "Cyber Security Analyst Course in English",
     ctaCourseDesc: "4 modules including CompTIA Security+ prep and AI SOC labs — 100% funded with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/cyber-security/",
-    relatedSlugs: ["comptia-security-plus", "will-ai-replace-cybersecurity-professionals"],
+    relatedSlugs: ["comptia-security-plus", "what-is-a-siem", "will-ai-replace-cybersecurity-professionals"],
   },
 
   "comptia-security-plus": {
@@ -1218,7 +1469,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       "Complete guide to the CompTIA Security+ (SY0-701) exam in Germany: domains, exam format, cost, and how to prepare for free with a Bildungsgutschein.",
     h1: "CompTIA Security+ exam, cost and preparation",
     author: "Clarusway Cyber Security Team",
-    updatedAt: "October 24, 2026",
+    updatedAt: "October 22, 2026",
     readTime: "6 min read",
     introParagraph1:
       "CompTIA Security+ (SY0-701) is the premier vendor-neutral cybersecurity certification worldwide. In Germany, it is the most frequently requested baseline qualification in job postings for Junior SOC Analysts, Cloud Security Technicians, and Systems Security Administrators.",
@@ -1266,7 +1517,56 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseTitle: "Prepare for CompTIA Security+ & SOC Analyst roles",
     ctaCourseDesc: "AZAV-certified live instruction in English · 100% funded with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/cyber-security/",
-    relatedSlugs: ["soc-analyst", "will-ai-replace-cybersecurity-professionals"],
+    relatedSlugs: ["soc-analyst", "what-is-a-siem", "will-ai-replace-cybersecurity-professionals"],
+  },
+
+  "what-is-a-siem": {
+    slug: "what-is-a-siem",
+    lang: "en",
+    cluster: "Cyber Security",
+    badge: "Technology Guide",
+    metaTitle: "What Is a SIEM? Simply Explained | Clarusway",
+    metaDescription:
+      "What does SIEM (Security Information and Event Management) mean? How SOC Analysts detect cyber attacks in real time with Splunk and ELK.",
+    h1: "What is a SIEM? Security Information and Event Management explained",
+    author: "Clarusway Cyber Security Team",
+    updatedAt: "October 22, 2026",
+    readTime: "5 min read",
+    introParagraph1:
+      "A SIEM (Security Information and Event Management) is the central cockpit of every Security Operations Center. It collects log data from firewalls, servers, endpoints and cloud services and raises an alarm when it detects suspicious patterns.",
+    introCourseLinkLabel: "Cyber Security Analyst Course",
+    introCourseLinkTo: "/it-courses/cyber-security/",
+    introFundingLinkLabel: "Bildungsgutschein",
+    introFundingLinkTo: "/bildungsgutschein/",
+    introParagraph2:
+      "Learn how SIEM platforms such as Splunk and the Elastic Stack (ELK) are used in the SOC.",
+    tableTitle: "Core functions of a SIEM system",
+    tableHeaders: ["Function", "Description"],
+    tableRows: [
+      ["Log aggregation", "Collects event data from across the entire network and the cloud in one place"],
+      ["Correlation & detection", "Links individual events based on the MITRE ATT&CK framework"],
+      ["Alerting & dashboards", "Prioritizes alerts for SOC analysts"],
+      ["Compliance & forensics", "Tamper-proof storage for investigating security incidents"],
+    ],
+    sections: [
+      {
+        id: "hands-on",
+        h2: "Hands-on SIEM training in the cyber lab",
+        paragraphs: [
+          "In Module 2 of our Cyber Security Analyst Course, you analyze real attack logs in the SIEM and learn to distinguish genuine threats from false alarms.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Which SIEM tools do you learn at Clarusway?",
+        a: "You work hands-on with leading SIEM and log analysis tools such as Splunk and the ELK Stack, as well as AWS Security Hub.",
+      },
+    ],
+    ctaCourseTitle: "Train SIEM & SOC skills live",
+    ctaCourseDesc: "Go to the AZAV-certified Cyber Security Analyst Course.",
+    ctaCourseTo: "/it-courses/cyber-security/",
+    relatedSlugs: ["soc-analyst", "comptia-security-plus"],
   },
 
   "will-ai-replace-cybersecurity-professionals": {
@@ -1279,7 +1579,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       "Will AI replace cybersecurity professionals and SOC analysts? Why AI accelerates attacks and defense, which security skills survive, and how to stay ahead.",
     h1: "Will AI replace cybersecurity professionals?",
     author: "Clarusway Cyber Security Team",
-    updatedAt: "October 24, 2026",
+    updatedAt: "October 22, 2026",
     readTime: "7 min read",
     introParagraph1:
       "As Large Language Models and autonomous agent systems advance, many aspiring and current tech professionals ask: will artificial intelligence automate cybersecurity professionals and SOC analysts out of their jobs? In reality, industry data shows the exact opposite: AI is democratizing sophisticated cyber attacks, triggering an unprecedented shortage of qualified, AI-literate security defenders across Germany and Europe.",
@@ -1352,7 +1652,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       "What does a DevOps Engineer do in Germany? Core skills (AWS, Docker, Kubernetes, Terraform, CI/CD) and funded training with a Bildungsgutschein.",
     h1: "What does a DevOps engineer do? Tasks, tools and career path",
     author: "Clarusway Cloud & DevOps Team",
-    updatedAt: "October 24, 2026",
+    updatedAt: "October 22, 2026",
     readTime: "7 min read",
     introParagraph1:
       "DevOps Engineers bridge the gap between software development and IT operations. They design automated CI/CD deployment pipelines, manage containerized clusters with Docker and Kubernetes, and provision cloud infrastructure on Amazon Web Services (AWS) and Microsoft Azure using Infrastructure-as-Code (Terraform).",
@@ -1398,7 +1698,105 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseTitle: "AI-Enhanced AWS & DevOps Engineering",
     ctaCourseDesc: "AZAV-Certified Training · 100% funded with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/devops-aws/",
-    relatedSlugs: ["aws-certifications", "aws-cloud-practitioner"],
+    relatedSlugs: ["cloud-engineer", "what-is-devops", "aws-certifications"],
+  },
+
+  "cloud-engineer": {
+    slug: "cloud-engineer",
+    lang: "en",
+    cluster: "Cloud & DevOps",
+    badge: "Career Guide",
+    metaTitle: "What Does a Cloud Engineer Do? Tasks and Entry | Clarusway",
+    metaDescription:
+      "What does a cloud engineer do? Tasks on AWS and Azure, certifications, and funded training in Germany with a Bildungsgutschein.",
+    h1: "What does a cloud engineer do? Tasks, skills and career path",
+    author: "Clarusway Cloud & DevOps Team",
+    updatedAt: "October 22, 2026",
+    readTime: "6 min read",
+    introParagraph1:
+      "Cloud Engineers plan, migrate and manage companies' IT infrastructure on platforms such as Amazon Web Services (AWS) and Microsoft Azure.",
+    introCourseLinkLabel: "AI-Enhanced AWS & DevOps Engineering",
+    introCourseLinkTo: "/it-courses/devops-aws/",
+    introFundingLinkLabel: "Bildungsgutschein",
+    introFundingLinkTo: "/bildungsgutschein/",
+    introParagraph2:
+      "Here you will learn how the Cloud Engineer, Solutions Architect and DevOps Engineer roles complement each other.",
+    tableTitle: "Cloud roles at a glance",
+    tableHeaders: ["Role", "Focus", "Core Certification"],
+    tableRows: [
+      ["Cloud Engineer", "Building & operating cloud infrastructure", "AWS Certified Cloud Practitioner / SysOps"],
+      ["DevOps Engineer", "CI/CD, Kubernetes & automation", "CKAD / AWS DevOps Professional"],
+      ["AWS Solutions Architect", "Architecture design & cost optimization", "AWS Certified Solutions Architect Associate (SAA-C03)"],
+    ],
+    sections: [
+      {
+        id: "multi-cloud",
+        h2: "Why AWS + Azure skills are in demand in Germany",
+        paragraphs: [
+          "While AWS is the global market leader, many German mid-sized companies (Mittelstand) and industrial groups also use Microsoft Azure. Our Module 3 gives you exactly this multi-cloud expertise.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How quickly can I qualify as a Cloud Engineer?",
+        a: "The 3-month Module 1 (AWS Solutions Architect) already lays the complete foundation; the 6- or 10-month program adds DevOps and Azure.",
+      },
+    ],
+    ctaCourseTitle: "Start your cloud career at Clarusway",
+    ctaCourseDesc: "AZAV-certified · 100% funded with a Bildungsgutschein.",
+    ctaCourseTo: "/it-courses/devops-aws/",
+    relatedSlugs: ["devops-engineer", "aws-certifications", "aws-cloud-practitioner"],
+  },
+
+  "what-is-devops": {
+    slug: "what-is-devops",
+    lang: "en",
+    cluster: "Cloud & DevOps",
+    badge: "Fundamentals Guide",
+    metaTitle: "What Is DevOps? Simply Explained (CI/CD & Cloud) | Clarusway",
+    metaDescription:
+      "What does DevOps mean? How development and operations work together through CI/CD, Docker, Kubernetes and Terraform.",
+    h1: "What is DevOps? Principles, CI/CD pipelines and tools explained",
+    author: "Clarusway Cloud & DevOps Team",
+    updatedAt: "October 22, 2026",
+    readTime: "5 min read",
+    introParagraph1:
+      "DevOps combines Development (software development) and Operations (IT operations). Instead of developing software in isolation for months and then laboriously installing it on servers, DevOps automates the entire lifecycle.",
+    introCourseLinkLabel: "AI-Enhanced AWS & DevOps Engineering",
+    introCourseLinkTo: "/it-courses/devops-aws/",
+    introFundingLinkLabel: "Bildungsgutschein",
+    introFundingLinkTo: "/bildungsgutschein/",
+    introParagraph2:
+      "Get to know the key phases of a modern DevOps pipeline.",
+    tableTitle: "The phases of the DevOps lifecycle",
+    tableHeaders: ["Phase", "Activity", "Typical Tool"],
+    tableRows: [
+      ["Plan & Code", "Manage source code collaboratively", "Git & GitHub"],
+      ["Build & Test", "Automatic build and tests on every commit", "GitHub Actions, Jenkins"],
+      ["Package & Release", "Package the application as a container", "Docker"],
+      ["Deploy & Operate", "Scalable operation in the cloud", "Kubernetes, Terraform, AWS"],
+      ["Monitor", "Monitor system health and metrics", "Prometheus & Grafana"],
+    ],
+    sections: [
+      {
+        id: "benefits",
+        h2: "Why every modern tech team uses DevOps",
+        paragraphs: [
+          "Automated pipelines drastically reduce the error rate of updates, while new features reach customers faster.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is DevOps a programming language?",
+        a: "No. DevOps is a working methodology and engineering discipline that combines automation tools, cloud infrastructure and scripting languages (Bash, Python, YAML, HCL).",
+      },
+    ],
+    ctaCourseTitle: "Learn DevOps engineering hands-on",
+    ctaCourseDesc: "Get advice on the AI-Enhanced AWS & DevOps Engineering course now.",
+    ctaCourseTo: "/it-courses/devops-aws/",
+    relatedSlugs: ["devops-engineer", "cloud-engineer"],
   },
 
   "aws-certifications": {
@@ -1411,7 +1809,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       "AWS certifications guide for 2026: compare Cloud Practitioner (CLF-C02) vs. Solutions Architect Associate (SAA-C03), exam costs, and funded preparation.",
     h1: "Which AWS certification to take first",
     author: "Clarusway Cloud & DevOps Team",
-    updatedAt: "October 24, 2026",
+    updatedAt: "October 22, 2026",
     readTime: "6 min read",
     introParagraph1:
       "Amazon Web Services (AWS) is the dominant cloud provider in Germany and Europe. Holding an official AWS certification validates your cloud architectural competence to German hiring managers and significantly increases interview callback rates for cloud and DevOps positions.",
@@ -1452,7 +1850,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseTitle: "Prepare for AWS SAA-C03 in English",
     ctaCourseDesc: "Live online training with practicing Cloud Architects · 100% funded with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/devops-aws/",
-    relatedSlugs: ["aws-cloud-practitioner", "devops-engineer"],
+    relatedSlugs: ["aws-cloud-practitioner", "devops-engineer", "cloud-engineer"],
   },
 
   "aws-cloud-practitioner": {
@@ -1465,7 +1863,7 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
       "AWS Certified Cloud Practitioner (CLF-C02) exam guide: 4 domains, exam format, costs, and study roadmap in Germany.",
     h1: "AWS Cloud Practitioner exam guide",
     author: "Clarusway Cloud & DevOps Team",
-    updatedAt: "October 24, 2026",
+    updatedAt: "October 22, 2026",
     readTime: "5 min read",
     introParagraph1:
       "The AWS Certified Cloud Practitioner (CLF-C02) validates an overall foundational understanding of the Amazon Web Services cloud platform, covering cloud concepts, security, technology, billing, and pricing models.",
@@ -1512,7 +1910,105 @@ export const EN_GUIDES: Record<string, GuideArticleData> = {
     ctaCourseTitle: "Start your AWS Cloud training in English",
     ctaCourseDesc: "100% funded with a Bildungsgutschein.",
     ctaCourseTo: "/it-courses/devops-aws/",
-    relatedSlugs: ["aws-certifications", "devops-engineer"],
+    relatedSlugs: ["aws-certifications", "cloud-engineer", "devops-engineer"],
+  },
+
+  "software-tester": {
+    slug: "software-tester",
+    lang: "en",
+    cluster: "Software Testing",
+    badge: "Career Guide",
+    metaTitle: "What Does a Software Tester (SDET) Do? Tools and Entry | Clarusway",
+    metaDescription:
+      "What does a software tester / QA automation engineer (SDET) do? Tasks, tools (Java, Selenium, Playwright) and how to switch into testing.",
+    h1: "What does a software tester do? Tasks, skills and career path",
+    author: "Clarusway QA & SDET Team",
+    updatedAt: "October 22, 2026",
+    readTime: "6 min read",
+    introParagraph1:
+      "Software Testers and test automation engineers (SDETs) make sure that web applications, apps and APIs work without errors. For structured career changers, the field offers a clear, reliable entry into the software industry.",
+    introCourseLinkLabel: "SDET Course: Software Testing and Automation",
+    introCourseLinkTo: "/it-courses/software-development-engineer-in-test/",
+    introFundingLinkLabel: "100% funding with a Bildungsgutschein",
+    introFundingLinkTo: "/bildungsgutschein/",
+    introParagraph2:
+      "Find out how manual testing and test automation differ and which skills count in modern teams.",
+    tableTitle: "Manual QA Tester vs. SDET (Test Automation)",
+    tableHeaders: ["Role", "Focus", "Typical Test Tools"],
+    tableRows: [
+      ["QA Analyst (Manual)", "Test planning, exploratory testing, test case design", "Jira, Xray, Confluence, TestRail"],
+      ["SDET / QA Automation Engineer", "Automated UI & API tests in the CI/CD cycle", "Java, Selenium, Playwright, Cucumber, REST Assured"],
+    ],
+    sections: [
+      {
+        id: "why-sdet",
+        h2: "Why test automation is the key to your career",
+        paragraphs: [
+          "Today, companies release software weekly or even daily. That is why they specifically look for professionals who automate recurring tests with Java, Selenium, Cypress and Playwright.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need prior knowledge for the SDET course?",
+        a: "No. We teach both the fundamentals of manual testing according to the ISTQB standard and how to program automated tests from scratch.",
+      },
+    ],
+    ctaCourseTitle: "SDET Course: Software Testing and Automation",
+    ctaCourseDesc: "Become a QA Automation Engineer — 100% funded with a Bildungsgutschein.",
+    ctaCourseTo: "/it-courses/software-development-engineer-in-test/",
+    relatedSlugs: ["istqb-certification", "full-stack-developer"],
+  },
+
+  "istqb-certification": {
+    slug: "istqb-certification",
+    lang: "en",
+    cluster: "Software Testing",
+    badge: "Certification Guide",
+    metaTitle: "ISTQB Certification (CTFL): Exam and Benefits | Clarusway",
+    metaDescription:
+      "Everything about the ISTQB Certified Tester Foundation Level (CTFL): structure, exam, costs, and how to combine it with modern test automation.",
+    h1: "ISTQB certification and the value of the Certified Tester (CTFL)",
+    author: "Clarusway QA & SDET Team",
+    updatedAt: "October 22, 2026",
+    readTime: "5 min read",
+    introParagraph1:
+      "The ISTQB Certified Tester Foundation Level (CTFL) defines a common terminology and methodology for software testing worldwide and is mentioned particularly often in German job postings for QA roles.",
+    introCourseLinkLabel: "SDET Course: Software Testing and Automation",
+    introCourseLinkTo: "/it-courses/software-development-engineer-in-test/",
+    introFundingLinkLabel: "Bildungsgutschein",
+    introFundingLinkTo: "/bildungsgutschein/",
+    introParagraph2:
+      "Here are the key chapters of the ISTQB syllabus and why you should definitely combine the theory with hands-on test automation.",
+    tableTitle: "ISTQB Foundation Level (CTFL) core topics",
+    tableHeaders: ["Chapter", "Focus"],
+    tableRows: [
+      ["1. Fundamentals of Testing", "Why testing is necessary & the 7 testing principles"],
+      ["2. Testing Throughout the Software Development Lifecycle", "Test levels (unit, integration, system, acceptance) & Agile"],
+      ["3. Static Testing", "Reviews and early defect detection"],
+      ["4. Test Analysis & Design", "Black-box, white-box and experience-based techniques"],
+      ["5. Managing the Test Activities", "Test planning, risk management & defect management"],
+      ["6. Test Tools", "Using test automation in projects"],
+    ],
+    sections: [
+      {
+        id: "combination",
+        h2: "ISTQB foundation + hands-on test automation",
+        paragraphs: [
+          "While ISTQB provides the methodological basis, your hands-on experience with tools such as Selenium, Playwright, Postman and SQL is what counts in a job interview. Our SDET course combines both.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is ISTQB content part of the Clarusway SDET course?",
+        a: "Yes. In Phase 1, you learn the complete testing methodology according to the ISTQB standard, along with hands-on defect management in Jira.",
+      },
+    ],
+    ctaCourseTitle: "Learn methodology + test automation",
+    ctaCourseDesc: "Go to the funded SDET course in software testing and automation.",
+    ctaCourseTo: "/it-courses/software-development-engineer-in-test/",
+    relatedSlugs: ["software-tester", "career-change-into-it"],
   },
 };
 
