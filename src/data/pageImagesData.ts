@@ -16,6 +16,7 @@ export function getImageSrc(img: PageImage, lang: "de" | "en"): string {
 }
 
 export interface CourseImageConfig {
+  heroVisual?: PageImage;
   landscapeCareer: PageImage;
   landscapeWhy: PageImage;
   squareAudience1: PageImage;
@@ -351,6 +352,14 @@ export const COURSE_IMAGES: Record<string, CourseImageConfig> = {
   },
 
   "kubernetes-ckad": {
+    heroVisual: {
+      src: "/images/kubernetes-ckad/kubernetes-ckad-certification-hero.webp",
+      srcDe: "/images/kubernetes-ckad-zertifikat-kurs/kubernetes-ckad-zertifizierung-hero.webp",
+      alt: {
+        de: "Kubernetes CKAD Zertifizierung in 4 Wochen mit Live-Cluster-Labs",
+        en: "Certified Kubernetes Application Developer (CKAD) certification in 4 weeks with live cluster labs",
+      },
+    },
     landscapeCareer: {
       src: "/images/kubernetes-ckad/kubernetes-ckad-prep-engineers-deploying-app-hero.webp",
       srcDe: "/images/kubernetes-ckad-zertifikat-kurs/kubernetes-ckad-vorbereitung-engineers.webp",

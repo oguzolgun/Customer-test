@@ -349,7 +349,7 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
             </div>
           </div>
 
-          {/* Right Column — Modular Animated Curriculum Path or Terminal Mockup */}
+          {/* Right Column — Modular Animated Curriculum Path, Hero Image, or Terminal Mockup */}
           <div className="relative flex justify-center w-full">
             {modularPathConfig ? (
               <div className="w-full max-w-[480px]">
@@ -361,6 +361,19 @@ export function CourseTemplatePage({ courseKey }: CourseTemplatePageProps) {
               </div>
             ) : data.isOrientation ? (
               <OrientationWeeksGlobe weeks={data.modules} lang={lang} variant="hero" />
+            ) : courseImages.heroVisual ? (
+              <figure className="w-full max-w-[460px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl border border-gray-200/80 bg-white">
+                <img
+                  src={getImageSrc(courseImages.heroVisual, lang)}
+                  alt={courseImages.heroVisual.alt[lang]}
+                  width={1024}
+                  height={1024}
+                  className="w-full h-auto block"
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
+                />
+              </figure>
             ) : (
               <div className="w-full max-w-[440px]">
                 <div className="w-full rounded-2xl overflow-hidden shadow-2xl border border-gray-800 bg-[#1a1d2e] p-6 text-white">
