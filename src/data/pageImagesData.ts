@@ -238,10 +238,9 @@ export const COURSE_IMAGES: Record<string, CourseImageConfig> = {
         en: "Cyber security analysts collaborating on incident response and digital forensics",
       },
     },
-    // cyber-security uses verified SOC & cloud-security imagery across overview and audience slots
     squareAudience2: {
-      src: "/images/cyber-security/cyber-security-analysts-incident-response-discussion.webp",
-      srcDe: "/images/cyber-security-weiterbildung/security-analysten-incident-response.webp",
+      src: "/images/cyber-security/cyber-security-siem-penetration-testing-analyst.webp",
+      srcDe: "/images/cyber-security-weiterbildung/cyber-security-siem-penetration-testing-analyst.webp",
       alt: {
         de: "Praxisnahe Security Audits, Penetration Testing und SIEM Analyse",
         en: "Hands-on security audits, penetration testing, and SIEM tool training",
