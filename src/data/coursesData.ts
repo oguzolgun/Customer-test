@@ -2560,6 +2560,16 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
           "Targeted preparation for AI Engineer roles in Germany",
         ],
       },
+      {
+        title: "Employers & Teams (QCG)",
+        badge: "Employee Funding",
+        desc: "Companies upskill their existing analytics or development teams in Machine Learning, RAG architectures and Agentic AI.",
+        bullets: [
+          "Up to 100% funding through the Qualifizierungschancengesetz (QCG)",
+          "Hands-on capstone projects with real company data",
+          "Individual modules can be booked separately",
+        ],
+      },
     ],
     programSelectorH2: "Modules, duration and start dates of the AI Engineering course",
     programSelectorSubtitle:
@@ -2790,6 +2800,12 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         to: "/guides/ai-engineer/",
       },
       {
+        title: "What is agentic AI and how do AI agents work?",
+        badge: "Technology Guide",
+        desc: "How autonomous AI agents use tools, how they differ from generative AI, and how companies put them to work.",
+        to: "/guides/what-is-agentic-ai/",
+      },
+      {
         title: "What does a data analyst do? Tasks, skills and career path in Germany",
         badge: "Career Guide",
         desc: "How to launch a career as a Data Analyst in Germany — including SQL, Python, Power BI, and hands-on portfolio requirements.",
@@ -2831,6 +2847,10 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     faqH2: "AI Engineering Course FAQ",
     faqs: [
       {
+        q: "What does an AI engineer do?",
+        a: "An AI engineer builds production AI applications and brings machine learning models and Large Language Models (LLMs) into live software systems. This includes RAG pipelines, vector databases, API integrations, and autonomous AI agents (agentic AI).",
+      },
+      {
         q: "Do I need programming experience to start?",
         a: "No. If you start with Module 1 (Data Analytics & Business Intelligence), no prior coding or IT experience is required. Clarusway teaches Python, SQL, and analytical thinking from the ground up.",
       },
@@ -2857,6 +2877,10 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         q: "Do I need to speak German?",
         a: "No German is required for the classes — the entire training program, learning materials, and career coaching are in English. For your appointment at the Agentur für Arbeit or Jobcenter, Clarusway provides all required enrollment documents in German and guides you through the application process.",
+      },
+      {
+        q: "Which certificate do I receive?",
+        a: "After each successfully completed module, you receive a recognized AZAV provider certificate from Clarusway (up to three certificates in total: Data Analyst, Data Scientist, and AI Engineer), along with your documented GitHub project portfolio.",
       },
     ],
     relatedH2: "More IT courses",
@@ -2906,10 +2930,13 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     heroBadges: ["React & TypeScript", "Next.js", "Node.js & Express", "PostgreSQL & MongoDB", "Cursor & Claude Code", "GitHub Copilot"],
     terminalTitle: "fullstack_ai_workflow.tsx",
     terminalLines: [
-      { text: "$ npx create-next-app@latest portal --ts --tailwind", color: "#4ade80" },
-      { text: "✓ TypeScript + Next.js App Router initialized", color: "#60a5fa" },
-      { text: "$ claude 'Generate Prisma schema & REST endpoints for bookings'", color: "#fde047" },
-      { text: "✓ 18 unit & Playwright E2E tests passing — deployed", color: "#4ade80" },
+      { text: "import { NextRequest, NextResponse } from 'next/server'", color: "#60a5fa" },
+      { text: "import { prisma } from '@/lib/db'", color: "#60a5fa" },
+      { text: "// AI-assisted workflow: verified with Cursor + Claude Code", color: "#9ca3af" },
+      { text: "export async function POST(req: NextRequest) {", color: "#fde047" },
+      { text: "  const project = await prisma.portfolio.create({ data })", color: "#e5e7eb" },
+      { text: "  return NextResponse.json({ status: 'Deployed ✓', project })", color: "#4ade80" },
+      { text: "}", color: "#fde047" },
     ],
     infoStrip: [
       ["4 Modules", "Flexible Combinations"],
@@ -3082,6 +3109,24 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         },
       ],
     },
+    techStackSection: {
+      h2: "Technologies and tools",
+      intro:
+        "You work with the modern production stack that current job ads for full stack developers in Germany ask for:",
+      tools: [
+        { name: "React", category: "Frontend UI" },
+        { name: "TypeScript", category: "Type Safety" },
+        { name: "Next.js", category: "Full Stack Framework" },
+        { name: "Node.js", category: "Backend Runtime" },
+        { name: "Express", category: "REST APIs" },
+        { name: "PostgreSQL", category: "SQL Database" },
+        { name: "MongoDB", category: "NoSQL Database" },
+        { name: "Prisma", category: "ORM & Data Modeling" },
+        { name: "Docker", category: "Containers & Deployment" },
+        { name: "GitHub", category: "Git & CI/CD" },
+        { name: "Jira", category: "Agile Scrum Management" },
+      ],
+    },
     formatH2: "How the course works",
     formatIntro: "Daily live coding sessions in English paired with hands-on labs and Agile teamwork.",
     formatHighlights: [
@@ -3122,7 +3167,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         title: "Frontend Developer",
         desc: "Builds fast, accessible user interfaces with React, TypeScript, Next.js, and Tailwind CSS.",
         guideLabel: "Frontend vs. Backend vs. Full Stack Guide",
-        guideUrl: "/guides/full-stack-developer/",
+        guideUrl: "/guides/frontend-vs-backend-vs-full-stack/",
       },
       {
         title: "Backend Developer",
@@ -3140,17 +3185,34 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         desc: "What Full Stack Developers build, which technologies German companies hire for, and how to break into the field.",
         to: "/guides/full-stack-developer/",
       },
+      {
+        title: "Frontend vs. backend: which development path is right for you?",
+        badge: "Decision Guide",
+        desc: "Technologies, day-to-day work and job prospects in frontend, backend and full stack, compared side by side.",
+        to: "/guides/frontend-vs-backend-vs-full-stack/",
+      },
     ],
     whyH2: "Why learn web development with Clarusway",
     whyIntro: "Modern TypeScript & Next.js engineering combined with daily AI-assisted workflows.",
     whyItems: [
       { title: "AI-Native Workflow Included", desc: "Learn how to use Cursor, Claude Code, and GitHub Copilot responsibly in production." },
+      { title: "A Real GitHub Portfolio, Not Practice Files", desc: "Every module ends with a graded milestone project, plus an Agile team project in Module 4." },
+      { title: "Daily Code Reviews in Live Classes", desc: "A maximum of 15 students per group means personal support from experienced developers." },
       { title: "TypeScript, React & Next.js Focus", desc: "Train on the exact frontend and backend stack demanded by employers in Germany." },
       { title: "Agile Team Project (Module 4)", desc: "Graduate with real team collaboration experience on GitHub." },
       { title: "AZAV-Certified & 100% Funded", desc: "Covered 100% with a Bildungsgutschein from Agentur für Arbeit or Jobcenter." },
+      { title: "Lifelong Career Support", desc: "CV reviews, technical interview training, and access to our alumni network across Germany." },
     ],
     reviewsH2: "What graduates say",
     reviews: [
+      {
+        initials: "M",
+        name: "Morad",
+        role: "Full Stack Development Graduate",
+        platform: "Course Report",
+        platformUrl: "https://www.coursereport.com/schools/clarusway",
+        quote: "Clarusway helped me break into software development with no prior experience. The live format and the feedback on my code made all the difference.",
+      },
       {
         initials: "DK",
         name: "DH Kim",
@@ -3163,8 +3225,16 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     faqH2: "Full Stack Developer Course FAQ",
     faqs: [
       {
+        q: "What is a full stack developer?",
+        a: "A full stack developer works on both the visible user interface of a web application (frontend with React, TypeScript, Next.js) and the server logic, APIs, and databases behind it (backend with Node.js, PostgreSQL, MongoDB).",
+      },
+      {
         q: "Do I need coding experience?",
         a: "No. If you begin with Module 1, you learn HTML, CSS, JavaScript, and Git from scratch before moving on to React, TypeScript, and Node.js.",
+      },
+      {
+        q: "Will AI soon replace software developers?",
+        a: "AI does not replace well-trained developers, but it fundamentally changes how they work. AI tools speed up routine code, while system architecture, security, database design, and reviewing the quality of AI-generated code remain core human tasks.",
       },
       {
         q: "What does AI-assisted development mean in this course?",
@@ -3238,6 +3308,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     terminalTitle: "soc_incident_triage.sh",
     terminalLines: [
       { text: "$ siem-agent --monitor --ruleset mitre-attack-v15", color: "#4ade80" },
+      { text: "[INFO] Analyzing 14,820 security events/sec...", color: "#9ca3af" },
       { text: "[ALERT] Suspicious IAM AssumeRole in eu-central-1", color: "#f87171" },
       { text: ">>> AI SecOps Agent correlating CloudTrail & GuardDuty logs...", color: "#fde047" },
       { text: "✓ Session isolated · Incident report #SOC-409 generated", color: "#4ade80" },
@@ -3400,6 +3471,28 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     curriculumH2: "What you learn in the Cyber Security course",
     curriculumIntro:
       "Four hands-on modules align international security frameworks (CompTIA Security+, MITRE ATT&CK, OWASP) with AI-driven SOC operations and AWS Cloud Security.",
+    specialFeature: {
+      h2: "AI in the Security Operations Center",
+      intro:
+        "Modern security operations centers process millions of log entries every day. Our curriculum prepares you both to use AI for defense and to secure AI systems themselves.",
+      cards: [
+        {
+          badge: "Module 2",
+          title: "AI-Assisted Alert Triage",
+          desc: "Cut down false positives in the SIEM through intelligent log correlation and automated threat analysis.",
+        },
+        {
+          badge: "Module 3",
+          title: "Agentic AI & SOAR Playbooks",
+          desc: "Build autonomous security agents that analyze incidents, isolate affected endpoints, and write incident reports.",
+        },
+        {
+          badge: "Module 4",
+          title: "AWS Cloud & AI Security",
+          desc: "Protect cloud infrastructure with AWS GuardDuty and Security Hub, and secure AI applications against prompt injection and data leaks.",
+        },
+      ],
+    },
     formatH2: "How the course works",
     formatIntro: "Live online instruction in English paired with daily cyber range and SIEM lab exercises.",
     formatHighlights: [
@@ -3439,8 +3532,8 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         title: "Cyber Security Analyst",
         desc: "Assesses network and system vulnerabilities, hardens IT infrastructure, and enforces enterprise security policies.",
-        guideLabel: "CompTIA Security+ Certification Guide",
-        guideUrl: "/guides/comptia-security-plus/",
+        guideLabel: "What does a Cyber Security Analyst do?",
+        guideUrl: "/guides/soc-analyst/",
       },
       {
         title: "Cloud Security Analyst",
@@ -3470,6 +3563,12 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         desc: "Why AI increases rather than decreases the demand for skilled SOC analysts and cloud security specialists.",
         to: "/guides/will-ai-replace-cybersecurity-professionals/",
       },
+      {
+        title: "What is a SIEM? Security Information and Event Management explained",
+        badge: "Technology Guide",
+        desc: "How SIEM systems such as Splunk and ELK correlate security data in real time.",
+        to: "/guides/what-is-a-siem/",
+      },
     ],
     whyH2: "Why learn cyber security with Clarusway",
     whyIntro: "Combines CompTIA Security+ preparation, AI-enhanced SOC labs, and AWS Cloud Security.",
@@ -3478,6 +3577,8 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       { title: "Agentic AI in Security Operations", desc: "Dedicated module on autonomous AI agents and SOAR automation in the SOC." },
       { title: "CompTIA Security+ Prep Integrated", desc: "Module 1 systematically prepares you for the international Security+ exam." },
       { title: "AZAV-Certified & 100% Funded", desc: "Full tuition coverage via a Bildungsgutschein from Agentur für Arbeit or Jobcenter." },
+      { title: "Direct Entry from Module 2", desc: "With existing IT or networking knowledge, you can start directly in Module 2 after a technical assessment." },
+      { title: "Live Labs in Small Groups of 15", desc: "Practice live every day with experienced security trainers on real SIEM and cloud scenarios." },
     ],
     reviewsH2: "What graduates say",
     reviews: [
@@ -3488,6 +3589,14 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         platform: "Google Reviews",
         platformUrl: "https://www.google.com/maps",
         quote: "The hands-on SOC labs and Security+ preparation gave me the practical skills to pass technical security interviews.",
+      },
+      {
+        initials: "M",
+        name: "Morad",
+        role: "IT Training Graduate",
+        platform: "Course Report",
+        platformUrl: "https://www.coursereport.com/schools/clarusway",
+        quote: "The live format makes a huge difference. If you get stuck in a lab, a mentor helps you right away.",
       },
     ],
     faqH2: "Cyber Security Course FAQ",
@@ -3817,14 +3926,14 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         title: "Cloud Engineer",
         desc: "Plans, migrates, and operates secure, high-availability cloud infrastructures on AWS and Microsoft Azure.",
-        guideLabel: "AWS Certifications Overview",
-        guideUrl: "/guides/aws-certifications/",
+        guideLabel: "What does a Cloud Engineer do?",
+        guideUrl: "/guides/cloud-engineer/",
       },
       {
         title: "AWS Solutions Architect",
         desc: "Designs scalable, cost-optimized, and resilient cloud architectures following the AWS Well-Architected Framework.",
-        guideLabel: "AWS Cloud Practitioner & SAA Guide",
-        guideUrl: "/guides/aws-cloud-practitioner/",
+        guideLabel: "Guide: AWS Certifications",
+        guideUrl: "/guides/aws-certifications/",
       },
     ],
     clusterH2: "Guides on AWS and DevOps",
@@ -3835,6 +3944,12 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
         badge: "Career Guide (Featured)",
         desc: "What a DevOps Engineer does, which tools are mandatory, and how to start your career in Germany.",
         to: "/guides/devops-engineer/",
+      },
+      {
+        title: "What is DevOps? Principles, CI/CD and culture explained simply",
+        badge: "Fundamentals Guide",
+        desc: "How DevOps transforms collaboration between software development and IT operations.",
+        to: "/guides/what-is-devops/",
       },
       {
         title: "AWS certifications: which one to take first in 2026",
@@ -3856,6 +3971,8 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       { title: "Multi-Cloud Skills (AWS + Azure)", desc: "Module 3 adds Microsoft Azure — highly valued by enterprise employers." },
       { title: "Kubernetes & Terraform Focus", desc: "Intensive hands-on practice with Docker, Kubernetes, Terraform, and CI/CD automation." },
       { title: "AZAV-Certified & 100% Funded", desc: "All 5 program variants are eligible for a Bildungsgutschein." },
+      { title: "Live Classes with Max. 15 Seats", desc: "Get direct, real-time help debugging cloud deployments and pipelines." },
+      { title: "Career Coaching & Graduate Support", desc: "LinkedIn and GitHub portfolio optimization plus targeted preparation for technical cloud interviews." },
     ],
     reviewsH2: "What graduates say",
     reviews: [
@@ -3879,6 +3996,10 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     faqH2: "AWS & DevOps Course FAQ",
     faqs: [
       {
+        q: "What does a DevOps engineer do?",
+        a: "A DevOps engineer bridges software development and IT operations. They automate build, test, and deployment processes with CI/CD pipelines, manage containers with Docker and Kubernetes, and provision cloud infrastructure as code (Terraform).",
+      },
+      {
         q: "Which AWS certifications does the course prepare me for?",
         a: "Module 1 prepares you for the AWS Certified Solutions Architect – Associate (SAA-C03) exam, and also covers the foundations for AWS Cloud Practitioner (CLF-C02). Module 3 prepares you for Microsoft Azure Fundamentals (AZ-900).",
       },
@@ -3897,6 +4018,10 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         q: "Is the course free with a Bildungsgutschein?",
         a: "Yes. All five module combinations are AZAV-certified and 100% covered with a Bildungsgutschein from the Agentur für Arbeit or Jobcenter.",
+      },
+      {
+        q: "When does the next cohort start?",
+        a: "New cohorts start regularly (upcoming dates include 24 August 2026, 12 October 2026, 30 November 2026, and 28 December 2026). In your consultation, we match the right start date to your Bildungsgutschein.",
       },
       {
         q: "Do I need to speak German?",
@@ -3942,9 +4067,11 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     heroBadges: ["Java & OOP", "Selenium & Cypress", "Playwright", "API Testing (Postman)", "SQL & Databases", "Jenkins CI/CD"],
     terminalTitle: "e2e_regression_suite.spec.ts",
     terminalLines: [
-      { text: "$ npx playwright test --project=chromium", color: "#4ade80" },
-      { text: "Running 64 end-to-end & API contract tests...", color: "#60a5fa" },
-      { text: "✓ Checkout flow & OAuth2 API verified (64 passed)", color: "#4ade80" },
+      { text: "@Test public void verifyCheckoutFlow() {", color: "#60a5fa" },
+      { text: "  driver.findElement(By.id('submit-order')).click();", color: "#e5e7eb" },
+      { text: "  assertEquals(200, apiResponse.getStatusCode());", color: "#fde047" },
+      { text: "}", color: "#60a5fa" },
+      { text: "✓ 142 automated tests passed in CI/CD pipeline", color: "#4ade80" },
     ],
     infoStrip: [
       ["Full-Time", "Structured Live Program"],
@@ -4008,6 +4135,30 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     curriculumH2: "What you learn in the SDET course",
     curriculumIntro: "Write clean, maintainable automated tests for real web platforms and microservices.",
+    specialFeature: {
+      h2: "What is an SDET?",
+      intro:
+        "SDET stands for Software Development Engineer in Test. While traditional testers click through software manually, an SDET builds automated test programs that check every new piece of code for bugs, performance, and security before it is released.",
+      cards: [
+        {
+          badge: "Role",
+          title: "Developer + Quality Engineer",
+          desc: "An SDET writes real code in Java or JavaScript to build test frameworks for web apps, databases, and APIs.",
+        },
+        {
+          badge: "Market Advantage",
+          title: "An Ideal Way into Tech Teams",
+          desc: "Because the scope of code is clearly defined, test automation often gives career changers a particularly fast route into development teams.",
+        },
+        {
+          badge: "Career",
+          title: "Future-Proof Demand",
+          desc: "Automated testing is a sought-after focus area in Agile CI/CD pipelines.",
+        },
+      ],
+      linkLabel: "Guide: Software Tester & Test Automation",
+      linkTo: "/guides/software-tester/",
+    },
     formatH2: "How the course works",
     formatIntro: "Daily live instruction in English combined with hands-on test automation labs.",
     formatHighlights: [
@@ -4018,6 +4169,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     summaryTable: [
       ["Schedule", "Mon–Fri, 09:00–16:45 CET"],
       ["Tech Stack", "Java, Selenium, Cucumber, Cypress, Playwright, Postman, SQL, Jenkins"],
+      ["Entry", "No prior knowledge required"],
       ["Class Size", "Max. 15 students"],
       ["Instruction Language", "English / German"],
       ["Funding", "AZAV-certified · 100% funded with a Bildungsgutschein"],
@@ -4040,24 +4192,24 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         title: "QA Automation Engineer / SDET",
         desc: "Develops automated end-to-end and API test frameworks and integrates them into CI/CD pipelines.",
-        guideLabel: "Full Stack & Software Engineering Guides",
-        guideUrl: "/guides/full-stack-developer/",
+        guideLabel: "What does a Software Tester do?",
+        guideUrl: "/guides/software-tester/",
       },
       {
         title: "Quality Assurance (QA) Analyst",
         desc: "Plans test strategies, executes exploratory and database tests, and manages release quality.",
-        guideLabel: "What is a Full Stack Developer?",
-        guideUrl: "/guides/full-stack-developer/",
+        guideLabel: "Guide: Software Tester",
+        guideUrl: "/guides/software-tester/",
       },
     ],
     clusterH2: "Guides on software careers in Germany",
     clusterIntro: "Explore developer roles, testing frameworks, and IT career paths in Germany.",
     clusterGuides: [
       {
-        title: "What is a full stack developer? Skills, roadmap and tools in 2026",
+        title: "Software tester: tasks, skills and how to get started",
         badge: "Career Guide",
-        desc: "Learn about software engineering roles, development tools, and career paths in Germany.",
-        to: "/guides/full-stack-developer/",
+        desc: "What software testers and QA engineers do in Germany and how career changers break into the field.",
+        to: "/guides/software-tester/",
       },
     ],
     whyH2: "Why learn software testing with Clarusway",
@@ -4066,6 +4218,9 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       { title: "Automation First", desc: "Learn Java, Selenium, Playwright, and RestAssured instead of manual-only theory." },
       { title: "Beginner Friendly", desc: "No prior coding experience required." },
       { title: "AZAV-Certified & 100% Funded", desc: "Full tuition coverage via Bildungsgutschein." },
+      { title: "Agile Work in a Scrum Process", desc: "Train with Jira, Git, GitHub, and CI/CD pipelines." },
+      { title: "Max. 15 Students", desc: "Intensive live mentoring and daily code reviews." },
+      { title: "Career Support Included", desc: "Help with your CV, portfolio, and technical interviews." },
     ],
     reviewsH2: "What graduates say",
     reviews: [
@@ -4083,6 +4238,10 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       {
         q: "What is an SDET?",
         a: "SDET stands for Software Development Engineer in Test — a professional who writes code to automatically test web applications, APIs, and databases within CI/CD pipelines.",
+      },
+      {
+        q: "Which programming language do I learn?",
+        a: "At the core, you learn Java and SQL, along with test frameworks such as Selenium WebDriver, Cucumber (BDD), JUnit/TestNG, and RestAssured for API testing.",
       },
       {
         q: "Do I need programming experience to join?",
@@ -4139,6 +4298,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     terminalLines: [
       { text: "$ kubectl create deployment payments --image=nginx:alpine --replicas=3", color: "#4ade80" },
       { text: "$ kubectl expose deployment payments --port=80 --target-port=8080", color: "#60a5fa" },
+      { text: "$ kubectl apply -f network-policy-strict.yaml", color: "#fde047" },
       { text: "✓ NetworkPolicy & LivenessProbe applied — CKAD Lab #14 passed", color: "#4ade80" },
     ],
     infoStrip: [
@@ -4203,6 +4363,30 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     ],
     curriculumH2: "What you learn in the Kubernetes CKAD course",
     curriculumIntro: "100% aligned with the official CNCF CKAD curriculum.",
+    specialFeature: {
+      h2: "Prerequisites",
+      intro:
+        "Because the Kubernetes CKAD course is a 4-week specialist training, participants should bring the following prior knowledge (if you do not have it yet, we recommend taking our AWS & DevOps course first):",
+      cards: [
+        {
+          badge: "Prerequisite 1",
+          title: "Linux Command Line & Text Editors",
+          desc: "Confident use of the Linux terminal and editors such as vim or nano, since the CKAD exam takes place entirely in the terminal.",
+        },
+        {
+          badge: "Prerequisite 2",
+          title: "Docker & Container Basics",
+          desc: "Understanding of container images, Dockerfiles, ports, environment variables, and container runtimes.",
+        },
+        {
+          badge: "Prerequisite 3",
+          title: "YAML Syntax & Git Basics",
+          desc: "Reading and editing structured YAML manifest files for Kubernetes resources.",
+        },
+      ],
+      linkLabel: "Go to the AWS & DevOps course (with preparatory course)",
+      linkTo: "/it-courses/devops-aws/",
+    },
     formatH2: "How the course works",
     formatIntro: "Because the CKAD exam is 100% performance-based in the terminal, you train every day on live Kubernetes clusters.",
     formatHighlights: [
@@ -4214,6 +4398,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       ["Duration", "4 Weeks (Full-Time)"],
       ["Prerequisites", "Basic Linux CLI & Docker container knowledge"],
       ["Exam Goal", "Certified Kubernetes Application Developer (CKAD)"],
+      ["Class Size", "Max. 15 students"],
       ["Instruction Language", "English / German"],
       ["Funding", "AZAV-certified · Bildungsgutschein & QCG"],
     ],
@@ -4243,6 +4428,12 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     clusterIntro: "Learn more about DevOps roles and cloud certifications.",
     clusterGuides: [
       {
+        title: "What is DevOps? Principles, CI/CD and containers",
+        badge: "Fundamentals Guide",
+        desc: "How Docker and Kubernetes power modern deployment pipelines.",
+        to: "/guides/what-is-devops/",
+      },
+      {
         title: "What does a DevOps engineer do? Core tools and career path",
         badge: "Career Guide",
         desc: "Why Docker and Kubernetes are core requirements for DevOps roles in Germany.",
@@ -4255,6 +4446,8 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       { title: "100% Hands-On CLI Labs", desc: "Practice real CKAD scenarios instead of passive slides." },
       { title: "4-Week Compact Format", desc: "Earn an internationally recognized cloud-native specialization quickly." },
       { title: "AZAV-Certified", desc: "Eligible for Bildungsgutschein and QCG funding." },
+      { title: "Small Live Groups (Max. 15 Seats)", desc: "Direct troubleshooting and support from experienced DevOps trainers." },
+      { title: "Realistic Exam Simulators", desc: "Timed mock exams prepare you thoroughly for exam day." },
     ],
     reviewsH2: "What graduates say",
     reviews: [
@@ -4270,12 +4463,24 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     faqH2: "Kubernetes CKAD Course FAQ",
     faqs: [
       {
+        q: "Who is the course for?",
+        a: "The course is designed for software developers, DevOps engineers, cloud engineers, and system administrators who want to get their Kubernetes skills certified.",
+      },
+      {
         q: "What is the CKAD certification?",
         a: "CKAD (Certified Kubernetes Application Developer) is an official certification from the Cloud Native Computing Foundation (CNCF) that tests your ability to design, build, and deploy cloud-native applications on Kubernetes in a live terminal exam.",
       },
       {
         q: "Do I need prior knowledge?",
         a: "Yes, basic familiarity with the Linux command line and Docker containers is recommended. If you are a complete beginner, Clarusway recommends starting with the AWS & DevOps Course.",
+      },
+      {
+        q: "Is the exam included?",
+        a: "The course covers complete theoretical and hands-on preparation, including exam simulations. We discuss the details of registering for the exam with the Linux Foundation / CNCF in your consultation.",
+      },
+      {
+        q: "How does the course work?",
+        a: "Over 4 weeks of live online classes, you train all five official CKAD exam domains directly in a Kubernetes cluster.",
       },
       {
         q: "Is the course free with a Bildungsgutschein?",
@@ -4516,28 +4721,16 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
     clusterIntro: "Explore in-depth role guides for the primary IT tracks in Germany.",
     clusterGuides: [
       {
-        title: "What does a data analyst do? Tasks, skills and career path in Germany",
-        badge: "Data & AI",
-        desc: "Daily tasks, Python and SQL requirements, and career opportunities in Germany.",
-        to: "/guides/data-analyst/",
+        title: "Career change into IT: paths, requirements and funding",
+        badge: "Orientation Guide (Featured)",
+        desc: "Which IT jobs are open to you without a computer science degree, and how to plan your move into tech.",
+        to: "/guides/career-change-into-it/",
       },
       {
-        title: "What is an AI engineer? Role, skills and roadmap in Germany",
-        badge: "Data & AI",
-        desc: "Production LLMs, RAG, and agent orchestration skills expected by German employers.",
-        to: "/guides/ai-engineer/",
-      },
-      {
-        title: "What is a full stack developer? Skills, roadmap and tools in 2026",
-        badge: "Software",
-        desc: "React, Next.js, TypeScript, and modern AI coding workflows.",
-        to: "/guides/full-stack-developer/",
-      },
-      {
-        title: "What does a SOC analyst do? Role, tools and career in Germany",
-        badge: "Cyber Security",
-        desc: "Monitoring SIEM alerts, incident containment, and German security demand.",
-        to: "/guides/soc-analyst/",
+        title: "Funded training through the Agentur für Arbeit and Jobcenter: how it works",
+        badge: "Funding Guide",
+        desc: "Five steps to a Bildungsgutschein or AVGS.",
+        to: "/guides/funded-it-training-germany/",
       },
     ],
     whyH2: "Why take the IT Orientation course with Clarusway",
@@ -4546,6 +4739,7 @@ export const EN_COURSES: Record<CourseKey, CoursePageData> = {
       { title: "Test All 5 IT Domains", desc: "Try Data/AI, Web Development, Cyber Security, Cloud/DevOps, and QA." },
       { title: "Personal Career Roadmap", desc: "1-on-1 feedback from experienced mentors in English." },
       { title: "Stronger Jobcenter Application", desc: "Present a documented study plan for your Bildungsgutschein." },
+      { title: "No Prior Knowledge Required", desc: "Designed specifically for people with no previous IT background." },
     ],
     reviewsH2: "What graduates say",
     reviews: [
