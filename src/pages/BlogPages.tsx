@@ -38,6 +38,149 @@ function SearchIcon({ className = "w-5 h-5" }: { className?: string }) {
   );
 }
 
+// "Our courses" box shown in the sidebar (replaces the old CTA card)
+const COURSE_LINKS: { icon: "ai" | "cloud" | "cyber" | "code" | "test" | "compass"; de: string; en: string; deTo: string; enTo: string; tagDe: string; tagEn: string }[] = [
+  { icon: "ai", de: "AI Engineering", en: "AI Engineering", deTo: "/it-kurse/ai-engineer-weiterbildung/", enTo: "/it-courses/ai-engineering/", tagDe: "Bildungsgutschein", tagEn: "Bildungsgutschein" },
+  { icon: "cloud", de: "Cloud & DevOps", en: "Cloud & DevOps", deTo: "/it-kurse/aws-devops-weiterbildung/", enTo: "/it-courses/devops-aws/", tagDe: "Bildungsgutschein", tagEn: "Bildungsgutschein" },
+  { icon: "cyber", de: "Cyber Security", en: "Cyber Security", deTo: "/it-kurse/cyber-security-weiterbildung/", enTo: "/it-courses/cyber-security/", tagDe: "Bildungsgutschein", tagEn: "Bildungsgutschein" },
+  { icon: "code", de: "Full Stack Entwicklung", en: "Full Stack Development", deTo: "/it-kurse/full-stack-entwickler-weiterbildung/", enTo: "/it-courses/full-stack-developer/", tagDe: "Bildungsgutschein", tagEn: "Bildungsgutschein" },
+  { icon: "test", de: "Software Testing (SDET)", en: "Software Testing (SDET)", deTo: "/it-kurse/sdet-weiterbildung/", enTo: "/it-courses/software-development-engineer-in-test/", tagDe: "Bildungsgutschein", tagEn: "Bildungsgutschein" },
+  { icon: "compass", de: "IT-Orientierungskurs", en: "IT Orientation Course", deTo: "/it-orientierungskurs/", enTo: "/it-orientation-course/", tagDe: "AVGS", tagEn: "AVGS" },
+];
+
+const COURSE_ICON_PATHS: Record<string, string[]> = {
+  ai: ["M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"],
+  cloud: ["M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A5.5 5.5 0 0 0 7.7 8.4 4.2 4.2 0 0 0 6.5 19Z"],
+  cyber: ["M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3Z", "M9.5 12l1.8 1.8 3.4-3.6"],
+  code: ["m8 8-4 4 4 4", "m16 8 4 4-4 4", "m13.5 6-3 12"],
+  test: ["M8 4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Z", "m8.5 12.2 2.3 2.3 4.7-4.8"],
+  compass: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "m15.5 8.5-2 5-5 2 2-5 5-2Z"],
+};
+
+function LineIcon({ paths, className = "w-4 h-4" }: { paths: string[]; className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+      {paths.map((d) => (
+        <path key={d} d={d} />
+      ))}
+    </svg>
+  );
+}
+
+function CoursesBox({ lang, highlightTo }: { lang: BlogLang; highlightTo?: string }) {
+  const isEn = lang === "en";
+  return (
+    <div className="rounded-2xl border border-gray-200/80 bg-white overflow-hidden">
+      <div className="px-5 pt-5 pb-3">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#e51a59] mb-1">{isEn ? "100 % fundable" : "100 % förderfähig"}</p>
+        <p className="text-lg font-semibold text-[#1a1d2e] leading-snug">{isEn ? "Our courses" : "Unsere Kurse"}</p>
+      </div>
+      <ul className="px-2 pb-2">
+        {COURSE_LINKS.map((c) => {
+          const to = isEn ? c.enTo : c.deTo;
+          const on = highlightTo === to;
+          return (
+            <li key={to}>
+              <Link
+                to={to}
+                className={`group flex items-center gap-3 rounded-xl px-3 py-2.5 transition-colors ${on ? "bg-[#fde8ef]" : "hover:bg-[#f6f7fb]"}`}
+              >
+                <span className={`w-8 h-8 shrink-0 rounded-[9px] flex items-center justify-center border ${on ? "bg-[#e51a59] border-[#e51a59] text-white" : "bg-[#fde8ef] border-[#e51a59]/15 text-[#e51a59]"}`}>
+                  <LineIcon paths={COURSE_ICON_PATHS[c.icon]} />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-sm font-semibold text-[#1a1d2e] leading-tight group-hover:text-[#e51a59] transition-colors">{isEn ? c.en : c.de}</span>
+                  <span className="block text-[11px] text-gray-500">{isEn ? c.tagEn : c.tagDe}</span>
+                </span>
+                <ArrowRightIcon className="w-3.5 h-3.5 text-gray-300 group-hover:text-[#e51a59] group-hover:translate-x-0.5 transition-all" />
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+      <div className="p-4 pt-2 border-t border-gray-100">
+        <Link
+          to={isEn ? "/it-courses/" : "/it-kurse/"}
+          className="inline-flex w-full items-center justify-center gap-2 h-11 rounded-xl bg-[#e51a59] hover:bg-[#c7154d] text-white text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e51a59] focus-visible:ring-offset-2"
+        >
+          {isEn ? "Compare all IT courses" : "Alle IT-Kurse vergleichen"}
+          <ArrowRightIcon className="w-4 h-4" />
+        </Link>
+      </div>
+    </div>
+  );
+}
+
+// Share buttons: LinkedIn & X open their share dialogs; Instagram & Medium have
+// no web share link, so the article link is copied and the platform opens.
+function ShareButtons({ title, lang }: { title: string; lang: BlogLang }) {
+  const isEn = lang === "en";
+  const [note, setNote] = useState("");
+  const url = typeof window !== "undefined" ? window.location.origin + window.location.pathname : "";
+  const enc = encodeURIComponent;
+
+  const copyThenOpen = async (target: string, label: string) => {
+    try {
+      await navigator.clipboard.writeText(url);
+      setNote(isEn ? `Link copied – paste it in ${label}.` : `Link kopiert – füge ihn in ${label} ein.`);
+    } catch {
+      setNote(url);
+    }
+    window.open(target, "_blank", "noopener,noreferrer");
+    window.setTimeout(() => setNote(""), 4000);
+  };
+
+  const btn =
+    "w-11 h-11 rounded-full border border-gray-200 bg-white text-[#1a1d2e] flex items-center justify-center transition-colors hover:bg-[#e51a59] hover:border-[#e51a59] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e51a59] focus-visible:ring-offset-2";
+
+  return (
+    <div>
+      <p className="text-xs font-semibold uppercase tracking-[0.12em] text-gray-400 mb-2.5">{isEn ? "Share this article" : "Artikel teilen"}</p>
+      <div className="flex flex-wrap items-center gap-2">
+        <button type="button" className={btn} aria-label="Instagram" title="Instagram" onClick={() => copyThenOpen("https://www.instagram.com/", "Instagram")}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="w-[18px] h-[18px]" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </button>
+        <button type="button" className={btn} aria-label="Medium" title="Medium" onClick={() => copyThenOpen("https://medium.com/new-story", "Medium")}>
+          <svg viewBox="0 0 24 24" fill="currentColor" className="w-[18px] h-[18px]" aria-hidden="true">
+            <ellipse cx="7" cy="12" rx="5" ry="5.5" />
+            <ellipse cx="16" cy="12" rx="2.6" ry="5.2" />
+            <ellipse cx="21" cy="12" rx="1" ry="4.6" />
+          </svg>
+        </button>
+        <a
+          className={btn}
+          aria-label="LinkedIn"
+          title="LinkedIn"
+          href={`https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" className="w-[17px] h-[17px]" aria-hidden="true">
+            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4V9.75Z" />
+          </svg>
+        </a>
+        <a
+          className={btn}
+          aria-label="X"
+          title="X"
+          href={`https://twitter.com/intent/tweet?url=${enc(url)}&text=${enc(title)}`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" className="w-[16px] h-[16px]" aria-hidden="true">
+            <path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78L17.75 3Zm-1.08 16.2h1.7L7.4 4.74H5.58L16.67 19.2Z" />
+          </svg>
+        </a>
+      </div>
+      <p className="text-xs text-gray-500 mt-2 min-h-[1rem]" aria-live="polite">{note}</p>
+    </div>
+  );
+}
+
 function CategoryPill({ cat, lang, onDark = false }: { cat: BlogCategoryKey; lang: BlogLang; onDark?: boolean }) {
   return (
     <span
@@ -369,22 +512,6 @@ export function BlogPostPage() {
     </nav>
   );
 
-  const CtaCard = () => (
-    <div className="relative overflow-hidden rounded-2xl bg-[#1a1d2e] text-white p-6">
-      <div aria-hidden="true" className="absolute -right-10 -top-10 w-40 h-40 rounded-full" style={{ background: "radial-gradient(circle, rgba(229,26,89,0.45) 0%, rgba(229,26,89,0) 70%)" }} />
-      <p className="relative text-[11px] font-semibold uppercase tracking-[0.12em] text-[#f472b6] mb-2">{isEn ? "100 % funded" : "100 % gefördert"}</p>
-      <p className="relative text-lg font-semibold leading-snug mb-2">{post.cta.title}</p>
-      <p className="relative text-sm text-white/70 leading-relaxed mb-5">{post.cta.text}</p>
-      <Link
-        to={post.cta.to}
-        className="relative inline-flex w-full items-center justify-center gap-2 h-11 rounded-xl bg-[#e51a59] hover:bg-[#c7154d] text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
-      >
-        {post.cta.label}
-        <ArrowRightIcon className="w-4 h-4" />
-      </Link>
-    </div>
-  );
-
   return (
     <div style={{ fontFamily: "'Inter', -apple-system, sans-serif", color: DARK }} className="bg-white">
       <SeoHead title={post.metaTitle} description={post.metaDescription} path={path} ogImage={post.image} breadcrumbs={breadcrumbs} schema={schema} />
@@ -438,7 +565,7 @@ export function BlogPostPage() {
               </div>
             </details>
             <div className="hidden lg:block">
-              <CtaCard />
+              <CoursesBox lang={L} highlightTo={post.cta.to} />
             </div>
           </aside>
 
@@ -476,9 +603,9 @@ export function BlogPostPage() {
               </section>
             ))}
 
-            {/* mobile CTA */}
+            {/* mobile: courses */}
             <div className="lg:hidden mb-10">
-              <CtaCard />
+              <CoursesBox lang={L} highlightTo={post.cta.to} />
             </div>
 
             {/* AUTHOR */}
@@ -493,6 +620,9 @@ export function BlogPostPage() {
                   {author.linkLabel}
                   <ArrowRightIcon className="w-4 h-4" />
                 </Link>
+                <div className="mt-5 pt-5 border-t border-gray-100">
+                  <ShareButtons title={post.title} lang={L} />
+                </div>
               </div>
             </div>
           </article>
