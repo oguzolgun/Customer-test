@@ -21,6 +21,7 @@ import {
   CorporateTrainingPage,
 } from "./pages/FundingPages";
 import { GuidesHubPage, GuideArticlePage } from "./pages/GuidesPages";
+import { BlogHubPage, BlogPostPage } from "./pages/BlogPages";
 import {
   AboutPage,
   SuccessStoriesPage,
@@ -156,6 +157,7 @@ function SeoSitemapDrawer() {
                     ["Bildungsgutschein", "/bildungsgutschein/"],
                     ["AVGS Voucher", "/avgs/"],
                     ["QCG Employees", "/qualifizierungschancengesetz/"],
+                    ["Blog (EN)", "/en/blog/"],
                     ["Guides Hub", "/guides/"],
                     ["Career Change IT", "/guides/career-change-into-it/"],
                     ["Funded Training", "/guides/funded-it-training-germany/"],
@@ -180,6 +182,7 @@ function SeoSitemapDrawer() {
                     ["Bildungsgutschein", "/bildungsgutschein/"],
                     ["AVGS Gutschein", "/avgs/"],
                     ["QCG Förderung", "/qualifizierungschancengesetz/"],
+                    ["Blog (DE)", "/blog/"],
                     ["Ratgeber Hub", "/ratgeber/"],
                     ["Quereinstieg IT", "/ratgeber/quereinstieg-it/"],
                     ["Arbeitsagentur", "/ratgeber/weiterbildung-arbeitsagentur/"],
@@ -367,6 +370,16 @@ export default function App() {
               {/* =============================================================
                   GUIDES & BLOGS HUB + ARTICLES (DE /ratgeber/ & EN /guides/)
                   ============================================================= */}
+              {/* Blog — DE /blog/, EN /en/blog/ (separate from Ratgeber/Guides) */}
+              <Route path="/blog" element={<BlogHubPage />} />
+              <Route path="/blog/" element={<BlogHubPage />} />
+              <Route path="/blog/:slug" element={<BlogPostPage />} />
+              <Route path="/blog/:slug/" element={<BlogPostPage />} />
+              <Route path="/en/blog" element={<BlogHubPage />} />
+              <Route path="/en/blog/" element={<BlogHubPage />} />
+              <Route path="/en/blog/:slug" element={<BlogPostPage />} />
+              <Route path="/en/blog/:slug/" element={<BlogPostPage />} />
+
               <Route path="/ratgeber" element={<GuidesHubPage />} />
               <Route path="/ratgeber/" element={<GuidesHubPage />} />
               <Route path="/ratgeber/:slug" element={<GuideArticlePage />} />
@@ -618,7 +631,6 @@ export default function App() {
               />
 
               {/* Legacy Blog & FAQ Redirects */}
-              <Route path="/blog/*" element={<Navigate to="/guides/" replace />} />
               <Route
                 path="/blog/ai-replace-cybersecurity-professionals/*"
                 element={<Navigate to="/guides/will-ai-replace-cybersecurity-professionals/" replace />}

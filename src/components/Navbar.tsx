@@ -191,6 +191,7 @@ const enFundingItems = [
 ];
 
 const deRatgeberItems = [
+  { label: "Blog", sub: "Tipps zu Quereinstieg, Förderung & Lernen", to: "/blog/" },
   { label: "Alle Ratgeber", sub: "Alle Leitfäden zu IT-Berufen & Förderung", to: "/ratgeber/" },
   { label: "Weiterbildung über Arbeitsagentur", sub: "Schritt für Schritt zur Förderung", to: "/ratgeber/weiterbildung-arbeitsagentur/" },
   { label: "Quereinstieg in die IT", sub: "Wege, Voraussetzungen & Perspektiven", to: "/ratgeber/quereinstieg-it/" },
@@ -198,6 +199,7 @@ const deRatgeberItems = [
 ];
 
 const enGuidesItems = [
+  { label: "Blog", sub: "Tips on career change, funding & learning", to: "/en/blog/" },
   { label: "All guides", sub: "All career & certification guides", to: "/guides/" },
   { label: "What does a data analyst do?", sub: "Daily tasks, Python, SQL & skills", to: "/guides/data-analyst/" },
   { label: "What does a SOC analyst do?", sub: "Incident triage, SIEM & tools", to: "/guides/soc-analyst/" },
@@ -509,7 +511,7 @@ export default function Navbar() {
               aria-expanded={openDropdown === "guides"}
               className="flex items-center gap-1.5 px-3 py-2 rounded-lg text-[14px] font-medium tracking-[-0.01em] transition-colors hover:bg-gray-50"
               style={{
-                color: normPath.startsWith("/ratgeber/") || normPath.startsWith("/guides/") ? PRIMARY : DARK,
+                color: normPath.startsWith("/ratgeber/") || normPath.startsWith("/guides/") || normPath.startsWith("/blog/") || normPath.startsWith("/en/blog/") ? PRIMARY : DARK,
               }}
             >
               <span>{lang === "de" ? "Ratgeber" : "Guides"}</span>

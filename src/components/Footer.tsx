@@ -38,6 +38,7 @@ export default function Footer() {
           {
             title: "Ratgeber",
             links: [
+              { label: "Blog", to: "/blog/" },
               { label: "Alle Ratgeber", to: "/ratgeber/" },
               { label: "Weiterbildung über Arbeitsagentur", to: "/ratgeber/weiterbildung-arbeitsagentur/" },
               { label: "Quereinstieg in die IT", to: "/ratgeber/quereinstieg-it/" },
@@ -94,6 +95,7 @@ export default function Footer() {
           {
             title: "Guides",
             links: [
+              { label: "Blog", to: "/en/blog/" },
               { label: "All guides", to: "/guides/" },
               { label: "What does a Data Analyst do?", to: "/guides/data-analyst/" },
               { label: "What is an AI Engineer?", to: "/guides/ai-engineer/" },

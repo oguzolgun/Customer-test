@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState, useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
+import { BLOG_POSTS } from "@/data/blogData";
 
 export type SiteLang = "de" | "en";
 
@@ -267,6 +268,17 @@ export const HREFLANG_PAIRS: HreflangPair[] = [
   },
 ];
 
+// Blog: DE /blog/ <-> EN /en/blog/, plus every post with its translated pair
+HREFLANG_PAIRS.push(
+  { deNew: "/blog/", deLegacy: "/blog/", en: "/en/blog/", hasCounterpart: true },
+  ...BLOG_POSTS.filter((p) => p.lang === "de").map((p) => ({
+    deNew: `/blog/${p.slug}/`,
+    deLegacy: `/blog/${p.slug}/`,
+    en: `/en/blog/${p.pair}/`,
+    hasCounterpart: true,
+  }))
+);
+
 export function normalizePath(p: string): string {
   if (!p || p === "/") return "/";
   const clean = p.split("?")[0].split("#")[0];
@@ -281,6 +293,7 @@ export function detectLangFromPath(pathname: string): SiteLang | null {
     norm === "/financing-and-tuition/" ||
     norm === "/enterprise-corporate-training/" ||
     norm.startsWith("/guides/") ||
+    norm.startsWith("/en/blog/") ||
     norm === "/about/" ||
     norm === "/success-stories/" ||
     norm === "/career-management/" ||
@@ -298,6 +311,7 @@ export function detectLangFromPath(pathname: string): SiteLang | null {
     norm === "/finanzierung/" ||
     norm === "/fuer-unternehmen/" ||
     norm.startsWith("/ratgeber/") ||
+    norm.startsWith("/blog/") ||
     norm === "/ueber-uns/" ||
     norm === "/erfolgsgeschichten/" ||
     norm === "/karriere-management/" ||
