@@ -22,12 +22,12 @@ import {
 } from "./pages/FundingPages";
 import { GuidesHubPage, GuideArticlePage } from "./pages/GuidesPages";
 import { BlogHubPage, BlogPostPage } from "./pages/BlogPages";
+import { ConsultationPage, SmartMatchingToolPage } from "./pages/AdvicePages";
 import {
   AboutPage,
   SuccessStoriesPage,
   CareerManagementPage,
   EventsPage,
-  ConsultationPage,
   ThankYouPage,
   ReferFriendPage,
   ContactPage,
@@ -158,6 +158,7 @@ function SeoSitemapDrawer() {
                     ["AVGS Voucher", "/avgs/"],
                     ["QCG Employees", "/qualifizierungschancengesetz/"],
                     ["Blog (EN)", "/en/blog/"],
+                    ["Smart Matching Tool (EN)", "/en/smart-matching-tool/"],
                     ["Guides Hub", "/guides/"],
                     ["Career Change IT", "/guides/career-change-into-it/"],
                     ["Funded Training", "/guides/funded-it-training-germany/"],
@@ -183,6 +184,7 @@ function SeoSitemapDrawer() {
                     ["AVGS Gutschein", "/avgs/"],
                     ["QCG Förderung", "/qualifizierungschancengesetz/"],
                     ["Blog (DE)", "/blog/"],
+                    ["Smart Matching Tool", "/smart-matching-tool/"],
                     ["Ratgeber Hub", "/ratgeber/"],
                     ["Quereinstieg IT", "/ratgeber/quereinstieg-it/"],
                     ["Arbeitsagentur", "/ratgeber/weiterbildung-arbeitsagentur/"],
@@ -402,6 +404,8 @@ export default function App() {
               <Route path="/events/*" element={<EventsPage />} />
               <Route path="/beratung/*" element={<ConsultationPage />} />
               <Route path="/application-form/*" element={<ConsultationPage />} />
+              <Route path="/smart-matching-tool/*" element={<SmartMatchingToolPage />} />
+              <Route path="/en/smart-matching-tool/*" element={<SmartMatchingToolPage />} />
               <Route path="/danke/*" element={<ThankYouPage />} />
               <Route path="/thank-you/*" element={<ThankYouPage />} />
               <Route path="/freunde-werben/*" element={<ReferFriendPage />} />

@@ -32,7 +32,7 @@ declare global {
 }
 
 export function trackGa4Event(
-  eventName: "beratung_angefragt" | "lehrplan_download" | "Form_donusumu_qcg_de",
+  eventName: "beratung_angefragt" | "lehrplan_download" | "Form_donusumu_qcg_de" | "smt_demo_angefragt",
   params: Record<string, unknown> = {}
 ) {
   if (typeof window !== "undefined") {

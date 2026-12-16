@@ -211,6 +211,7 @@ const deAboutItems = [
   { label: "Erfolgsgeschichten", sub: "Erfahrungen und Bewertungen von Absolventen", to: "/erfolgsgeschichten/" },
   { label: "Karriere-Management", sub: "Coaching, Interview-Prep & Absolventen-Support", to: "/karriere-management/" },
   { label: "Events", sub: "Kostenlose Webinare, Workshops & Info-Sessions", to: "/events/" },
+  { label: "Smart Matching Tool", sub: "KI-Matching von Mentoren & Neuankömmlingen", to: "/smart-matching-tool/" },
 ];
 
 const enAboutItems = [
@@ -218,6 +219,7 @@ const enAboutItems = [
   { label: "Success stories", sub: "Graduate stories & independent platform reviews", to: "/success-stories/" },
   { label: "Career Management", sub: "Coaching, interview prep & graduate support", to: "/career-management/" },
   { label: "Events", sub: "Free info sessions, workshops & Demo Days", to: "/events/" },
+  { label: "Smart Matching Tool", sub: "AI matching of mentors & newcomers", to: "/en/smart-matching-tool/" },
 ];
 
 export default function Navbar() {

@@ -270,6 +270,7 @@ export const HREFLANG_PAIRS: HreflangPair[] = [
 
 // Blog: DE /blog/ <-> EN /en/blog/, plus every post with its translated pair
 HREFLANG_PAIRS.push(
+  { deNew: "/smart-matching-tool/", deLegacy: "/smart-matching-tool/", en: "/en/smart-matching-tool/", hasCounterpart: true },
   { deNew: "/blog/", deLegacy: "/blog/", en: "/en/blog/", hasCounterpart: true },
   ...BLOG_POSTS.filter((p) => p.lang === "de").map((p) => ({
     deNew: `/blog/${p.slug}/`,
@@ -294,6 +295,7 @@ export function detectLangFromPath(pathname: string): SiteLang | null {
     norm === "/enterprise-corporate-training/" ||
     norm.startsWith("/guides/") ||
     norm.startsWith("/en/blog/") ||
+    norm.startsWith("/en/smart-matching-tool/") ||
     norm === "/about/" ||
     norm === "/success-stories/" ||
     norm === "/career-management/" ||
@@ -312,6 +314,7 @@ export function detectLangFromPath(pathname: string): SiteLang | null {
     norm === "/fuer-unternehmen/" ||
     norm.startsWith("/ratgeber/") ||
     norm.startsWith("/blog/") ||
+    norm.startsWith("/smart-matching-tool/") ||
     norm === "/ueber-uns/" ||
     norm === "/erfolgsgeschichten/" ||
     norm === "/karriere-management/" ||
