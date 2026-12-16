@@ -569,7 +569,6 @@ function ConsultationForm() {
     ]
   );
 
-
   const trust: Item[] = L(
     [
       { icon: ICON.person, t: "Persönliche Beratung", d: "Bis zu einer Stunde 1:1 via Zoom – auf Deutsch oder Englisch, mit Rückmeldung innerhalb von 24 Stunden." },
@@ -669,6 +668,10 @@ function ConsultationForm() {
 
       <Section id="foerderwege" tone="rose" eyebrow={L("Förderwege", "Funding routes")} title={L("Vier Wege. Ein Ziel.", "Four routes. One goal.")}>
         <Tabs tabs={fundingTabs} />
+      </Section>
+
+      <Section id="termin" tone="soft" eyebrow={L("Termin buchen", "Book a slot")} title={L("Buche deinen Termin online", "Book your appointment online")} sub={L("Lieber gleich einen festen Termin? Wähle einen freien Slot für deine kostenlose Beratung mit unserer Studienberatung.", "Prefer a fixed time slot right away? Pick a free slot for your free consultation with our student advisory team.")}>
+        <AppointmentBooking isEn={isEn} />
       </Section>
 
       <Section eyebrow={L("Warum Clarusway", "Why Clarusway")} title={L("Besser lernen – gemeinsam.", "Learn better – together.")}>
@@ -817,14 +820,10 @@ function ConsultationForm() {
           </form>
       </FormBlock>
 
-      <Section id="termin" eyebrow={L("Termin buchen", "Book a slot")} title={L("Buche deinen Termin online", "Book your appointment online")} sub={L("Lieber gleich einen festen Termin? Wähle einen freien Slot für deine kostenlose Beratung mit unserer Studienberatung.", "Prefer a fixed time slot right away? Pick a free slot for your free consultation with our student advisory team.")}>
-        <AppointmentBooking isEn={isEn} />
-      </Section>
-
-      <Section tone="soft" title={L("Clarusway in Zahlen", "Clarusway in numbers")}>
+      <Section title={L("Clarusway in Zahlen", "Clarusway in numbers")}>
         <dl className="grid grid-cols-2 lg:grid-cols-4 gap-6">
           {stats.map(([v, l]) => (
-            <div key={l} className="rounded-3xl bg-white border border-gray-200/80 p-6 sm:p-8 text-center">
+            <div key={l} className="rounded-3xl bg-[#f6f7fb] p-6 sm:p-8 text-center">
               <dt className="text-4xl sm:text-5xl font-medium tracking-[-0.03em] text-[#e51a59] mb-3">{v}</dt>
               <dd className="text-sm text-gray-600">{l}</dd>
             </div>
