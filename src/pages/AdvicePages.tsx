@@ -349,7 +349,7 @@ function Reviews({ isEn }: { isEn: boolean }) {
   const arrow = "w-10 h-10 rounded-full bg-white border border-gray-200 text-[#1a1d2e] flex items-center justify-center hover:border-[#e51a59] hover:text-[#e51a59] transition-colors disabled:opacity-30 disabled:pointer-events-none";
 
   return (
-    <figure className="lg:col-span-8">
+    <figure>
       <div role="tablist" className="flex flex-wrap gap-2 mb-8">
         {REVIEWS.map((g, k) => (
           <button
@@ -694,16 +694,17 @@ export function ConsultationPage() {
       </Section>
 
       <Section eyebrow={L("Bewertungen", "Reviews")} title={L("So starten unsere Teilnehmenden neu durch", "See how our learners restart")}>
-        <div className="rounded-3xl bg-[#f6f7fb] p-6 sm:p-12 grid lg:grid-cols-12 gap-10">
-          <div className="lg:col-span-4 flex lg:flex-col gap-10">
+        <div className="relative overflow-hidden rounded-3xl bg-[#f6f7fb] p-6 sm:p-12 grid lg:grid-cols-12 gap-10">
+          <span aria-hidden="true" className="absolute -left-24 -top-24 w-[420px] h-[420px] rounded-full bg-[radial-gradient(circle,rgba(229,26,89,0.16),transparent_65%)]" />
+          <div className="relative lg:col-span-4 grid grid-cols-2 lg:grid-cols-1 gap-4 content-start">
             {[["4,9/5", "4.9/5", "Google & Career Karma"], ["max. 15", "max. 15", L("Teilnehmende pro Klasse", "learners per class")]].map(([de, en, l]) => (
-              <p key={l}>
-                <span className="block text-4xl sm:text-5xl font-medium tracking-[-0.03em] text-[#e51a59] mb-2">{L(de, en)}</span>
+              <p key={l} className="rounded-2xl bg-white/60 backdrop-blur-xl border border-white/80 shadow-[0_8px_30px_rgba(26,29,46,0.06)] p-5 sm:p-6">
+                <span className="block text-3xl sm:text-4xl font-medium tracking-[-0.03em] text-[#e51a59] mb-1.5">{L(de, en)}</span>
                 <span className="text-sm text-gray-500">{l}</span>
               </p>
             ))}
           </div>
-          <Reviews isEn={isEn} />
+          <div className="relative lg:col-span-8"><Reviews isEn={isEn} /></div>
         </div>
       </Section>
 
