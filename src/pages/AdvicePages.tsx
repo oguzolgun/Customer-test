@@ -87,7 +87,7 @@ function HeroCard({ chip, title, sub, primary, more, visual, trust }: { chip: st
             <a href={more.href} className={btnLink}>{more.label} <ArrowRightIcon className="w-4 h-4" /></a>
           </div>
         </div>
-        <div className="px-4 sm:px-10">{visual}</div>
+        <div className="px-3 pb-3 sm:px-10 sm:pb-10">{visual}</div>
       </div>
       <ul className="max-w-7xl mx-auto flex flex-wrap justify-center gap-x-8 gap-y-2 py-6 text-sm text-gray-500">
         {trust.map((t, i) => <li key={i} className="inline-flex items-center gap-2">{t}</li>)}
@@ -271,6 +271,130 @@ const stars = (
   </span>
 );
 
+/* ------------------------------------------------------------- reviews */
+
+// Official platform marks (Google "G" and Trustpilot star as SVG, the others from the former clarusway.de badges)
+const PLATFORM_LOGO: Record<string, React.ReactNode> = {
+  Google: (
+    <svg viewBox="0 0 24 24" className="w-4 h-4" aria-hidden="true">
+      <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47a5.5 5.5 0 0 1-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82Z" />
+      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09A12 12 0 0 0 12 24Z" />
+      <path fill="#FBBC05" d="M5.27 14.29a7.2 7.2 0 0 1 0-4.58V6.62H1.29a12 12 0 0 0 0 10.76l3.98-3.09Z" />
+      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42A11.5 11.5 0 0 0 12 0 12 12 0 0 0 1.29 6.62l3.98 3.09C6.22 6.86 8.87 4.75 12 4.75Z" />
+    </svg>
+  ),
+  "Course Report": <img src="/images/bewertungen/course-report.webp" alt="" className="w-5 h-5 object-contain" />,
+  SwitchUp: <img src="/images/bewertungen/switchup.webp" alt="" className="w-5 h-5 rounded-full" />,
+  Trustpilot: (
+    <svg viewBox="0 0 24 24" className="w-4 h-4" aria-hidden="true">
+      <path fill="#00B67A" d="m12 1.5 2.7 8.2h8.6l-7 5.1 2.7 8.2-7-5.1-7 5.1 2.7-8.2-7-5.1h8.6L12 1.5Z" />
+    </svg>
+  ),
+};
+
+type Review = { name: string; de: string; en: string };
+
+// Reviews as published on the former clarusway.de application page
+const REVIEWS: { platform: string; url: string; items: Review[] }[] = [
+  {
+    platform: "Google",
+    url: "",
+    items: [
+      { name: "Iden W.", de: "Clarusway hat ein innovatives Lehrmodell. Die Phasen vor, während und nach dem Unterricht sorgen dafür, dass du lernst. Es gibt keinen Weg, das Curriculum zu verpassen.", en: "Clarusway has an innovative teaching model. The phases before, during and after class make sure you learn. There's no way to miss the curriculum." },
+      { name: "Cagri C.", de: "Der Besuch des Data Science Bootcamps bei Clarusway ist eine meiner besten Entscheidungen. Sie lassen dich nicht aufgeben und helfen dir die ganze Zeit, bis du einen Job bekommst.", en: "Attending the Data Science Bootcamp at Clarusway is one of my best decisions. They don't let you give up and help you all the way until you get a job." },
+    ],
+  },
+  {
+    platform: "Course Report",
+    url: "https://www.coursereport.com/schools/clarusway",
+    items: [
+      { name: "Jason Rain", de: "Es macht mich sehr glücklich, an einem Wendepunkt meines Lebens in einer so großartigen Institution zu sein. Ein Team, das mit Begeisterung lehrt – vielen Dank an alle!", en: "It makes me very happy to be at such a great institution at a turning point in my life. A team that teaches with passion – thank you all!" },
+      { name: "Huseyin Mert", de: "Ich bin nun seit 5 Monaten dabei und kann sagen, dass dies eine der besten Entscheidungen meines Lebens war. Die Dozenten sind immer freundlich und engagiert.", en: "I've been here for 5 months and can say this was one of the best decisions of my life. The instructors are always friendly and committed." },
+    ],
+  },
+  {
+    platform: "SwitchUp",
+    url: "https://www.switchup.org/bootcamps/clarusway",
+    items: [
+      { name: "David Moses", de: "Ich habe vor etwa 2 Monaten mit der Softwareentwicklung bei Clarusway begonnen. Es macht sehr viel Spaß, und das Mentoring ist ein hervorragender Prozess.", en: "I started learning software development at Clarusway about two months ago. It's a lot of fun, and the mentoring is an excellent process." },
+      { name: "Leo", de: "Seit meinem ersten 'Hello World' sind mehr als vier Monate vergangen, und der Fortschritt überrascht mich selbst. Das verdanke ich vor allem den Dozenten und Mentoren.", en: "More than four months have passed since my first 'Hello World', and my progress surprises even me. I owe it mainly to the instructors and mentors." },
+    ],
+  },
+  {
+    platform: "Trustpilot",
+    url: "",
+    items: [
+      { name: "Betul Kucuk", de: "Clarusway ist das Bootcamp, das meine gesamte Perspektive auf den IT-Bereich verändert hat. Ich hatte keine Vorkenntnisse, und das ganze Team hat alles für uns getan.", en: "Clarusway is the bootcamp that changed my whole perspective on IT. I had no prior IT knowledge, and the whole team did everything for us." },
+    ],
+  },
+];
+
+const Chevron = ({ up = false }: { up?: boolean }) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
+    <path d={up ? "m6 15 6-6 6 6" : "m6 9 6 6 6-6"} />
+  </svg>
+);
+
+function Reviews({ isEn }: { isEn: boolean }) {
+  const [tab, setTab] = useState(0);
+  const [idx, setIdx] = useState(0);
+  const [dir, setDir] = useState<1 | -1>(1);
+  const group = REVIEWS[tab];
+  const r = group.items[idx];
+  const count = group.items.length;
+  const step = (d: 1 | -1) => {
+    setDir(d);
+    setIdx((idx + d + count) % count);
+  };
+  const arrow = "w-10 h-10 rounded-full bg-white border border-gray-200 text-[#1a1d2e] flex items-center justify-center hover:border-[#e51a59] hover:text-[#e51a59] transition-colors disabled:opacity-30 disabled:pointer-events-none";
+
+  return (
+    <figure className="lg:col-span-8">
+      <div role="tablist" className="flex flex-wrap gap-2 mb-8">
+        {REVIEWS.map((g, k) => (
+          <button
+            key={g.platform}
+            role="tab"
+            aria-selected={k === tab}
+            onClick={() => { setTab(k); setIdx(0); setDir(1); }}
+            className={`inline-flex items-center gap-2 h-10 pl-3 pr-4 rounded-full text-sm font-medium border transition-colors ${k === tab ? "bg-white border-[#1a1d2e] text-[#1a1d2e] shadow-sm" : "bg-white border-transparent text-gray-500 hover:text-[#1a1d2e]"}`}
+          >
+            {PLATFORM_LOGO[g.platform]}
+            {g.platform}
+          </button>
+        ))}
+      </div>
+
+      <div className="flex gap-6">
+        <div className="flex-1 min-w-0 overflow-hidden">
+          <div key={`${tab}-${idx}`} className={dir === 1 ? "animate-[revUp_.45s_ease]" : "animate-[revDown_.45s_ease]"}>
+            <blockquote className="text-xl sm:text-2xl leading-relaxed font-medium tracking-[-0.01em] mb-6">„{isEn ? r.en : r.de}“</blockquote>
+            <figcaption className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-gray-500">
+              <strong className="font-semibold text-[#1a1d2e]">{r.name}</strong>
+              {stars}
+              {group.url && (
+                <a href={group.url} target="_blank" rel="noopener noreferrer" className={btnLink}>
+                  {isEn ? `Read on ${group.platform}` : `Auf ${group.platform} lesen`} <ExternalLinkIcon />
+                </a>
+              )}
+            </figcaption>
+          </div>
+        </div>
+        <div className="flex flex-col items-center gap-2 shrink-0">
+          <button type="button" onClick={() => step(-1)} disabled={count < 2} aria-label={isEn ? "Previous review" : "Vorherige Bewertung"} className={arrow}><Chevron up /></button>
+          <span className="text-xs tabular-nums text-gray-400">{idx + 1}/{count}</span>
+          <button type="button" onClick={() => step(1)} disabled={count < 2} aria-label={isEn ? "Next review" : "Nächste Bewertung"} className={arrow}><Chevron /></button>
+        </div>
+      </div>
+
+      <Link to={isEn ? "/success-stories/" : "/erfolgsgeschichten/"} className={`${btnLink} mt-8`}>
+        {isEn ? "All success stories" : "Alle Erfolgsgeschichten"} <ArrowRightIcon className="w-4 h-4" />
+      </Link>
+      <style>{"@keyframes revUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}@keyframes revDown{from{opacity:0;transform:translateY(-24px)}to{opacity:1;transform:none}}"}</style>
+    </figure>
+  );
+}
+
 /* ===================================================================== */
 /* 1. CONSULTATION                                                        */
 /* ===================================================================== */
@@ -289,7 +413,6 @@ export function ConsultationPage() {
   const [consultLang, setConsultLang] = useState(L("de", "en"));
   const [privacy, setPrivacy] = useState(false);
   const [submitted, setSubmitted] = useState(false);
-  const [review, setReview] = useState(0);
   const setP = (k: keyof typeof person) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => setPerson({ ...person, [k]: e.target.value });
 
   const situations: { key: Situation; title: string; sub: string }[] = L(
@@ -438,14 +561,6 @@ export function ConsultationPage() {
     ]
   );
 
-  // Quotes from the former clarusway.de application page
-  const reviews = [
-    { name: "Iden W.", platform: "Google", url: "", quote: L("Clarusway hat ein innovatives Lehrmodell. Die Phasen vor, während und nach dem Unterricht sorgen dafür, dass du lernst.", "Clarusway has an innovative teaching model. The phases before, during and after class make sure you learn.") },
-    { name: "Jason Rain", platform: "Course Report", url: "https://www.coursereport.com/schools/clarusway", quote: L("Es macht mich sehr glücklich, an einem Wendepunkt meines Lebens in einer so großartigen Institution zu sein. Ein Team, das mit Begeisterung lehrt.", "It makes me very happy to be at such a great institution at a turning point in my life. A team that teaches with passion.") },
-    { name: "David Moses", platform: "SwitchUp", url: "https://www.switchup.org/bootcamps/clarusway", quote: L("Ich habe vor etwa 2 Monaten mit der Softwareentwicklung bei Clarusway begonnen. Es macht sehr viel Spaß, und das Mentoring ist ein hervorragender Prozess.", "I started learning software development at Clarusway about two months ago. It's a lot of fun, and the mentoring is an excellent process.") },
-    { name: "Betul Kucuk", platform: "Trustpilot", url: "", quote: L("Clarusway ist das Bootcamp, das meine Perspektive auf den IT-Bereich verändert hat. Ich hatte keine Vorkenntnisse, und das ganze Team hat alles für uns getan.", "Clarusway is the bootcamp that changed my perspective on IT. I had no prior IT knowledge, and the whole team did everything for us.") },
-  ];
-  const rv = reviews[review];
 
   const trust: Item[] = L(
     [
@@ -523,7 +638,7 @@ export function ConsultationPage() {
               alt={L("Beratungsgespräch zum Bildungsgutschein", "Counselling appointment about the education voucher")}
               loading="eager"
               fetchPriority="high"
-              className="w-full aspect-[16/8] object-cover rounded-t-3xl shadow-[0_-12px_40px_rgba(229,26,89,0.12)]"
+              className="w-full aspect-[16/8] object-cover rounded-[20px] sm:rounded-3xl shadow-[0_24px_60px_rgba(229,26,89,0.14)]"
             />
             <p className="absolute left-4 bottom-4 sm:left-6 sm:bottom-6 rounded-2xl bg-white px-4 py-3 shadow-lg text-left text-sm leading-tight">
               <span className="block text-[11px] text-gray-500">{L("Eigenanteil", "Personal contribution")}</span>
@@ -588,22 +703,7 @@ export function ConsultationPage() {
               </p>
             ))}
           </div>
-          <figure className="lg:col-span-8">
-            <div role="tablist" className="flex flex-wrap gap-2 mb-8">
-              {reviews.map((r, k) => (
-                <button key={r.name} role="tab" aria-selected={k === review} onClick={() => setReview(k)} className={`h-9 px-4 rounded-full text-sm font-medium transition-colors ${k === review ? "bg-[#1a1d2e] text-white" : "bg-white text-gray-600 hover:text-[#1a1d2e]"}`}>
-                  {r.platform}
-                </button>
-              ))}
-            </div>
-            <blockquote key={review} className="text-xl sm:text-2xl leading-relaxed font-medium tracking-[-0.01em] mb-6 animate-[advFade_.4s_ease]">„{rv.quote}“</blockquote>
-            <figcaption className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-gray-500">
-              <strong className="font-semibold text-[#1a1d2e]">{rv.name}</strong>
-              {stars}
-              {rv.url && <a href={rv.url} target="_blank" rel="noopener noreferrer" className={btnLink}>{L(`Auf ${rv.platform} lesen`, `Read on ${rv.platform}`)} <ExternalLinkIcon /></a>}
-              <Link to={L("/erfolgsgeschichten/", "/success-stories/")} className={btnLink}>{L("Alle Erfolgsgeschichten", "All success stories")} <ArrowRightIcon className="w-4 h-4" /></Link>
-            </figcaption>
-          </figure>
+          <Reviews isEn={isEn} />
         </div>
       </Section>
 
@@ -885,7 +985,7 @@ export function SmartMatchingToolPage() {
         sub={L("Die beste Anleitung für Neuankömmlinge – eine KI-basierte App, die freiwillige Mentoren und Neuankömmlinge zusammenbringt.", "The best guidance for newcomers – an AI-based app that brings volunteer mentors and newcomers together.")}
         primary={{ label: L("Demo anfordern", "Request a demo"), href: "#demo" }}
         more={{ label: L("Die App ansehen", "See the app"), href: "#funktionen" }}
-        visual={<div className="max-w-4xl mx-auto -mb-2 [&_figure]:rounded-b-none">{shot(shots.dash, true)}</div>}
+        visual={<div className="max-w-4xl mx-auto">{shot(shots.dash, true)}</div>}
         trust={[<><EuFlag /> {L("EU-gefördert (AMIF)", "Funded by the EU (AMIF)")}</>, L("DSGVO-konform", "GDPR-compliant"), "AES-256", L("Mehrsprachig", "Multilingual")]}
       />
 
