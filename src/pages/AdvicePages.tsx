@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import { AppointmentBooking, BookingThankYou, THANK_YOU_PATH } from "../components/Booking";
 import { SeoHead, trackClaruswayEvent } from "../components/SeoHead";
 import { Breadcrumb } from "../components/Breadcrumb";
 import { FaqSection } from "../components/FaqSection";
@@ -401,7 +402,15 @@ function Reviews({ isEn }: { isEn: boolean }) {
 
 type Situation = "arbeitsuchend" | "bedroht" | "beschaeftigt" | "gutschein" | "selbstzahler";
 
+// /beratung/danke/ and /application-form/thank-you/ render the thank-you page
 export function ConsultationPage() {
+  const { pathname } = useLocation();
+  const isEn = pathname.startsWith("/application-form");
+  return /\/(danke|thank-you)\/?$/.test(pathname) ? <BookingThankYou isEn={isEn} /> : <ConsultationForm />;
+}
+
+function ConsultationForm() {
+  const navigate = useNavigate();
   const isEn = useLocation().pathname.startsWith("/application-form");
   const L = <T,>(de: T, en: T) => (isEn ? en : de);
   const path = L("/beratung/", "/application-form/");
@@ -412,7 +421,6 @@ export function ConsultationPage() {
   const [person, setPerson] = useState({ first: "", last: "", email: "", phone: "", message: "" });
   const [consultLang, setConsultLang] = useState(L("de", "en"));
   const [privacy, setPrivacy] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
   const setP = (k: keyof typeof person) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => setPerson({ ...person, [k]: e.target.value });
 
   const situations: { key: Situation; title: string; sub: string }[] = L(
@@ -605,7 +613,7 @@ export function ConsultationPage() {
     e.preventDefault();
     if (!person.first.trim() || !person.last.trim() || !person.email.trim() || !person.phone.trim() || !privacy) return;
     trackClaruswayEvent("beratung_angefragt", { course, funding: situation, consult_lang: consultLang, lang: L("de", "en") });
-    setSubmitted(true);
+    navigate(L(THANK_YOU_PATH.de, THANK_YOU_PATH.en), { state: { name: person.first.trim(), hint: situation ? fundingHint[situation] : undefined } });
   };
 
   const option = (on: boolean) => `flex items-center gap-3 rounded-xl border px-4 py-3 cursor-pointer transition-colors ${on ? "border-[#e51a59] bg-[#fff8f9]" : "border-gray-200 hover:border-[#e51a59]/40"}`;
@@ -621,7 +629,6 @@ export function ConsultationPage() {
         )}
         path={path}
         breadcrumbs={breadcrumbs}
-        noindex={submitted}
       />
       <Breadcrumb items={breadcrumbs} />
 
@@ -727,18 +734,6 @@ export function ConsultationPage() {
           </>
         }
       >
-        {submitted ? (
-          <Thanks title={L(`Danke, ${person.first}!`, `Thank you, ${person.first}!`)} text={L(`Unsere Studienberatung meldet sich innerhalb von 24 Stunden unter ${person.email} bei dir.`, `An advisor will contact you at ${person.email} within 24 hours.`)}>
-            {situation && (
-              <div className="text-left rounded-2xl bg-[#f6f7fb] p-5 mb-6">
-                <p className="text-xs font-medium uppercase tracking-widest text-[#e51a59] mb-1">{L("Dein Förder-Check", "Your funding check")}</p>
-                <p className="font-semibold mb-1">{fundingHint[situation][0]}</p>
-                <p className="text-sm text-gray-600">{fundingHint[situation][1]}</p>
-              </div>
-            )}
-            <Link to={L("/it-kurse/", "/it-courses/")} className={btnLink}>{L("Alle IT-Kurse ansehen", "Browse all courses")} <ArrowRightIcon className="w-4 h-4" /></Link>
-          </Thanks>
-        ) : (
           <form onSubmit={handleSubmit}>
             <ol className="grid grid-cols-3 gap-2 mb-7" aria-label={L("Fortschritt", "Progress")}>
               {steps.map((s, i) => (
@@ -820,13 +815,16 @@ export function ConsultationPage() {
               {L("100 % kostenlos & unverbindlich · DSGVO-konform", "100 % free & non-binding · GDPR-compliant")}
             </p>
           </form>
-        )}
       </FormBlock>
 
-      <Section title={L("Clarusway in Zahlen", "Clarusway in numbers")}>
+      <Section id="termin" eyebrow={L("Termin buchen", "Book a slot")} title={L("Buche deinen Termin online", "Book your appointment online")} sub={L("Lieber gleich einen festen Termin? Wähle einen freien Slot für deine kostenlose Beratung mit unserer Studienberatung.", "Prefer a fixed time slot right away? Pick a free slot for your free consultation with our student advisory team.")}>
+        <AppointmentBooking isEn={isEn} />
+      </Section>
+
+      <Section tone="soft" title={L("Clarusway in Zahlen", "Clarusway in numbers")}>
         <dl className="grid grid-cols-2 lg:grid-cols-4 gap-6">
           {stats.map(([v, l]) => (
-            <div key={l} className="rounded-3xl bg-[#f6f7fb] p-6 sm:p-8 text-center">
+            <div key={l} className="rounded-3xl bg-white border border-gray-200/80 p-6 sm:p-8 text-center">
               <dt className="text-4xl sm:text-5xl font-medium tracking-[-0.03em] text-[#e51a59] mb-3">{v}</dt>
               <dd className="text-sm text-gray-600">{l}</dd>
             </div>
